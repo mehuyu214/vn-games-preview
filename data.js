@@ -22857,16 +22857,18 @@ const GAMES = [
       {
         "id": "e94",
         "name": "セレナ",
-        "text": "あら、失言ですわね。ふふ、ごめんなさい。",
+        "text": "あら、失言ですわね。",
         "face": "laugh",
-        "char": true
+        "char": true,
+        "jump": "e357"
       },
       {
         "id": "e95",
         "name": "セレナ",
-        "text": "喉から足が出るほど、緊張しておりますの。",
+        "text": "喉から足が出るほど、",
         "face": "confused",
-        "char": true
+        "char": true,
+        "jump": "e358"
       },
       {
         "id": "e96",
@@ -22921,7 +22923,8 @@ const GAMES = [
       {
         "id": "e104",
         "name": "アラン",
-        "text": "候補筆頭、と言ってほしいな。ね、セレナ。"
+        "text": "候補筆頭、と言ってほしいな。",
+        "jump": "e359"
       },
       {
         "id": "e105",
@@ -22937,9 +22940,10 @@ const GAMES = [
       {
         "id": "e107",
         "name": "セレナ",
-        "text": "先生、少しお話が。庭まで来てくださいな。",
+        "text": "先生、少しお話が。",
         "face": "serious",
-        "char": true
+        "char": true,
+        "jump": "e360"
       },
       {
         "id": "e108",
@@ -23012,14 +23016,16 @@ const GAMES = [
       {
         "id": "e117",
         "name": "セレナ",
-        "text": "本当ですの！？　ありがとうございますわ！",
+        "text": "本当ですの！？　",
         "face": "surprise",
-        "char": true
+        "char": true,
+        "jump": "e361"
       },
       {
         "id": "e118",
         "name": "悠太",
-        "text": "生徒のピンチですから。見捨てられません。"
+        "text": "生徒のピンチですから。",
+        "jump": "e362"
       },
       {
         "id": "e119",
@@ -23042,14 +23048,16 @@ const GAMES = [
       {
         "id": "e122",
         "name": "悠太",
-        "text": "それは、立場上できません。教師ですから。"
+        "text": "それは、立場上できません。",
+        "jump": "e363"
       },
       {
         "id": "e123",
         "name": "セレナ",
-        "text": "……そうですわよね。無理なお願いでした。",
+        "text": "……そうですわよね。",
         "face": "sad",
-        "char": true
+        "char": true,
+        "jump": "e364"
       },
       {
         "id": "e124",
@@ -24555,6 +24563,64 @@ const GAMES = [
         "face": "smile",
         "char": true,
         "jump": "e89"
+      },
+      {
+        "id": "e357",
+        "name": "セレナ",
+        "text": "ふふ、ごめんなさい。",
+        "face": "laugh",
+        "char": true,
+        "jump": "e95"
+      },
+      {
+        "id": "e358",
+        "name": "セレナ",
+        "text": "緊張しておりますの。",
+        "face": "confused",
+        "char": true,
+        "jump": "e96"
+      },
+      {
+        "id": "e359",
+        "name": "アラン",
+        "text": "ね、セレナ。",
+        "jump": "e105"
+      },
+      {
+        "id": "e360",
+        "name": "セレナ",
+        "text": "庭まで来てくださいな。",
+        "face": "serious",
+        "char": true,
+        "jump": "e108"
+      },
+      {
+        "id": "e361",
+        "name": "セレナ",
+        "text": "ありがとうございますわ！",
+        "face": "surprise",
+        "char": true,
+        "jump": "e118"
+      },
+      {
+        "id": "e362",
+        "name": "悠太",
+        "text": "見捨てられません。",
+        "jump": "e119"
+      },
+      {
+        "id": "e363",
+        "name": "悠太",
+        "text": "教師ですから。",
+        "jump": "e123"
+      },
+      {
+        "id": "e364",
+        "name": "セレナ",
+        "text": "無理なお願いでした。",
+        "face": "sad",
+        "char": true,
+        "jump": "e124"
       }
     ]
   }
