@@ -44,8 +44,8 @@ const GAMES = [
       {
         "id": "a05",
         "name": "悠太",
-        "text": "（花屋は反対側だ。袋も持ってない）。",
-        "jump": "a311"
+        "text": "（花屋は反対側だ。",
+        "jump": "a398"
       },
       {
         "id": "a06",
@@ -637,7 +637,8 @@ const GAMES = [
       {
         "id": "a101",
         "name": "悠太",
-        "text": "（……目がいい、か。今の俺はどうだ）"
+        "text": "（……目がいい、か。",
+        "jump": "a399"
       },
       {
         "id": "a102",
@@ -1138,7 +1139,8 @@ const GAMES = [
       {
         "id": "a175",
         "name": "藤堂",
-        "text": "……追ってくるとは、思いませんでした"
+        "text": "……追ってくるとは、",
+        "jump": "a400"
       },
       {
         "id": "a176",
@@ -1243,8 +1245,8 @@ const GAMES = [
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "うん。夏休み、おじいちゃんが撮った。",
-        "jump": "a349"
+        "text": "うん。夏休み、",
+        "jump": "a401"
       },
       {
         "id": "a193",
@@ -1410,8 +1412,8 @@ const GAMES = [
         "name": "さくら",
         "face": "cry",
         "char": true,
-        "text": "これ……おじいちゃん、守ってたんだ。",
-        "jump": "a323"
+        "text": "これ……おじいちゃん、",
+        "jump": "a402"
       },
       {
         "id": "a216",
@@ -1507,7 +1509,8 @@ const GAMES = [
       {
         "id": "a231",
         "name": "悠太",
-        "text": "（四杯目。被害が国際的になってきた）"
+        "text": "（四杯目。",
+        "jump": "a403"
       },
       {
         "id": "a232",
@@ -1704,9 +1707,9 @@ const GAMES = [
         "name": "さくら",
         "face": "ecstasy",
         "char": true,
-        "text": "うん、あっ……だいじょうぶ、だから。",
+        "text": "うん、あっ……",
         "r18": true,
-        "jump": "a315"
+        "jump": "a404"
       },
       {
         "id": "a260",
@@ -1718,9 +1721,9 @@ const GAMES = [
         "name": "さくら",
         "face": "ecstasy",
         "char": true,
-        "text": "わたしも、すき……あぁ、とけちゃう。",
+        "text": "わたしも、すき……",
         "r18": true,
-        "jump": "a324"
+        "jump": "a405"
       },
       {
         "id": "a262",
@@ -2658,6 +2661,64 @@ const GAMES = [
         "face": "smile",
         "char": true,
         "jump": "a304"
+      },
+      {
+        "id": "a398",
+        "name": "悠太",
+        "text": "袋も持ってない）。",
+        "jump": "a311"
+      },
+      {
+        "id": "a399",
+        "name": "悠太",
+        "text": "今の俺はどうだ）",
+        "jump": "a102"
+      },
+      {
+        "id": "a400",
+        "name": "藤堂",
+        "text": "思いませんでした",
+        "jump": "a176"
+      },
+      {
+        "id": "a401",
+        "name": "さくら",
+        "text": "おじいちゃんが撮った。",
+        "face": "smile",
+        "char": true,
+        "jump": "a349"
+      },
+      {
+        "id": "a402",
+        "name": "さくら",
+        "text": "守ってたんだ。",
+        "face": "cry",
+        "char": true,
+        "jump": "a323"
+      },
+      {
+        "id": "a403",
+        "name": "悠太",
+        "text": "被害が国際的になってきた）",
+        "jump": "a232"
+      },
+      {
+        "id": "a404",
+        "name": "さくら",
+        "text": "だいじょうぶ、だから。",
+        "face": "ecstasy",
+        "char": true,
+        "r18": true,
+        "jump": "a315"
+      },
+      {
+        "id": "a405",
+        "name": "さくら",
+        "text": "あぁ、とけちゃう。",
+        "face": "ecstasy",
+        "char": true,
+        "r18": true,
+        "jump": "a324"
       }
     ]
   },
