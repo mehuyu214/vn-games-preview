@@ -23875,9 +23875,10 @@ const GAMES = [
       {
         "id": "e249",
         "name": "セレナ",
-        "text": "運命、って言葉は嫌いですわ。安っぽくて。",
+        "text": "運命、って言葉は嫌いですわ。",
         "face": "smile",
-        "char": true
+        "char": true,
+        "jump": "e389"
       },
       {
         "id": "e250",
@@ -23915,10 +23916,11 @@ const GAMES = [
       {
         "id": "e255",
         "name": "セレナ",
-        "text": "今夜は、先生じゃなくて、悠太、と呼ぶわ。",
+        "text": "今夜は、先生じゃなくて、",
         "face": "love",
         "char": true,
-        "r18": true
+        "r18": true,
+        "jump": "e390"
       },
       {
         "id": "e256",
@@ -23929,10 +23931,11 @@ const GAMES = [
       {
         "id": "e257",
         "name": "セレナ",
-        "text": "判定は済みましたわ。合格の、ご褒美です。",
+        "text": "判定は済みましたわ。",
         "face": "pleasure",
         "char": true,
-        "r18": true
+        "r18": true,
+        "jump": "e391"
       },
       {
         "id": "e258",
@@ -23957,10 +23960,11 @@ const GAMES = [
       {
         "id": "e261",
         "name": "セレナ",
-        "text": "わたしも……ああっ、悠太……大好き……！",
+        "text": "わたしも……ああっ、",
         "face": "ecstasy",
         "char": true,
-        "r18": true
+        "r18": true,
+        "jump": "e392"
       },
       {
         "id": "e262",
@@ -23971,9 +23975,10 @@ const GAMES = [
       {
         "id": "e263",
         "name": "セレナ",
-        "text": "おはよう、ですわ。……ふふ、照れますわ。",
+        "text": "おはよう、ですわ。",
         "face": "sleepy",
-        "char": true
+        "char": true,
+        "jump": "e393"
       },
       {
         "id": "e264",
@@ -24032,7 +24037,8 @@ const GAMES = [
       {
         "id": "e272",
         "name": "グレゴリー",
-        "text": "保留は、不合格と同義です。遺言の定めで。"
+        "text": "保留は、不合格と同義です。",
+        "jump": "e394"
       },
       {
         "id": "e273",
@@ -24086,7 +24092,8 @@ const GAMES = [
       {
         "id": "e282",
         "name": "悠太",
-        "text": "ベルタさん、お世話になりました。判定も。"
+        "text": "ベルタさん、お世話になりました。",
+        "jump": "e395"
       },
       {
         "id": "e283",
@@ -24805,6 +24812,61 @@ const GAMES = [
         "name": "悠太",
         "text": "全部。あの日の約束も。",
         "jump": "e249"
+      },
+      {
+        "id": "e389",
+        "name": "セレナ",
+        "text": "安っぽくて。",
+        "face": "smile",
+        "char": true,
+        "jump": "e250"
+      },
+      {
+        "id": "e390",
+        "name": "セレナ",
+        "text": "悠太、と呼ぶわ。",
+        "face": "love",
+        "char": true,
+        "r18": true,
+        "jump": "e256"
+      },
+      {
+        "id": "e391",
+        "name": "セレナ",
+        "text": "合格の、ご褒美です。",
+        "face": "pleasure",
+        "char": true,
+        "r18": true,
+        "jump": "e258"
+      },
+      {
+        "id": "e392",
+        "name": "セレナ",
+        "text": "悠太……大好き……！",
+        "face": "ecstasy",
+        "char": true,
+        "r18": true,
+        "jump": "e262"
+      },
+      {
+        "id": "e393",
+        "name": "セレナ",
+        "text": "……ふふ、照れますわ。",
+        "face": "sleepy",
+        "char": true,
+        "jump": "e264"
+      },
+      {
+        "id": "e394",
+        "name": "グレゴリー",
+        "text": "遺言の定めで。",
+        "jump": "e273"
+      },
+      {
+        "id": "e395",
+        "name": "悠太",
+        "text": "判定も。",
+        "jump": "e283"
       }
     ]
   }
