@@ -1,0 +1,23 @@
+// W2 着手前再計測（凛19字行残り7件）：凛の台詞の最長と19字ノードを列挙し、対象7件をダンプする
+const fs = require('fs');
+const GAMES = eval(fs.readFileSync('data.js', 'utf8').replace(/^const GAMES = /, '').replace(/;\s*$/, ''));
+const TARGETS = ['c415', 'c417', 'c423', 'c450', 'c452', 'c467', 'c482'];
+for (const g of GAMES) {
+  let max = 0; const longest = [];
+  for (const n of g.scenes) {
+    if (!n.text || !n.name) continue;
+    const len = [...n.text].length;
+    if (len > max) { max = len; longest.length = 0; longest.push(n.id); }
+    else if (len === max) longest.push(n.id);
+  }
+  console.log(`${g.id}: max=${max} count=${longest.length} nodes=${longest.join(',')}`);
+}
+const g = GAMES.find(x => x.id === 'rin');
+for (const id of TARGETS) {
+  const n = g.scenes.find(x => x.id === id);
+  const idx = g.scenes.findIndex(x => x.id === id);
+  const next = n.jump ? g.scenes.find(x => x.id === n.jump) : g.scenes[idx + 1];
+  console.log(`--- rin ${n.id} name=${n.name} face=${n.face || '-'} char=${n.char || '-'} r18=${!!n.r18} jump=${n.jump || '-'} end=${!!n.end} next=${next ? next.id : '(none)'}`);
+  console.log(`text=[${n.text}] len=${[...n.text].length}`);
+  console.log([...n.text].map((c, i) => `${i}:${c}`).join(' '));
+}
