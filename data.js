@@ -23004,9 +23004,10 @@ const GAMES = [
       {
         "id": "e33",
         "name": "セレナ",
-        "text": "『――心は、誰にも読めないものなの』",
+        "text": "『――心は、誰にも",
         "face": "serious",
-        "char": true
+        "char": true,
+        "jump": "e461"
       },
       {
         "id": "e34",
@@ -23053,9 +23054,10 @@ const GAMES = [
       {
         "id": "e40",
         "name": "セレナ",
-        "text": "先方にご確認のうえ、改めてご連絡を。",
+        "text": "先方にご確認のうえ",
         "face": "serious",
-        "char": true
+        "char": true,
+        "jump": "e462"
       },
       {
         "id": "e41",
@@ -23088,7 +23090,8 @@ const GAMES = [
       {
         "id": "e45",
         "name": "悠太",
-        "text": "（バレたのに、この笑顔はなんだ……）"
+        "text": "（バレたのに、",
+        "jump": "e463"
       },
       {
         "id": "e46",
@@ -23168,9 +23171,10 @@ const GAMES = [
       {
         "id": "e56",
         "name": "セレナ",
-        "text": "来ますわ。きっと、先生ご自身の手で。",
+        "text": "来ますわ。きっと、",
         "face": "serious",
-        "char": true
+        "char": true,
+        "jump": "e464"
       },
       {
         "id": "e57",
@@ -23247,7 +23251,8 @@ const GAMES = [
       {
         "id": "e68",
         "name": "ベルタ",
-        "text": "判定、この男は面白くない。以上です。"
+        "text": "判定、この男は面白くない。",
+        "jump": "e465"
       },
       {
         "id": "e69",
@@ -23269,9 +23274,10 @@ const GAMES = [
       {
         "id": "e72",
         "name": "セレナ",
-        "text": "分かっておりますわ。覚悟のうえです。",
+        "text": "分かっておりますわ。",
         "face": "serious",
-        "char": true
+        "char": true,
+        "jump": "e466"
       },
       {
         "id": "e73",
@@ -23323,7 +23329,8 @@ const GAMES = [
       {
         "id": "e80",
         "name": "悠太",
-        "text": "セレナさんの嘘は、どっちなんですか？"
+        "text": "セレナさんの嘘は、",
+        "jump": "e467"
       },
       {
         "id": "e81",
@@ -23335,7 +23342,8 @@ const GAMES = [
       {
         "id": "e82",
         "name": "悠太",
-        "text": "（試験？　誰が、誰を試しているんだ）"
+        "text": "（試験？　誰が、",
+        "jump": "e468"
       },
       {
         "id": "e83",
@@ -25906,6 +25914,62 @@ const GAMES = [
         "name": "ベルタ",
         "text": "荷物は私が。",
         "jump": "e282"
+      },
+      {
+        "id": "e461",
+        "name": "セレナ",
+        "text": "読めないものなの』",
+        "face": "serious",
+        "char": true,
+        "jump": "e34"
+      },
+      {
+        "id": "e462",
+        "name": "セレナ",
+        "text": "、改めてご連絡を。",
+        "face": "serious",
+        "char": true,
+        "jump": "e41"
+      },
+      {
+        "id": "e463",
+        "name": "悠太",
+        "text": "この笑顔はなんだ……）",
+        "jump": "e46"
+      },
+      {
+        "id": "e464",
+        "name": "セレナ",
+        "text": "先生ご自身の手で。",
+        "face": "serious",
+        "char": true,
+        "jump": "e57"
+      },
+      {
+        "id": "e465",
+        "name": "ベルタ",
+        "text": "以上です。",
+        "jump": "e69"
+      },
+      {
+        "id": "e466",
+        "name": "セレナ",
+        "text": "覚悟のうえです。",
+        "face": "serious",
+        "char": true,
+        "jump": "e73"
+      },
+      {
+        "id": "e467",
+        "name": "悠太",
+        "text": "どっちなんですか？",
+        "jump": "e81"
+      },
+      {
+        "id": "e468",
+        "name": "悠太",
+        "text": "誰を試しているんだ）",
+        "jump": "e83"
       }
     ]
   }
