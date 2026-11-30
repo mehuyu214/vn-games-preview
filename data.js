@@ -12908,10 +12908,10 @@ const GAMES = [
       {
         "id": "c358",
         "name": "凛",
-        "text": "うちの研究室に、わざわざお越しで。",
+        "text": "うちの研究室に、",
         "face": "serious",
         "char": true,
-        "jump": "c84"
+        "jump": "c701"
       },
       {
         "id": "c359",
@@ -12942,8 +12942,8 @@ const GAMES = [
       {
         "id": "c363",
         "name": "小野寺",
-        "text": "夜食のおにぎり、置いていきますね、",
-        "jump": "c546"
+        "text": "夜食のおにぎり、",
+        "jump": "c702"
       },
       {
         "id": "c364",
@@ -13121,8 +13121,8 @@ const GAMES = [
       {
         "id": "c388",
         "name": "小野寺",
-        "text": "全部終わりましたぁ、見てください！",
-        "jump": "c08"
+        "text": "全部終わりましたぁ、",
+        "jump": "c703"
       },
       {
         "id": "c389",
@@ -13207,16 +13207,16 @@ const GAMES = [
       {
         "id": "c400",
         "name": "小野寺",
-        "text": "じゃなくて、ご無事を祈ってまして！",
-        "jump": "c112"
+        "text": "じゃなくて、",
+        "jump": "c704"
       },
       {
         "id": "c401",
         "name": "凛",
-        "text": "何しに来たの、こんな時間に、一体。",
+        "text": "何しに来たの、",
         "face": "surprise",
         "char": true,
-        "jump": "c116"
+        "jump": "c705"
       },
       {
         "id": "c402",
@@ -13345,8 +13345,8 @@ const GAMES = [
       {
         "id": "c420",
         "name": "真壁",
-        "text": "……お見事だった、凛さん、心から。",
-        "jump": "c221"
+        "text": "……お見事だった、",
+        "jump": "c706"
       },
       {
         "id": "c421",
@@ -13371,10 +13371,10 @@ const GAMES = [
       {
         "id": "c424",
         "name": "凛",
-        "text": "今夜、私から言いたいことがあるの、",
+        "text": "今夜、私から言いたいことが",
         "face": "shy",
         "char": true,
-        "jump": "c540"
+        "jump": "c707"
       },
       {
         "id": "c425",
@@ -13426,10 +13426,10 @@ const GAMES = [
       {
         "id": "c431",
         "name": "凛",
-        "text": "もう数えなくていいか、私たちには。",
+        "text": "もう数えなくていいか、",
         "face": "smile",
         "char": true,
-        "jump": "c264"
+        "jump": "c708"
       },
       {
         "id": "c432",
@@ -15263,6 +15263,62 @@ const GAMES = [
         "face": "sad",
         "char": true,
         "jump": "c22"
+      },
+      {
+        "id": "c701",
+        "name": "凛",
+        "text": "わざわざお越しで。",
+        "face": "serious",
+        "char": true,
+        "jump": "c84"
+      },
+      {
+        "id": "c702",
+        "name": "小野寺",
+        "text": "置いていきますね、",
+        "jump": "c546"
+      },
+      {
+        "id": "c703",
+        "name": "小野寺",
+        "text": "見てください！",
+        "jump": "c08"
+      },
+      {
+        "id": "c704",
+        "name": "小野寺",
+        "text": "ご無事を祈ってまして！",
+        "jump": "c112"
+      },
+      {
+        "id": "c705",
+        "name": "凛",
+        "text": "こんな時間に、一体。",
+        "face": "surprise",
+        "char": true,
+        "jump": "c116"
+      },
+      {
+        "id": "c706",
+        "name": "真壁",
+        "text": "凛さん、心から。",
+        "jump": "c221"
+      },
+      {
+        "id": "c707",
+        "name": "凛",
+        "text": "あるの、",
+        "face": "shy",
+        "char": true,
+        "jump": "c540"
+      },
+      {
+        "id": "c708",
+        "name": "凛",
+        "text": "私たちには。",
+        "face": "smile",
+        "char": true,
+        "jump": "c264"
       }
     ]
   },
