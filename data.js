@@ -12154,8 +12154,8 @@ const GAMES = [
       {
         "id": "c201",
         "name": "高峰",
-        "text": "うん。いい研究室だよ、本当にね、",
-        "jump": "c497"
+        "text": "うん。いい研究室だよ",
+        "jump": "c722"
       },
       {
         "id": "c202",
@@ -12547,8 +12547,8 @@ const GAMES = [
         "face": "love",
         "char": true,
         "r18": true,
-        "text": "幸せよ。再現性も、きっと高いわ。",
-        "jump": "c383"
+        "text": "幸せよ。",
+        "jump": "c723"
       },
       {
         "id": "c258",
@@ -12561,8 +12561,8 @@ const GAMES = [
         "name": "凛",
         "face": "love",
         "char": true,
-        "text": "ねえ悠太。これからも、隣にいて。",
-        "jump": "c430"
+        "text": "ねえ悠太。",
+        "jump": "c724"
       },
       {
         "id": "c260",
@@ -12730,14 +12730,14 @@ const GAMES = [
         "name": "凛",
         "face": "cry",
         "char": true,
-        "text": "はい。教授の字、持っていきます。",
-        "jump": "c292"
+        "text": "はい。",
+        "jump": "c725"
       },
       {
         "id": "c285",
         "name": "悠太",
-        "text": "（言いたいことは山ほどあるのに、",
-        "jump": "c480"
+        "text": "（言いたいことは山",
+        "jump": "c726"
       },
       {
         "id": "c286",
@@ -12771,8 +12771,8 @@ const GAMES = [
         "name": "凛",
         "face": "cry",
         "char": true,
-        "text": "あなたも。……ありがとう、悠太。",
-        "jump": "c435"
+        "text": "あなたも。",
+        "jump": "c727"
       },
       {
         "id": "c291",
@@ -13003,8 +13003,8 @@ const GAMES = [
       {
         "id": "c325",
         "name": "悠太",
-        "text": "……明日、ちゃんと考えますから、",
-        "jump": "c530"
+        "text": "……明日、",
+        "jump": "c728"
       },
       {
         "id": "c326",
@@ -13041,8 +13041,8 @@ const GAMES = [
       {
         "id": "c331",
         "name": "真壁",
-        "text": "本気で頼む、彼女は大事な人材だ。",
-        "jump": "c98"
+        "text": "本気で頼む、",
+        "jump": "c729"
       },
       {
         "id": "c332",
@@ -15732,6 +15732,63 @@ const GAMES = [
         "face": "surprise",
         "char": true,
         "jump": "c378"
+      },
+      {
+        "id": "c722",
+        "name": "高峰",
+        "text": "、本当にね、",
+        "jump": "c497"
+      },
+      {
+        "id": "c723",
+        "name": "凛",
+        "text": "再現性も、きっと高いわ。",
+        "face": "love",
+        "char": true,
+        "r18": true,
+        "jump": "c383"
+      },
+      {
+        "id": "c724",
+        "name": "凛",
+        "text": "これからも、隣にいて。",
+        "face": "love",
+        "char": true,
+        "jump": "c430"
+      },
+      {
+        "id": "c725",
+        "name": "凛",
+        "text": "教授の字、持っていきます。",
+        "face": "cry",
+        "char": true,
+        "jump": "c292"
+      },
+      {
+        "id": "c726",
+        "name": "悠太",
+        "text": "ほどあるのに、",
+        "jump": "c480"
+      },
+      {
+        "id": "c727",
+        "name": "凛",
+        "text": "……ありがとう、悠太。",
+        "face": "cry",
+        "char": true,
+        "jump": "c435"
+      },
+      {
+        "id": "c728",
+        "name": "悠太",
+        "text": "ちゃんと考えますから、",
+        "jump": "c530"
+      },
+      {
+        "id": "c729",
+        "name": "真壁",
+        "text": "彼女は大事な人材だ。",
+        "jump": "c98"
       }
     ]
   },
