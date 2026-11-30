@@ -634,8 +634,8 @@ const GAMES = [
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "おじいちゃん、悠太が好きだったな。",
-        "jump": "a354"
+        "text": "おじいちゃん、悠太",
+        "jump": "a421"
       },
       {
         "id": "a101",
@@ -708,7 +708,8 @@ const GAMES = [
       {
         "id": "a112",
         "name": "店主",
-        "text": "……さくら。本当に、それでいいのか"
+        "text": "……さくら。",
+        "jump": "a422"
       },
       {
         "id": "a113",
@@ -747,7 +748,8 @@ const GAMES = [
         "name": "さくら",
         "face": "sad",
         "char": true,
-        "text": "悠太、ごめんね。楽しみにしてたのに"
+        "text": "悠太、ごめんね。",
+        "jump": "a423"
       },
       {
         "id": "a117",
@@ -799,7 +801,8 @@ const GAMES = [
       {
         "id": "a125",
         "name": "店主",
-        "text": "ふん。好きに使え。若いもんの祭りだ"
+        "text": "ふん。好きに使え。",
+        "jump": "a424"
       },
       {
         "id": "a126",
@@ -948,7 +951,8 @@ const GAMES = [
       {
         "id": "a146",
         "name": "悠太",
-        "text": "（星、か。何かを話す気なのかもな）"
+        "text": "（星、か。",
+        "jump": "a425"
       },
       {
         "id": "a147",
@@ -988,8 +992,8 @@ const GAMES = [
         "name": "さくら",
         "face": "serious",
         "char": true,
-        "text": "うん。現像も、焼くのも、全部だめ。",
-        "jump": "a314"
+        "text": "うん。現像も、",
+        "jump": "a426"
       },
       {
         "id": "a153",
@@ -1007,14 +1011,16 @@ const GAMES = [
       {
         "id": "a155",
         "name": "悠太",
-        "text": "（大層な遺言だな。……誰だ、それ）"
+        "text": "（大層な遺言だな。",
+        "jump": "a427"
       },
       {
         "id": "a156",
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "ねえ悠太。駅で会った日、覚えてる？"
+        "text": "ねえ悠太。",
+        "jump": "a428"
       },
       {
         "id": "a157",
@@ -2829,6 +2835,62 @@ const GAMES = [
         "face": "smile",
         "char": true,
         "jump": "a326"
+      },
+      {
+        "id": "a421",
+        "name": "さくら",
+        "text": "が好きだったな。",
+        "face": "smile",
+        "char": true,
+        "jump": "a354"
+      },
+      {
+        "id": "a422",
+        "name": "店主",
+        "text": "本当に、それでいいのか",
+        "jump": "a113"
+      },
+      {
+        "id": "a423",
+        "name": "さくら",
+        "text": "楽しみにしてたのに",
+        "face": "sad",
+        "char": true,
+        "jump": "a117"
+      },
+      {
+        "id": "a424",
+        "name": "店主",
+        "text": "若いもんの祭りだ",
+        "jump": "a126"
+      },
+      {
+        "id": "a425",
+        "name": "悠太",
+        "text": "何かを話す気なのかもな）",
+        "jump": "a147"
+      },
+      {
+        "id": "a426",
+        "name": "さくら",
+        "text": "焼くのも、全部だめ。",
+        "face": "serious",
+        "char": true,
+        "jump": "a314"
+      },
+      {
+        "id": "a427",
+        "name": "悠太",
+        "text": "……誰だ、それ）",
+        "jump": "a156"
+      },
+      {
+        "id": "a428",
+        "name": "さくら",
+        "text": "駅で会った日、覚えてる？",
+        "face": "smile",
+        "char": true,
+        "jump": "a157"
       }
     ]
   },
