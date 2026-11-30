@@ -2275,17 +2275,17 @@ const GAMES = [
       {
         "id": "a337",
         "name": "店主",
-        "text": "墓まで持っていくつもりだったんだ",
-        "jump": "a223"
+        "text": "墓まで持っていく",
+        "jump": "a484"
       },
       {
         "id": "a338",
         "name": "さくら",
-        "text": "……ううん、見て。悠太だけは見て",
+        "text": "……ううん、見て。",
         "face": "pleasure",
         "char": true,
         "r18": true,
-        "jump": "a258"
+        "jump": "a485"
       },
       {
         "id": "a339",
@@ -2343,8 +2343,8 @@ const GAMES = [
       {
         "id": "a347",
         "name": "悠太",
-        "text": "（声をかけるか、このまま帰るか）",
-        "jump": "a135"
+        "text": "（声をかけるか、",
+        "jump": "a486"
       },
       {
         "id": "a348",
@@ -2457,8 +2457,8 @@ const GAMES = [
       {
         "id": "a363",
         "name": "悠太",
-        "text": "開けていいのは、俺だけってことか",
-        "jump": "a194"
+        "text": "開けていいのは、",
+        "jump": "a487"
       },
       {
         "id": "a364",
@@ -2543,18 +2543,18 @@ const GAMES = [
       {
         "id": "a375",
         "name": "さくら",
-        "text": "時間を置くほど、像が濃くなったの",
+        "text": "時間を置くほど、",
         "face": "serious",
         "char": true,
-        "jump": "a247"
+        "jump": "a488"
       },
       {
         "id": "a376",
         "name": "さくら",
-        "text": "未現像の古いロールは、ありません",
+        "text": "未現像の古いロールは、",
         "face": "serious",
         "char": true,
-        "jump": "a38"
+        "jump": "a489"
       },
       {
         "id": "a377",
@@ -3285,6 +3285,49 @@ const GAMES = [
         "face": "smile",
         "char": true,
         "jump": "a273"
+      },
+      {
+        "id": "a484",
+        "name": "店主",
+        "text": "つもりだったんだ",
+        "jump": "a223"
+      },
+      {
+        "id": "a485",
+        "name": "さくら",
+        "text": "悠太だけは見て",
+        "face": "pleasure",
+        "char": true,
+        "r18": true,
+        "jump": "a258"
+      },
+      {
+        "id": "a486",
+        "name": "悠太",
+        "text": "このまま帰るか）",
+        "jump": "a135"
+      },
+      {
+        "id": "a487",
+        "name": "悠太",
+        "text": "俺だけってことか",
+        "jump": "a194"
+      },
+      {
+        "id": "a488",
+        "name": "さくら",
+        "text": "像が濃くなったの",
+        "face": "serious",
+        "char": true,
+        "jump": "a247"
+      },
+      {
+        "id": "a489",
+        "name": "さくら",
+        "text": "ありません",
+        "face": "serious",
+        "char": true,
+        "jump": "a38"
       }
     ]
   },
