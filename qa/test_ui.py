@@ -96,11 +96,14 @@ with sync_playwright() as p:
     # a197の選択肢で「約束は約束だ。開けずに渡そう」を選んで trust=1 → a207分岐 else →
     # a277〜a297（選択肢なし28ノード）→ NORMAL END a297 到達（書き直し版の構造。
     # 旧版の a16／a20 は書き直しで消滅）。エンド到達後にタイトルへ戻るまで送る
+    # ループ回数 90: 各ノードは複数ページあり、タイプライタ完了にも1クリック使うため
+    # 60 では足りなくなった（2026-11-30 W2 分割で a201→a436 が1ページ増え、61 クリック要した）。
+    # a280／a285（17字、同一経路）の今後の分割分も見込む。
     pg.evaluate("goTo('a197')")
     pg.wait_for_timeout(600)
     pg.click("#choices button >> nth=1")
     pg.wait_for_timeout(600)
-    for _ in range(60):
+    for _ in range(90):
         if pg.locator("#titleScr").is_visible():
             break
         if pg.locator("#game").is_visible():

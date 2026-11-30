@@ -1069,8 +1069,8 @@ const GAMES = [
       {
         "id": "a164",
         "name": "藤堂",
-        "text": "支配人には、私から話を通しました。",
-        "jump": "a327"
+        "text": "支配人には、私から",
+        "jump": "a429"
       },
       {
         "id": "a165",
@@ -1118,8 +1118,8 @@ const GAMES = [
       {
         "id": "a172",
         "name": "藤堂",
-        "text": "……頑固ですね。先代に、似ている。",
-        "jump": "a319"
+        "text": "……頑固ですね。",
+        "jump": "a430"
       },
       {
         "id": "a173",
@@ -1170,8 +1170,8 @@ const GAMES = [
       {
         "id": "a179",
         "name": "藤堂",
-        "text": "……ありません。だからこそ、怖い。",
-        "jump": "a320"
+        "text": "……ありません。",
+        "jump": "a431"
       },
       {
         "id": "a180",
@@ -1196,8 +1196,8 @@ const GAMES = [
         "name": "さくら",
         "face": "shy",
         "char": true,
-        "text": "……悠太は、そういうこと言うよね。",
-        "jump": "a329"
+        "text": "……悠太は、",
+        "jump": "a432"
       },
       {
         "id": "a184",
@@ -1268,8 +1268,8 @@ const GAMES = [
         "name": "さくら",
         "face": "serious",
         "char": true,
-        "text": "うん。おじいちゃんの、最後の約束。",
-        "jump": "a321"
+        "text": "うん。おじいちゃんの、",
+        "jump": "a433"
       },
       {
         "id": "a195",
@@ -1308,13 +1308,14 @@ const GAMES = [
         "name": "さくら",
         "face": "surprise",
         "char": true,
-        "text": "ほんとに、いいの？　開けちゃうの？"
+        "text": "ほんとに、いいの？",
+        "jump": "a434"
       },
       {
         "id": "a199",
         "name": "悠太",
-        "text": "ああ。じいちゃんは決めろと言った。",
-        "jump": "a335"
+        "text": "ああ。じいちゃんは",
+        "jump": "a435"
       },
       {
         "id": "a200",
@@ -1329,7 +1330,8 @@ const GAMES = [
         "name": "さくら",
         "face": "sad",
         "char": true,
-        "text": "……そうだよね。約束は、約束だよね"
+        "text": "……そうだよね。",
+        "jump": "a436"
       },
       {
         "id": "a202",
@@ -2891,6 +2893,62 @@ const GAMES = [
         "face": "smile",
         "char": true,
         "jump": "a157"
+      },
+      {
+        "id": "a429",
+        "name": "藤堂",
+        "text": "話を通しました。",
+        "jump": "a327"
+      },
+      {
+        "id": "a430",
+        "name": "藤堂",
+        "text": "先代に、似ている。",
+        "jump": "a319"
+      },
+      {
+        "id": "a431",
+        "name": "藤堂",
+        "text": "だからこそ、怖い。",
+        "jump": "a320"
+      },
+      {
+        "id": "a432",
+        "name": "さくら",
+        "text": "そういうこと言うよね。",
+        "face": "shy",
+        "char": true,
+        "jump": "a329"
+      },
+      {
+        "id": "a433",
+        "name": "さくら",
+        "text": "最後の約束。",
+        "face": "serious",
+        "char": true,
+        "jump": "a321"
+      },
+      {
+        "id": "a434",
+        "name": "さくら",
+        "text": "　開けちゃうの？",
+        "face": "surprise",
+        "char": true,
+        "jump": "a199"
+      },
+      {
+        "id": "a435",
+        "name": "悠太",
+        "text": "決めろと言った。",
+        "jump": "a335"
+      },
+      {
+        "id": "a436",
+        "name": "さくら",
+        "text": "約束は、約束だよね",
+        "face": "sad",
+        "char": true,
+        "jump": "a202"
       }
     ]
   },
