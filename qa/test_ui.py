@@ -36,9 +36,11 @@ with sync_playwright() as p:
     pg.screenshot(path="qa/shots/game_1920.png")
 
     # 選択肢まで進める（書き直し版は最初の選択肢が a49＝48ノード先のため上限を拡大。
-    # 旧版は a08＝7ノード先で 14 回で足りた。a01 は長文で複数ページに分かれる）
+    # 旧版は a08＝7ノード先で 14 回で足りた。a01 は長文で複数ページに分かれる。
+    # 2026-11-30 14:46：a345/a346 の分割で経路が2ページ増え 100 回では届かなくなったため 120 へ。
+    # エンジン側の不具合ではなくテストの回数上限の問題）
     found = False
-    for i in range(100):
+    for i in range(120):
         if pg.locator("#choices").is_visible():
             found = True
             break
