@@ -12190,8 +12190,8 @@ const GAMES = [
         "face": "ecstasy",
         "char": true,
         "r18": true,
-        "text": "わたしも。……ああっ、悠太、悠太ぁ",
-        "jump": "c505"
+        "text": "わたしも。……ああ",
+        "jump": "c693"
       },
       {
         "id": "c254",
@@ -12341,8 +12341,8 @@ const GAMES = [
       {
         "id": "c275",
         "name": "悠太",
-        "text": "俺は。……俺は、どうなるんですか、",
-        "jump": "c340"
+        "text": "俺は。……俺は、",
+        "jump": "c694"
       },
       {
         "id": "c276",
@@ -12484,14 +12484,14 @@ const GAMES = [
       {
         "id": "c296",
         "name": "悠太",
-        "text": "その照合、全研究室一斉なんですか。",
-        "jump": "c93"
+        "text": "その照合、全研究",
+        "jump": "c695"
       },
       {
         "id": "c297",
         "name": "小野寺",
-        "text": "行きます……お先に失礼します……。",
-        "jump": "c102"
+        "text": "行きます……お先に",
+        "jump": "c696"
       },
       {
         "id": "c298",
@@ -12668,10 +12668,10 @@ const GAMES = [
       {
         "id": "c324",
         "name": "凛",
-        "text": "最終電車まであと12分よ、急いで。",
+        "text": "最終電車まであと",
         "face": "smile",
         "char": true,
-        "jump": "c46"
+        "jump": "c697"
       },
       {
         "id": "c325",
@@ -12708,8 +12708,8 @@ const GAMES = [
       {
         "id": "c330",
         "name": "真壁",
-        "text": "生データの提出も求められるらしい。",
-        "jump": "c85"
+        "text": "生データの提出も",
+        "jump": "c698"
       },
       {
         "id": "c331",
@@ -12762,10 +12762,10 @@ const GAMES = [
       {
         "id": "c338",
         "name": "凛",
-        "text": "来春から、他大学のポストに行くわ、",
+        "text": "来春から、他大学の",
         "face": "serious",
         "char": true,
-        "jump": "c536"
+        "jump": "c699"
       },
       {
         "id": "c339",
@@ -12826,10 +12826,10 @@ const GAMES = [
       {
         "id": "c347",
         "name": "凛",
-        "text": "本当に助かったわ、心から感謝する。",
+        "text": "本当に助かったわ、",
         "face": "sad",
         "char": true,
-        "jump": "c22"
+        "jump": "c700"
       },
       {
         "id": "c348",
@@ -15206,6 +15206,63 @@ const GAMES = [
         "char": true,
         "r18": true,
         "jump": "c473"
+      },
+      {
+        "id": "c693",
+        "name": "凛",
+        "text": "っ、悠太、悠太ぁ",
+        "face": "ecstasy",
+        "char": true,
+        "r18": true,
+        "jump": "c505"
+      },
+      {
+        "id": "c694",
+        "name": "悠太",
+        "text": "どうなるんですか、",
+        "jump": "c340"
+      },
+      {
+        "id": "c695",
+        "name": "悠太",
+        "text": "室一斉なんですか。",
+        "jump": "c93"
+      },
+      {
+        "id": "c696",
+        "name": "小野寺",
+        "text": "失礼します……。",
+        "jump": "c102"
+      },
+      {
+        "id": "c697",
+        "name": "凛",
+        "text": "12分よ、急いで。",
+        "face": "smile",
+        "char": true,
+        "jump": "c46"
+      },
+      {
+        "id": "c698",
+        "name": "真壁",
+        "text": "求められるらしい。",
+        "jump": "c85"
+      },
+      {
+        "id": "c699",
+        "name": "凛",
+        "text": "ポストに行くわ、",
+        "face": "serious",
+        "char": true,
+        "jump": "c536"
+      },
+      {
+        "id": "c700",
+        "name": "凛",
+        "text": "心から感謝する。",
+        "face": "sad",
+        "char": true,
+        "jump": "c22"
       }
     ]
   },
