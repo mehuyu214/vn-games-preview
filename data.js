@@ -2113,19 +2113,19 @@ const GAMES = [
       {
         "id": "a315",
         "name": "さくら",
-        "text": "もっと、悠太を感じたい……あんっ",
+        "text": "もっと、悠太を",
         "face": "ecstasy",
         "char": true,
         "r18": true,
-        "jump": "a260"
+        "jump": "a476"
       },
       {
         "id": "a316",
         "name": "さくら",
-        "text": "悠太も、昔よりずっと大人っぽいよ",
+        "text": "悠太も、昔よりずっ",
         "face": "smile",
         "char": true,
-        "jump": "a10"
+        "jump": "a477"
       },
       {
         "id": "a317",
@@ -2144,22 +2144,22 @@ const GAMES = [
       {
         "id": "a319",
         "name": "藤堂",
-        "text": "一週間、待ちます。それが限度です",
-        "jump": "a173"
+        "text": "一週間、待ちます。",
+        "jump": "a478"
       },
       {
         "id": "a320",
         "name": "藤堂",
-        "text": "分からないものは、大きく見えます",
-        "jump": "a180"
+        "text": "分からないものは、",
+        "jump": "a479"
       },
       {
         "id": "a321",
         "name": "さくら",
-        "text": "わたしはずっと、守り番だったの。",
+        "text": "わたしはずっと、",
         "face": "serious",
         "char": true,
-        "jump": "a303"
+        "jump": "a480"
       },
       {
         "id": "a322",
@@ -2209,8 +2209,8 @@ const GAMES = [
       {
         "id": "a328",
         "name": "藤堂",
-        "text": "あのフィルムは、私の家の恥です。",
-        "jump": "a305"
+        "text": "あのフィルムは、",
+        "jump": "a481"
       },
       {
         "id": "a329",
@@ -2223,18 +2223,18 @@ const GAMES = [
       {
         "id": "a330",
         "name": "さくら",
-        "text": "時間を置くほど、幸せが濃くなるの",
+        "text": "時間を置くほど、",
         "face": "laugh",
         "char": true,
-        "jump": "a275"
+        "jump": "a482"
       },
       {
         "id": "a331",
         "name": "さくら",
-        "text": "誰かを守れる子に、なりますように",
+        "text": "誰かを守れる子に、",
         "face": "smile",
         "char": true,
-        "jump": "a273"
+        "jump": "a483"
       },
       {
         "id": "a332",
@@ -3226,6 +3226,65 @@ const GAMES = [
         "name": "悠太",
         "text": "昼の顔でやる）",
         "jump": "a143"
+      },
+      {
+        "id": "a476",
+        "name": "さくら",
+        "text": "感じたい……あんっ",
+        "face": "ecstasy",
+        "char": true,
+        "r18": true,
+        "jump": "a260"
+      },
+      {
+        "id": "a477",
+        "name": "さくら",
+        "text": "と大人っぽいよ",
+        "face": "smile",
+        "char": true,
+        "jump": "a10"
+      },
+      {
+        "id": "a478",
+        "name": "藤堂",
+        "text": "それが限度です",
+        "jump": "a173"
+      },
+      {
+        "id": "a479",
+        "name": "藤堂",
+        "text": "大きく見えます",
+        "jump": "a180"
+      },
+      {
+        "id": "a480",
+        "name": "さくら",
+        "text": "守り番だったの。",
+        "face": "serious",
+        "char": true,
+        "jump": "a303"
+      },
+      {
+        "id": "a481",
+        "name": "藤堂",
+        "text": "私の家の恥です。",
+        "jump": "a305"
+      },
+      {
+        "id": "a482",
+        "name": "さくら",
+        "text": "幸せが濃くなるの",
+        "face": "laugh",
+        "char": true,
+        "jump": "a275"
+      },
+      {
+        "id": "a483",
+        "name": "さくら",
+        "text": "なりますように",
+        "face": "smile",
+        "char": true,
+        "jump": "a273"
       }
     ]
   },
