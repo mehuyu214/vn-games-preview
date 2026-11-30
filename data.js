@@ -11066,8 +11066,8 @@ const GAMES = [
         "name": "凛",
         "face": "smile",
         "char": true,
-        "text": "小野寺、あなたはもう帰りなさい。",
-        "jump": "c324"
+        "text": "小野寺、あなたはもう",
+        "jump": "c714"
       },
       {
         "id": "c46",
@@ -11146,8 +11146,8 @@ const GAMES = [
         "name": "凛",
         "face": "serious",
         "char": true,
-        "text": "正解よ。近づかないのが一番安全。",
-        "jump": "c442"
+        "text": "正解よ。",
+        "jump": "c715"
       },
       {
         "id": "c56",
@@ -11212,8 +11212,8 @@ const GAMES = [
       {
         "id": "c65",
         "name": "高峰",
-        "text": "ほう。誤差ゼロで進んでいるのかい",
-        "jump": "c488"
+        "text": "ほう。",
+        "jump": "c716"
       },
       {
         "id": "c66",
@@ -11334,8 +11334,8 @@ const GAMES = [
       {
         "id": "c84",
         "name": "真壁",
-        "text": "学会の事前照合が始まるそうだよ。",
-        "jump": "c330"
+        "text": "学会の事前照合が",
+        "jump": "c717"
       },
       {
         "id": "c85",
@@ -11439,8 +11439,8 @@ const GAMES = [
       {
         "id": "c99",
         "name": "小野寺",
-        "text": "せ、先輩！　私も今夜は残ります、",
-        "jump": "c310"
+        "text": "せ、先輩！　",
+        "jump": "c718"
       },
       {
         "id": "c100",
@@ -12045,8 +12045,8 @@ const GAMES = [
         "name": "凛",
         "face": "serious",
         "char": true,
-        "text": "真壁先生、教授。これが全てです。",
-        "jump": "c298"
+        "text": "真壁先生、教授。",
+        "jump": "c719"
       },
       {
         "id": "c187",
@@ -12071,8 +12071,8 @@ const GAMES = [
       {
         "id": "c190",
         "name": "高峰",
-        "text": "凛くん、小野寺くん。よく言った。",
-        "jump": "c376"
+        "text": "凛くん、小野寺くん。",
+        "jump": "c720"
       },
       {
         "id": "c191",
@@ -12142,8 +12142,8 @@ const GAMES = [
         "name": "凛",
         "face": "surprise",
         "char": true,
-        "text": "悠太、あなたは関係……ないはず、",
-        "jump": "c378"
+        "text": "悠太、あなたは関係",
+        "jump": "c721"
       },
       {
         "id": "c200",
@@ -15676,6 +15676,62 @@ const GAMES = [
         "name": "悠太",
         "text": "教授はずっと）",
         "jump": "c194"
+      },
+      {
+        "id": "c714",
+        "name": "凛",
+        "text": "帰りなさい。",
+        "face": "smile",
+        "char": true,
+        "jump": "c324"
+      },
+      {
+        "id": "c715",
+        "name": "凛",
+        "text": "近づかないのが一番安全。",
+        "face": "serious",
+        "char": true,
+        "jump": "c442"
+      },
+      {
+        "id": "c716",
+        "name": "高峰",
+        "text": "誤差ゼロで進んでいるのかい",
+        "jump": "c488"
+      },
+      {
+        "id": "c717",
+        "name": "真壁",
+        "text": "始まるそうだよ。",
+        "jump": "c330"
+      },
+      {
+        "id": "c718",
+        "name": "小野寺",
+        "text": "私も今夜は残ります、",
+        "jump": "c310"
+      },
+      {
+        "id": "c719",
+        "name": "凛",
+        "text": "これが全てです。",
+        "face": "serious",
+        "char": true,
+        "jump": "c298"
+      },
+      {
+        "id": "c720",
+        "name": "高峰",
+        "text": "よく言った。",
+        "jump": "c376"
+      },
+      {
+        "id": "c721",
+        "name": "凛",
+        "text": "……ないはず、",
+        "face": "surprise",
+        "char": true,
+        "jump": "c378"
       }
     ]
   },
