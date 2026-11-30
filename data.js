@@ -38,8 +38,8 @@ const GAMES = [
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "えっとね、ちょうど通りかかったの。",
-        "jump": "a325"
+        "text": "えっとね、ちょうど",
+        "jump": "a413"
       },
       {
         "id": "a05",
@@ -71,8 +71,8 @@ const GAMES = [
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "時間を置くと、像が浮かんでくるの。",
-        "jump": "a316"
+        "text": "時間を置くと、",
+        "jump": "a414"
       },
       {
         "id": "a10",
@@ -112,7 +112,8 @@ const GAMES = [
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "店主、ただいま。客じゃなくて、悠太"
+        "text": "店主、ただいま。",
+        "jump": "a415"
       },
       {
         "id": "a16",
@@ -225,8 +226,8 @@ const GAMES = [
       {
         "id": "a35",
         "name": "藤堂",
-        "text": "いえ。数十年前の未現像のロールを。",
-        "jump": "a301"
+        "text": "いえ。数十年前の",
+        "jump": "a416"
       },
       {
         "id": "a36",
@@ -285,7 +286,8 @@ const GAMES = [
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "……さ、仕事しよ。暗室、片付けるね"
+        "text": "……さ、仕事しよ。",
+        "jump": "a417"
       },
       {
         "id": "a46",
@@ -334,7 +336,8 @@ const GAMES = [
       {
         "id": "a51",
         "name": "悠太",
-        "text": "見えた。お前、嘘つくと左手が止まる"
+        "text": "見えた。お前、",
+        "jump": "a418"
       },
       {
         "id": "a52",
@@ -512,8 +515,8 @@ const GAMES = [
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "ねえ、個展のメイン写真、迷ってて。",
-        "jump": "a353"
+        "text": "ねえ、個展のメイン",
+        "jump": "a419"
       },
       {
         "id": "a82",
@@ -618,8 +621,8 @@ const GAMES = [
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "……ねえ悠太。この公園、覚えてる？",
-        "jump": "a326"
+        "text": "……ねえ悠太。",
+        "jump": "a420"
       },
       {
         "id": "a99",
@@ -2766,6 +2769,66 @@ const GAMES = [
         "face": "laugh",
         "char": true,
         "jump": "a13"
+      },
+      {
+        "id": "a413",
+        "name": "さくら",
+        "text": "通りかかったの。",
+        "face": "smile",
+        "char": true,
+        "jump": "a325"
+      },
+      {
+        "id": "a414",
+        "name": "さくら",
+        "text": "像が浮かんでくるの。",
+        "face": "smile",
+        "char": true,
+        "jump": "a316"
+      },
+      {
+        "id": "a415",
+        "name": "さくら",
+        "text": "客じゃなくて、悠太",
+        "face": "smile",
+        "char": true,
+        "jump": "a16"
+      },
+      {
+        "id": "a416",
+        "name": "藤堂",
+        "text": "未現像のロールを。",
+        "jump": "a301"
+      },
+      {
+        "id": "a417",
+        "name": "さくら",
+        "text": "暗室、片付けるね",
+        "face": "smile",
+        "char": true,
+        "jump": "a46"
+      },
+      {
+        "id": "a418",
+        "name": "悠太",
+        "text": "嘘つくと左手が止まる",
+        "jump": "a52"
+      },
+      {
+        "id": "a419",
+        "name": "さくら",
+        "text": "写真、迷ってて。",
+        "face": "smile",
+        "char": true,
+        "jump": "a353"
+      },
+      {
+        "id": "a420",
+        "name": "さくら",
+        "text": "この公園、覚えてる？",
+        "face": "smile",
+        "char": true,
+        "jump": "a326"
       }
     ]
   },
