@@ -26,7 +26,8 @@ const GAMES = [
         "name": "さくら",
         "face": "surprise",
         "char": true,
-        "text": "あ、悠太……！　ほんとに悠太だ"
+        "text": "あ、悠太……！　",
+        "jump": "a490"
       },
       {
         "id": "a03",
@@ -119,7 +120,8 @@ const GAMES = [
       {
         "id": "a16",
         "name": "ミキ",
-        "text": "え、悠太って、あの悠太先輩！？"
+        "text": "え、悠太って、",
+        "jump": "a491"
       },
       {
         "id": "a17",
@@ -141,14 +143,14 @@ const GAMES = [
       {
         "id": "a20",
         "name": "店主",
-        "text": "ワシは店主の権藤。よろしくな。",
-        "jump": "a372"
+        "text": "ワシは店主の権藤。",
+        "jump": "a492"
       },
       {
         "id": "a21",
         "name": "悠太",
-        "text": "（コーヒー……だよな、これ）。",
-        "jump": "a344"
+        "text": "（コーヒー……だよな、",
+        "jump": "a493"
       },
       {
         "id": "a22",
@@ -194,7 +196,8 @@ const GAMES = [
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "じゃあ、また会えるね。毎日でも"
+        "text": "じゃあ、また会えるね。",
+        "jump": "a494"
       },
       {
         "id": "a30",
@@ -361,14 +364,14 @@ const GAMES = [
         "name": "さくら",
         "face": "serious",
         "char": true,
-        "text": "うん。でも、悪いことじゃないの",
-        "jump": "a58"
+        "text": "うん。でも、",
+        "jump": "a495"
       },
       {
         "id": "a55",
         "name": "悠太",
-        "text": "（今聞いても、答えない顔だ）。",
-        "jump": "a322"
+        "text": "（今聞いても、答えない",
+        "jump": "a496"
       },
       {
         "id": "a56",
@@ -482,7 +485,8 @@ const GAMES = [
       {
         "id": "a74",
         "name": "ミキ",
-        "text": "はいはい、暗室で二人きり禁止ー"
+        "text": "はいはい、暗室で",
+        "jump": "a497"
       },
       {
         "id": "a75",
@@ -3328,6 +3332,60 @@ const GAMES = [
         "face": "serious",
         "char": true,
         "jump": "a38"
+      },
+      {
+        "id": "a490",
+        "name": "さくら",
+        "text": "ほんとに悠太だ",
+        "face": "surprise",
+        "char": true,
+        "jump": "a03"
+      },
+      {
+        "id": "a491",
+        "name": "ミキ",
+        "text": "あの悠太先輩！？",
+        "jump": "a17"
+      },
+      {
+        "id": "a492",
+        "name": "店主",
+        "text": "よろしくな。",
+        "jump": "a372"
+      },
+      {
+        "id": "a493",
+        "name": "悠太",
+        "text": "これ）。",
+        "jump": "a344"
+      },
+      {
+        "id": "a494",
+        "name": "さくら",
+        "text": "毎日でも",
+        "face": "smile",
+        "char": true,
+        "jump": "a30"
+      },
+      {
+        "id": "a495",
+        "name": "さくら",
+        "text": "悪いことじゃないの",
+        "face": "serious",
+        "char": true,
+        "jump": "a58"
+      },
+      {
+        "id": "a496",
+        "name": "悠太",
+        "text": "顔だ）。",
+        "jump": "a322"
+      },
+      {
+        "id": "a497",
+        "name": "ミキ",
+        "text": "二人きり禁止ー",
+        "jump": "a75"
       }
     ]
   },
