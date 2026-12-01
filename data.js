@@ -53,12 +53,14 @@ const GAMES = [
         "name": "さくら",
         "face": "laugh",
         "char": true,
-        "text": "おかえり、悠太。五年ぶりだね"
+        "text": "おかえり、悠太。",
+        "jump": "a549"
       },
       {
         "id": "a07",
         "name": "悠太",
-        "text": "ただいま。……綺麗になったな"
+        "text": "ただいま。……",
+        "jump": "a550"
       },
       {
         "id": "a08",
@@ -184,7 +186,8 @@ const GAMES = [
       {
         "id": "a27",
         "name": "ミキ",
-        "text": "で、悠太先輩は帰ってきたの？"
+        "text": "で、悠太先輩は",
+        "jump": "a551"
       },
       {
         "id": "a28",
@@ -239,7 +242,8 @@ const GAMES = [
       {
         "id": "a36",
         "name": "ミキ",
-        "text": "言い値！？　すご、太っ腹……"
+        "text": "言い値！？　",
+        "jump": "a552"
       },
       {
         "id": "a37",
@@ -259,7 +263,8 @@ const GAMES = [
         "name": "さくら",
         "face": "serious",
         "char": true,
-        "text": "ええ。一本も、残っていません"
+        "text": "ええ。一本も、",
+        "jump": "a553"
       },
       {
         "id": "a40",
@@ -424,7 +429,8 @@ const GAMES = [
       {
         "id": "a64",
         "name": "悠太",
-        "text": "（二杯目。胃が抗議している）"
+        "text": "（二杯目。",
+        "jump": "a554"
       },
       {
         "id": "a65",
@@ -480,7 +486,8 @@ const GAMES = [
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "そう。目を閉じても、できる？"
+        "text": "そう。目を閉じて",
+        "jump": "a555"
       },
       {
         "id": "a74",
@@ -510,7 +517,8 @@ const GAMES = [
       {
         "id": "a78",
         "name": "ミキ",
-        "text": "店主の昔話は三時間コースだよ"
+        "text": "店主の昔話は",
+        "jump": "a556"
       },
       {
         "id": "a79",
@@ -3774,6 +3782,60 @@ const GAMES = [
         "face": "smile",
         "char": true,
         "jump": "a299"
+      },
+      {
+        "id": "a549",
+        "name": "さくら",
+        "text": "五年ぶりだね",
+        "face": "laugh",
+        "char": true,
+        "jump": "a07"
+      },
+      {
+        "id": "a550",
+        "name": "悠太",
+        "text": "綺麗になったな",
+        "jump": "a08"
+      },
+      {
+        "id": "a551",
+        "name": "ミキ",
+        "text": "帰ってきたの？",
+        "jump": "a28"
+      },
+      {
+        "id": "a552",
+        "name": "ミキ",
+        "text": "すご、太っ腹……",
+        "jump": "a37"
+      },
+      {
+        "id": "a553",
+        "name": "さくら",
+        "text": "残っていません",
+        "face": "serious",
+        "char": true,
+        "jump": "a40"
+      },
+      {
+        "id": "a554",
+        "name": "悠太",
+        "text": "胃が抗議している）",
+        "jump": "a65"
+      },
+      {
+        "id": "a555",
+        "name": "さくら",
+        "text": "も、できる？",
+        "face": "smile",
+        "char": true,
+        "jump": "a74"
+      },
+      {
+        "id": "a556",
+        "name": "ミキ",
+        "text": "三時間コースだよ",
+        "jump": "a79"
       }
     ]
   },
