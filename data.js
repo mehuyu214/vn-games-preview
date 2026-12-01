@@ -25931,8 +25931,8 @@ const GAMES = [
       {
         "id": "e192",
         "name": "アラン",
-        "text": "使用人の判定、金の価値ありだ。",
-        "jump": "e341"
+        "text": "使用人の判定、",
+        "jump": "e553"
       },
       {
         "id": "e193",
@@ -25975,7 +25975,8 @@ const GAMES = [
       {
         "id": "e198",
         "name": "悠太",
-        "text": "何が怖いんですか、セレナさん。"
+        "text": "何が怖いんですか、",
+        "jump": "e554"
       },
       {
         "id": "e199",
@@ -26160,10 +26161,10 @@ const GAMES = [
       {
         "id": "e224",
         "name": "セレナ",
-        "text": "明日、わたくしは判定しますわ。",
+        "text": "明日、わたくしは",
         "face": "serious",
         "char": true,
-        "jump": "e444"
+        "jump": "e555"
       },
       {
         "id": "e225",
@@ -26204,8 +26205,8 @@ const GAMES = [
       {
         "id": "e229",
         "name": "ベルタ",
-        "text": "判定、その約束が鍵になります。",
-        "jump": "e446"
+        "text": "判定、その約束が",
+        "jump": "e556"
       },
       {
         "id": "e230",
@@ -26301,10 +26302,10 @@ const GAMES = [
       {
         "id": "e243",
         "name": "セレナ",
-        "text": "宛名が、先生の名前ですわ……。",
+        "text": "宛名が、先生の名前",
         "face": "surprise",
         "char": true,
-        "jump": "e387"
+        "jump": "e557"
       },
       {
         "id": "e244",
@@ -26415,11 +26416,11 @@ const GAMES = [
       {
         "id": "e259",
         "name": "セレナ",
-        "text": "あっ……悠太、優しく、して……",
+        "text": "あっ……悠太、",
         "face": "pleasure",
         "char": true,
         "r18": true,
-        "jump": "e453"
+        "jump": "e558"
       },
       {
         "id": "e260",
@@ -26536,10 +26537,10 @@ const GAMES = [
       {
         "id": "e276",
         "name": "セレナ",
-        "text": "先生の授業、楽しかったですわ。",
+        "text": "先生の授業、",
         "face": "cry",
         "char": true,
-        "jump": "e458"
+        "jump": "e559"
       },
       {
         "id": "e277",
@@ -26597,9 +26598,9 @@ const GAMES = [
       },
       {
         "id": "e286",
-        "end": true,
         "name": "悠太",
-        "text": "（いつか、きっと――今度こそ）"
+        "text": "（いつか、きっと",
+        "jump": "e560"
       },
       {
         "id": "e287",
@@ -28404,6 +28405,63 @@ const GAMES = [
         "name": "悠太",
         "text": "本気なんですか。",
         "jump": "e310"
+      },
+      {
+        "id": "e553",
+        "name": "アラン",
+        "text": "金の価値ありだ。",
+        "jump": "e341"
+      },
+      {
+        "id": "e554",
+        "name": "悠太",
+        "text": "セレナさん。",
+        "jump": "e199"
+      },
+      {
+        "id": "e555",
+        "name": "セレナ",
+        "text": "判定しますわ。",
+        "face": "serious",
+        "char": true,
+        "jump": "e444"
+      },
+      {
+        "id": "e556",
+        "name": "ベルタ",
+        "text": "鍵になります。",
+        "jump": "e446"
+      },
+      {
+        "id": "e557",
+        "name": "セレナ",
+        "text": "ですわ……。",
+        "face": "surprise",
+        "char": true,
+        "jump": "e387"
+      },
+      {
+        "id": "e558",
+        "name": "セレナ",
+        "text": "優しく、して……",
+        "face": "pleasure",
+        "char": true,
+        "r18": true,
+        "jump": "e453"
+      },
+      {
+        "id": "e559",
+        "name": "セレナ",
+        "text": "楽しかったですわ。",
+        "face": "cry",
+        "char": true,
+        "jump": "e458"
+      },
+      {
+        "id": "e560",
+        "name": "悠太",
+        "text": "――今度こそ）",
+        "end": true
       }
     ]
   }
