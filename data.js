@@ -12697,8 +12697,8 @@ const GAMES = [
       {
         "id": "c216",
         "name": "悠太",
-        "text": "小野寺さんは座っててください。",
-        "jump": "c337"
+        "text": "小野寺さんは座って",
+        "jump": "c760"
       },
       {
         "id": "c217",
@@ -12739,8 +12739,8 @@ const GAMES = [
       {
         "id": "c223",
         "name": "高峰",
-        "text": "助成金の継続が決まったそうだ。",
-        "jump": "c315"
+        "text": "助成金の継続が",
+        "jump": "c761"
       },
       {
         "id": "c224",
@@ -12902,8 +12902,8 @@ const GAMES = [
         "face": "pleasure",
         "char": true,
         "r18": true,
-        "text": "あっ……そこ、だめ……んんっ、",
-        "jump": "c503"
+        "text": "あっ……そこ、",
+        "jump": "c762"
       },
       {
         "id": "c246",
@@ -12948,8 +12948,8 @@ const GAMES = [
         "face": "ecstasy",
         "char": true,
         "r18": true,
-        "text": "全部、あなたの好きにしていい。",
-        "jump": "c475"
+        "text": "全部、あなたの好き",
+        "jump": "c763"
       },
       {
         "id": "c252",
@@ -12978,14 +12978,14 @@ const GAMES = [
         "face": "pleasure",
         "char": true,
         "r18": true,
-        "text": "はぁ……はぁ……誤差、ゼロ……",
-        "jump": "c476"
+        "text": "はぁ……はぁ……",
+        "jump": "c764"
       },
       {
         "id": "c256",
         "name": "悠太",
-        "text": "距離ゼロ、ですね。……凛さん、",
-        "jump": "c506"
+        "text": "距離ゼロ、ですね。",
+        "jump": "c765"
       },
       {
         "id": "c257",
@@ -13053,8 +13053,8 @@ const GAMES = [
         "name": "凛",
         "face": "love",
         "char": true,
-        "text": "悠太、この子の名前を考えたの。",
-        "jump": "c477"
+        "text": "悠太、この子の名前",
+        "jump": "c766"
       },
       {
         "id": "c267",
@@ -13401,8 +13401,8 @@ const GAMES = [
       {
         "id": "c318",
         "name": "悠太",
-        "text": "言えないことが、多すぎました、",
-        "jump": "c523"
+        "text": "言えないことが、",
+        "jump": "c767"
       },
       {
         "id": "c319",
@@ -16438,6 +16438,65 @@ const GAMES = [
         "name": "悠太",
         "text": "どころじゃない。",
         "jump": "c518"
+      },
+      {
+        "id": "c760",
+        "name": "悠太",
+        "text": "てください。",
+        "jump": "c337"
+      },
+      {
+        "id": "c761",
+        "name": "高峰",
+        "text": "決まったそうだ。",
+        "jump": "c315"
+      },
+      {
+        "id": "c762",
+        "name": "凛",
+        "text": "だめ……んんっ、",
+        "face": "pleasure",
+        "char": true,
+        "r18": true,
+        "jump": "c503"
+      },
+      {
+        "id": "c763",
+        "name": "凛",
+        "text": "にしていい。",
+        "face": "ecstasy",
+        "char": true,
+        "r18": true,
+        "jump": "c475"
+      },
+      {
+        "id": "c764",
+        "name": "凛",
+        "text": "誤差、ゼロ……",
+        "face": "pleasure",
+        "char": true,
+        "r18": true,
+        "jump": "c476"
+      },
+      {
+        "id": "c765",
+        "name": "悠太",
+        "text": "……凛さん、",
+        "jump": "c506"
+      },
+      {
+        "id": "c766",
+        "name": "凛",
+        "text": "を考えたの。",
+        "face": "love",
+        "char": true,
+        "jump": "c477"
+      },
+      {
+        "id": "c767",
+        "name": "悠太",
+        "text": "多すぎました、",
+        "jump": "c523"
       }
     ]
   },
