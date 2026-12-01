@@ -2469,16 +2469,16 @@ const GAMES = [
       {
         "id": "a361",
         "name": "藤堂",
-        "text": "古いフィルムのことで、伺いたく",
-        "jump": "a34"
+        "text": "古いフィルムのことで、",
+        "jump": "a546"
       },
       {
         "id": "a362",
         "name": "さくら",
-        "text": "迷ったら両方、って言うんだよね",
+        "text": "迷ったら両方、",
         "face": "laugh",
         "char": true,
-        "jump": "a84"
+        "jump": "a547"
       },
       {
         "id": "a363",
@@ -2489,10 +2489,10 @@ const GAMES = [
       {
         "id": "a364",
         "name": "さくら",
-        "text": "『灯里』。あかり、って読むの。",
+        "text": "『灯里』。",
         "face": "smile",
         "char": true,
-        "jump": "a299"
+        "jump": "a548"
       },
       {
         "id": "a365",
@@ -3752,6 +3752,28 @@ const GAMES = [
         "name": "藤堂",
         "text": "脅すどころか。",
         "jump": "a306"
+      },
+      {
+        "id": "a546",
+        "name": "藤堂",
+        "text": "伺いたく",
+        "jump": "a34"
+      },
+      {
+        "id": "a547",
+        "name": "さくら",
+        "text": "って言うんだよね",
+        "face": "laugh",
+        "char": true,
+        "jump": "a84"
+      },
+      {
+        "id": "a548",
+        "name": "さくら",
+        "text": "あかり、って読むの。",
+        "face": "smile",
+        "char": true,
+        "jump": "a299"
       }
     ]
   },
