@@ -2091,10 +2091,10 @@ const GAMES = [
       {
         "id": "a308",
         "name": "さくら",
-        "text": "好きです。ずっと、好きだった。",
+        "text": "好きです。ずっと、",
         "face": "serious",
         "char": true,
-        "jump": "a298"
+        "jump": "a530"
       },
       {
         "id": "a309",
@@ -2105,8 +2105,8 @@ const GAMES = [
       {
         "id": "a310",
         "name": "藤堂",
-        "text": "私は、穏便に済ませたいだけです",
-        "jump": "a169"
+        "text": "私は、穏便に",
+        "jump": "a531"
       },
       {
         "id": "a311",
@@ -2196,41 +2196,41 @@ const GAMES = [
       {
         "id": "a323",
         "name": "さくら",
-        "text": "藤堂さんの家族を、守ってたんだ",
+        "text": "藤堂さんの家族を、",
         "face": "cry",
         "char": true,
-        "jump": "a216"
+        "jump": "a532"
       },
       {
         "id": "a324",
         "name": "さくら",
-        "text": "悠太の全部、わたしにちょうだい",
+        "text": "悠太の全部、",
         "face": "ecstasy",
         "char": true,
         "r18": true,
-        "jump": "a262"
+        "jump": "a533"
       },
       {
         "id": "a325",
         "name": "さくら",
-        "text": "駅前の花屋さんに、用事があって",
+        "text": "駅前の花屋さんに、",
         "face": "smile",
         "char": true,
-        "jump": "a05"
+        "jump": "a534"
       },
       {
         "id": "a326",
         "name": "さくら",
-        "text": "夏休み、毎日ここで撮ってたよね",
+        "text": "夏休み、毎日ここで",
         "face": "smile",
         "char": true,
-        "jump": "a99"
+        "jump": "a535"
       },
       {
         "id": "a327",
         "name": "藤堂",
-        "text": "個展の件は、申し訳なく思います",
-        "jump": "a165"
+        "text": "個展の件は、",
+        "jump": "a536"
       },
       {
         "id": "a328",
@@ -2241,10 +2241,10 @@ const GAMES = [
       {
         "id": "a329",
         "name": "さくら",
-        "text": "昔から。さらっと、言うんだよね",
+        "text": "昔から。さらっと、",
         "face": "shy",
         "char": true,
-        "jump": "a184"
+        "jump": "a537"
       },
       {
         "id": "a330",
@@ -3635,6 +3635,67 @@ const GAMES = [
         "face": "serious",
         "char": true,
         "jump": "a195"
+      },
+      {
+        "id": "a530",
+        "name": "さくら",
+        "text": "好きだった。",
+        "face": "serious",
+        "char": true,
+        "jump": "a298"
+      },
+      {
+        "id": "a531",
+        "name": "藤堂",
+        "text": "済ませたいだけです",
+        "jump": "a169"
+      },
+      {
+        "id": "a532",
+        "name": "さくら",
+        "text": "守ってたんだ",
+        "face": "cry",
+        "char": true,
+        "jump": "a216"
+      },
+      {
+        "id": "a533",
+        "name": "さくら",
+        "text": "わたしにちょうだい",
+        "face": "ecstasy",
+        "char": true,
+        "r18": true,
+        "jump": "a262"
+      },
+      {
+        "id": "a534",
+        "name": "さくら",
+        "text": "用事があって",
+        "face": "smile",
+        "char": true,
+        "jump": "a05"
+      },
+      {
+        "id": "a535",
+        "name": "さくら",
+        "text": "撮ってたよね",
+        "face": "smile",
+        "char": true,
+        "jump": "a99"
+      },
+      {
+        "id": "a536",
+        "name": "藤堂",
+        "text": "申し訳なく思います",
+        "jump": "a165"
+      },
+      {
+        "id": "a537",
+        "name": "さくら",
+        "text": "言うんだよね",
+        "face": "shy",
+        "char": true,
+        "jump": "a184"
       }
     ]
   },
