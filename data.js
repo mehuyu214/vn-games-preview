@@ -2273,18 +2273,18 @@ const GAMES = [
       {
         "id": "a333",
         "name": "さくら",
-        "text": "悠太の笑顔って、もっと困った顔",
+        "text": "悠太の笑顔って、",
         "face": "smile",
         "char": true,
-        "jump": "a90"
+        "jump": "a538"
       },
       {
         "id": "a334",
         "name": "さくら",
-        "text": "でも、渡しもしない。それも約束",
+        "text": "でも、渡しもしない。",
         "face": "serious",
         "char": true,
-        "jump": "a172"
+        "jump": "a539"
       },
       {
         "id": "a335",
@@ -2295,8 +2295,8 @@ const GAMES = [
       {
         "id": "a336",
         "name": "悠太",
-        "text": "隠蔽じゃなく、庇護だったんだな",
-        "jump": "a217"
+        "text": "隠蔽じゃなく、",
+        "jump": "a540"
       },
       {
         "id": "a337",
@@ -2331,8 +2331,8 @@ const GAMES = [
       {
         "id": "a341",
         "name": "藤堂",
-        "text": "おかげで、家も静かになりました",
-        "jump": "a287"
+        "text": "おかげで、家も",
+        "jump": "a541"
       },
       {
         "id": "a342",
@@ -2349,8 +2349,8 @@ const GAMES = [
       {
         "id": "a344",
         "name": "悠太",
-        "text": "……いただきます。濃い、ですね",
-        "jump": "a22"
+        "text": "……いただきます。",
+        "jump": "a542"
       },
       {
         "id": "a345",
@@ -2389,10 +2389,10 @@ const GAMES = [
       {
         "id": "a350",
         "name": "さくら",
-        "text": "おじいちゃんを、恨んでたんだね",
+        "text": "おじいちゃんを、",
         "face": "sad",
         "char": true,
-        "jump": "a218"
+        "jump": "a543"
       },
       {
         "id": "a351",
@@ -2427,10 +2427,10 @@ const GAMES = [
       {
         "id": "a355",
         "name": "さくら",
-        "text": "詳しくは、まだ言えない。ごめん",
+        "text": "詳しくは、",
         "face": "serious",
         "char": true,
-        "jump": "a144"
+        "jump": "a544"
       },
       {
         "id": "a356",
@@ -2443,8 +2443,8 @@ const GAMES = [
       {
         "id": "a357",
         "name": "藤堂",
-        "text": "先代は、我が家を脅すどころか。",
-        "jump": "a306"
+        "text": "先代は、我が家を",
+        "jump": "a545"
       },
       {
         "id": "a358",
@@ -3696,6 +3696,62 @@ const GAMES = [
         "face": "shy",
         "char": true,
         "jump": "a184"
+      },
+      {
+        "id": "a538",
+        "name": "さくら",
+        "text": "もっと困った顔",
+        "face": "smile",
+        "char": true,
+        "jump": "a90"
+      },
+      {
+        "id": "a539",
+        "name": "さくら",
+        "text": "それも約束",
+        "face": "serious",
+        "char": true,
+        "jump": "a172"
+      },
+      {
+        "id": "a540",
+        "name": "悠太",
+        "text": "庇護だったんだな",
+        "jump": "a217"
+      },
+      {
+        "id": "a541",
+        "name": "藤堂",
+        "text": "静かになりました",
+        "jump": "a287"
+      },
+      {
+        "id": "a542",
+        "name": "悠太",
+        "text": "濃い、ですね",
+        "jump": "a22"
+      },
+      {
+        "id": "a543",
+        "name": "さくら",
+        "text": "恨んでたんだね",
+        "face": "sad",
+        "char": true,
+        "jump": "a218"
+      },
+      {
+        "id": "a544",
+        "name": "さくら",
+        "text": "まだ言えない。ごめん",
+        "face": "serious",
+        "char": true,
+        "jump": "a144"
+      },
+      {
+        "id": "a545",
+        "name": "藤堂",
+        "text": "脅すどころか。",
+        "jump": "a306"
       }
     ]
   },
