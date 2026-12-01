@@ -11222,8 +11222,8 @@ const GAMES = [
         "name": "凛",
         "face": "serious",
         "char": true,
-        "text": "悠太、そっちの照合は進んでる。",
-        "jump": "c303"
+        "text": "悠太、そっちの",
+        "jump": "c744"
       },
       {
         "id": "c05",
@@ -11256,8 +11256,8 @@ const GAMES = [
       {
         "id": "c09",
         "name": "悠太",
-        "text": "（小野寺さん、今日も謝罪の回転",
-        "jump": "c481"
+        "text": "（小野寺さん、今日",
+        "jump": "c745"
       },
       {
         "id": "c10",
@@ -11350,8 +11350,8 @@ const GAMES = [
         "name": "凛",
         "face": "sad",
         "char": true,
-        "text": "いいの。……ありがとう、悠太。",
-        "jump": "c347"
+        "text": "いいの。……",
+        "jump": "c746"
       },
       {
         "id": "c22",
@@ -11578,8 +11578,8 @@ const GAMES = [
         "name": "凛",
         "face": "smile",
         "char": true,
-        "text": "……再現性の高い、いい返事ね。",
-        "jump": "c485"
+        "text": "……再現性の高い、",
+        "jump": "c747"
       },
       {
         "id": "c54",
@@ -11598,16 +11598,16 @@ const GAMES = [
       {
         "id": "c56",
         "name": "悠太",
-        "text": "じゃあ、なんでそんな寂しそうな",
-        "jump": "c486"
+        "text": "じゃあ、なんで",
+        "jump": "c748"
       },
       {
         "id": "c57",
         "name": "凛",
         "face": "sad",
         "char": true,
-        "text": "気のせいよ。データの見すぎで、",
-        "jump": "c443"
+        "text": "気のせいよ。",
+        "jump": "c749"
       },
       {
         "id": "c58",
@@ -11721,8 +11721,8 @@ const GAMES = [
       {
         "id": "c75",
         "name": "小野寺",
-        "text": "違いますよね！　そうですよね、",
-        "jump": "c306"
+        "text": "違いますよね！",
+        "jump": "c750"
       },
       {
         "id": "c76",
@@ -11774,8 +11774,8 @@ const GAMES = [
         "name": "凛",
         "face": "serious",
         "char": true,
-        "text": "真壁先生。何かご用でしょうか、",
-        "jump": "c358"
+        "text": "真壁先生。",
+        "jump": "c751"
       },
       {
         "id": "c84",
@@ -16330,6 +16330,64 @@ const GAMES = [
         "name": "悠太",
         "text": "凛さん。",
         "jump": "c108"
+      },
+      {
+        "id": "c744",
+        "name": "凛",
+        "text": "照合は進んでる。",
+        "face": "serious",
+        "char": true,
+        "jump": "c303"
+      },
+      {
+        "id": "c745",
+        "name": "悠太",
+        "text": "も謝罪の回転",
+        "jump": "c481"
+      },
+      {
+        "id": "c746",
+        "name": "凛",
+        "text": "ありがとう、悠太。",
+        "face": "sad",
+        "char": true,
+        "jump": "c347"
+      },
+      {
+        "id": "c747",
+        "name": "凛",
+        "text": "いい返事ね。",
+        "face": "smile",
+        "char": true,
+        "jump": "c485"
+      },
+      {
+        "id": "c748",
+        "name": "悠太",
+        "text": "そんな寂しそうな",
+        "jump": "c486"
+      },
+      {
+        "id": "c749",
+        "name": "凛",
+        "text": "データの見すぎで、",
+        "face": "sad",
+        "char": true,
+        "jump": "c443"
+      },
+      {
+        "id": "c750",
+        "name": "小野寺",
+        "text": "　そうですよね、",
+        "jump": "c306"
+      },
+      {
+        "id": "c751",
+        "name": "凛",
+        "text": "何かご用でしょうか、",
+        "face": "serious",
+        "char": true,
+        "jump": "c358"
       }
     ]
   },
