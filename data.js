@@ -1108,7 +1108,8 @@ const GAMES = [
         "name": "さくら",
         "face": "angry",
         "char": true,
-        "text": "……やっぱり、あなただったんだ"
+        "text": "……やっぱり、",
+        "jump": "a514"
       },
       {
         "id": "a166",
@@ -1314,8 +1315,8 @@ const GAMES = [
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "うん。でも、もう一人じゃない。",
-        "jump": "a356"
+        "text": "うん。でも、",
+        "jump": "a515"
       },
       {
         "id": "a197",
@@ -1381,7 +1382,8 @@ const GAMES = [
       {
         "id": "a204",
         "name": "悠太",
-        "text": "（楽、の声が一番、平らだった）"
+        "text": "（楽、の声が",
+        "jump": "a516"
       },
       {
         "id": "a205",
@@ -1471,8 +1473,8 @@ const GAMES = [
         "name": "さくら",
         "face": "sad",
         "char": true,
-        "text": "藤堂さんは、真逆だと思ってた。",
-        "jump": "a350"
+        "text": "藤堂さんは、",
+        "jump": "a517"
       },
       {
         "id": "a218",
@@ -1503,8 +1505,8 @@ const GAMES = [
       {
         "id": "a222",
         "name": "店主",
-        "text": "あの人はな、口の堅い男だった。",
-        "jump": "a337"
+        "text": "あの人はな、",
+        "jump": "a518"
       },
       {
         "id": "a223",
@@ -1522,13 +1524,14 @@ const GAMES = [
       {
         "id": "a225",
         "name": "藤堂",
-        "text": "……皆さんで、決めてください。",
-        "jump": "a358"
+        "text": "……皆さんで、",
+        "jump": "a519"
       },
       {
         "id": "a226",
         "name": "ミキ",
-        "text": "よかった……ほんと、よかったね"
+        "text": "よかった……",
+        "jump": "a520"
       },
       {
         "id": "a227",
@@ -1648,8 +1651,8 @@ const GAMES = [
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "みんなのおかげ。……ねえ悠太。",
-        "jump": "a368"
+        "text": "みんなのおかげ。",
+        "jump": "a521"
       },
       {
         "id": "a244",
@@ -3509,6 +3512,62 @@ const GAMES = [
         "name": "藤堂",
         "text": "失礼します",
         "jump": "a163"
+      },
+      {
+        "id": "a514",
+        "name": "さくら",
+        "text": "あなただったんだ",
+        "face": "angry",
+        "char": true,
+        "jump": "a166"
+      },
+      {
+        "id": "a515",
+        "name": "さくら",
+        "text": "もう一人じゃない。",
+        "face": "smile",
+        "char": true,
+        "jump": "a356"
+      },
+      {
+        "id": "a516",
+        "name": "悠太",
+        "text": "一番、平らだった）",
+        "jump": "a205"
+      },
+      {
+        "id": "a517",
+        "name": "さくら",
+        "text": "真逆だと思ってた。",
+        "face": "sad",
+        "char": true,
+        "jump": "a350"
+      },
+      {
+        "id": "a518",
+        "name": "店主",
+        "text": "口の堅い男だった。",
+        "jump": "a337"
+      },
+      {
+        "id": "a519",
+        "name": "藤堂",
+        "text": "決めてください。",
+        "jump": "a358"
+      },
+      {
+        "id": "a520",
+        "name": "ミキ",
+        "text": "ほんと、よかったね",
+        "jump": "a227"
+      },
+      {
+        "id": "a521",
+        "name": "さくら",
+        "text": "……ねえ悠太。",
+        "face": "smile",
+        "char": true,
+        "jump": "a368"
       }
     ]
   },
