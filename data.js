@@ -614,8 +614,8 @@ const GAMES = [
       {
         "id": "a93",
         "name": "ミキ",
-        "text": "店主が昼寝。で、抜けてきた。",
-        "jump": "a373"
+        "text": "店主が昼寝。",
+        "jump": "a557"
       },
       {
         "id": "a94",
@@ -747,7 +747,8 @@ const GAMES = [
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "いいの。写真は、逃げないから"
+        "text": "いいの。写真は、",
+        "jump": "a558"
       },
       {
         "id": "a114",
@@ -830,7 +831,8 @@ const GAMES = [
       {
         "id": "a124",
         "name": "悠太",
-        "text": "店主、壁一面、借りられますか"
+        "text": "店主、壁一面、",
+        "jump": "a559"
       },
       {
         "id": "a125",
@@ -889,13 +891,14 @@ const GAMES = [
         "name": "さくら",
         "face": "serious",
         "char": true,
-        "text": "……よいしょ。ここなら、誰も"
+        "text": "……よいしょ。",
+        "jump": "a560"
       },
       {
         "id": "a134",
         "name": "悠太",
-        "text": "（あの缶を、移してるのか）。",
-        "jump": "a347"
+        "text": "（あの缶を、移して",
+        "jump": "a561"
       },
       {
         "id": "a135",
@@ -946,15 +949,16 @@ const GAMES = [
         "name": "さくら",
         "face": "serious",
         "char": true,
-        "text": "……うん。たぶん、これのこと"
+        "text": "……うん。たぶん、",
+        "jump": "a562"
       },
       {
         "id": "a141",
         "name": "さくら",
         "face": "serious",
         "char": true,
-        "text": "約束なの。おじいちゃんとの。",
-        "jump": "a355"
+        "text": "約束なの。",
+        "jump": "a563"
       },
       {
         "id": "a142",
@@ -1016,8 +1020,8 @@ const GAMES = [
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "うん。……おじいちゃんはね。",
-        "jump": "a317"
+        "text": "うん。……",
+        "jump": "a564"
       },
       {
         "id": "a151",
@@ -3836,6 +3840,64 @@ const GAMES = [
         "name": "ミキ",
         "text": "三時間コースだよ",
         "jump": "a79"
+      },
+      {
+        "id": "a557",
+        "name": "ミキ",
+        "text": "で、抜けてきた。",
+        "jump": "a373"
+      },
+      {
+        "id": "a558",
+        "name": "さくら",
+        "text": "逃げないから",
+        "face": "smile",
+        "char": true,
+        "jump": "a114"
+      },
+      {
+        "id": "a559",
+        "name": "悠太",
+        "text": "借りられますか",
+        "jump": "a125"
+      },
+      {
+        "id": "a560",
+        "name": "さくら",
+        "text": "ここなら、誰も",
+        "face": "serious",
+        "char": true,
+        "jump": "a134"
+      },
+      {
+        "id": "a561",
+        "name": "悠太",
+        "text": "るのか）。",
+        "jump": "a347"
+      },
+      {
+        "id": "a562",
+        "name": "さくら",
+        "text": "これのこと",
+        "face": "serious",
+        "char": true,
+        "jump": "a141"
+      },
+      {
+        "id": "a563",
+        "name": "さくら",
+        "text": "おじいちゃんとの。",
+        "face": "serious",
+        "char": true,
+        "jump": "a355"
+      },
+      {
+        "id": "a564",
+        "name": "さくら",
+        "text": "おじいちゃんはね。",
+        "face": "smile",
+        "char": true,
+        "jump": "a317"
       }
     ]
   },
