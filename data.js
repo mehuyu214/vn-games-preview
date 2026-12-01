@@ -23905,10 +23905,10 @@ const GAMES = [
       {
         "id": "e15",
         "name": "セレナ",
-        "text": "ペラペラは失礼な言い方ですわね、",
+        "text": "ペラペラは失礼な",
         "face": "shy",
         "char": true,
-        "jump": "e396"
+        "jump": "e532"
       },
       {
         "id": "e16",
@@ -24063,8 +24063,8 @@ const GAMES = [
       {
         "id": "e38",
         "name": "悠太",
-        "text": "漱石が、まぐれで読めるものですか",
-        "jump": "e399"
+        "text": "漱石が、まぐれで",
+        "jump": "e533"
       },
       {
         "id": "e39",
@@ -24091,10 +24091,10 @@ const GAMES = [
       {
         "id": "e42",
         "name": "セレナ",
-        "text": "……見てしまいましたわね、先生。",
+        "text": "……見てしまいましたわね、",
         "face": "smile",
         "char": true,
-        "jump": "e400"
+        "jump": "e534"
       },
       {
         "id": "e43",
@@ -24257,8 +24257,8 @@ const GAMES = [
       {
         "id": "e65",
         "name": "グレゴリー",
-        "text": "契約書、第七条をご確認ください、",
-        "jump": "e409"
+        "text": "契約書、第七条を",
+        "jump": "e535"
       },
       {
         "id": "e66",
@@ -24686,10 +24686,10 @@ const GAMES = [
       {
         "id": "e127",
         "name": "セレナ",
-        "text": "先生！　ありがとうございますわ、",
+        "text": "先生！　",
         "face": "laugh",
         "char": true,
-        "jump": "e365"
+        "jump": "e536"
       },
       {
         "id": "e128",
@@ -24914,9 +24914,10 @@ const GAMES = [
       {
         "id": "e160",
         "name": "セレナ",
-        "text": "ごめんなさい、先生。黙っていて。",
+        "text": "ごめんなさい、先生。",
         "face": "sad",
-        "char": true
+        "char": true,
+        "jump": "e537"
       },
       {
         "id": "e161",
@@ -25233,8 +25234,8 @@ const GAMES = [
       {
         "id": "e205",
         "name": "悠太",
-        "text": "セレナ。俺は、あなたが好きです。",
-        "jump": "e380"
+        "text": "セレナ。俺は、",
+        "jump": "e538"
       },
       {
         "id": "e206",
@@ -25425,9 +25426,10 @@ const GAMES = [
       {
         "id": "e232",
         "name": "セレナ",
-        "text": "……はい。おやすみなさい、先生。",
+        "text": "……はい。",
         "face": "sad",
-        "char": true
+        "char": true,
+        "jump": "e539"
       },
       {
         "id": "e233",
@@ -27460,6 +27462,64 @@ const GAMES = [
         "name": "悠太",
         "text": "俺も、楽しかった。",
         "jump": "e278"
+      },
+      {
+        "id": "e532",
+        "name": "セレナ",
+        "text": "言い方ですわね、",
+        "face": "shy",
+        "char": true,
+        "jump": "e396"
+      },
+      {
+        "id": "e533",
+        "name": "悠太",
+        "text": "読めるものですか",
+        "jump": "e399"
+      },
+      {
+        "id": "e534",
+        "name": "セレナ",
+        "text": "先生。",
+        "face": "smile",
+        "char": true,
+        "jump": "e400"
+      },
+      {
+        "id": "e535",
+        "name": "グレゴリー",
+        "text": "ご確認ください、",
+        "jump": "e409"
+      },
+      {
+        "id": "e536",
+        "name": "セレナ",
+        "text": "ありがとうございますわ、",
+        "face": "laugh",
+        "char": true,
+        "jump": "e365"
+      },
+      {
+        "id": "e537",
+        "name": "セレナ",
+        "text": "黙っていて。",
+        "face": "sad",
+        "char": true,
+        "jump": "e161"
+      },
+      {
+        "id": "e538",
+        "name": "悠太",
+        "text": "あなたが好きです。",
+        "jump": "e380"
+      },
+      {
+        "id": "e539",
+        "name": "セレナ",
+        "text": "おやすみなさい、先生。",
+        "face": "sad",
+        "char": true,
+        "jump": "e233"
       }
     ]
   }
