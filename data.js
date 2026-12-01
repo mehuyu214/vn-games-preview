@@ -1672,8 +1672,8 @@ const GAMES = [
         "name": "さくら",
         "face": "serious",
         "char": true,
-        "text": "悠太。わたし、嘘つかないから。",
-        "jump": "a359"
+        "text": "悠太。わたし、",
+        "jump": "a522"
       },
       {
         "id": "a247",
@@ -1720,7 +1720,8 @@ const GAMES = [
         "name": "さくら",
         "face": "shy",
         "char": true,
-        "text": "緊張、してる。わたし、初めてで"
+        "text": "緊張、してる。",
+        "jump": "a523"
       },
       {
         "id": "a254",
@@ -1745,9 +1746,9 @@ const GAMES = [
         "name": "さくら",
         "face": "pleasure",
         "char": true,
-        "text": "んっ……恥ずかしい、見ないで。",
+        "text": "んっ……恥ずかしい、",
         "r18": true,
-        "jump": "a338"
+        "jump": "a524"
       },
       {
         "id": "a258",
@@ -1822,12 +1823,14 @@ const GAMES = [
         "name": "さくら",
         "face": "love",
         "char": true,
-        "text": "うん。お腹に、赤ちゃんがいるの"
+        "text": "うん。お腹に、",
+        "jump": "a525"
       },
       {
         "id": "a269",
         "name": "ミキ",
-        "text": "えええ！？　あたし叔母さん！？"
+        "text": "えええ！？　",
+        "jump": "a526"
       },
       {
         "id": "a270",
@@ -1873,8 +1876,8 @@ const GAMES = [
         "name": "さくら",
         "face": "love",
         "char": true,
-        "text": "悠太、灯里。わたしたち家族だね",
-        "end": true
+        "text": "悠太、灯里。",
+        "jump": "a527"
       },
       {
         "id": "a277",
@@ -1967,7 +1970,8 @@ const GAMES = [
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "ねえ、悠太。来年も桜、撮ろうね"
+        "text": "ねえ、悠太。",
+        "jump": "a528"
       },
       {
         "id": "a291",
@@ -2051,10 +2055,10 @@ const GAMES = [
       {
         "id": "a303",
         "name": "さくら",
-        "text": "悠太が来るまで、誰にも渡さずに",
+        "text": "悠太が来るまで、",
         "face": "serious",
         "char": true,
-        "jump": "a195"
+        "jump": "a529"
       },
       {
         "id": "a304",
@@ -3568,6 +3572,69 @@ const GAMES = [
         "face": "smile",
         "char": true,
         "jump": "a368"
+      },
+      {
+        "id": "a522",
+        "name": "さくら",
+        "text": "嘘つかないから。",
+        "face": "serious",
+        "char": true,
+        "jump": "a359"
+      },
+      {
+        "id": "a523",
+        "name": "さくら",
+        "text": "わたし、初めてで",
+        "face": "shy",
+        "char": true,
+        "jump": "a254"
+      },
+      {
+        "id": "a524",
+        "name": "さくら",
+        "text": "見ないで。",
+        "face": "pleasure",
+        "char": true,
+        "r18": true,
+        "jump": "a338"
+      },
+      {
+        "id": "a525",
+        "name": "さくら",
+        "text": "赤ちゃんがいるの",
+        "face": "love",
+        "char": true,
+        "jump": "a269"
+      },
+      {
+        "id": "a526",
+        "name": "ミキ",
+        "text": "あたし叔母さん！？",
+        "jump": "a270"
+      },
+      {
+        "id": "a527",
+        "name": "さくら",
+        "text": "わたしたち家族だね",
+        "face": "love",
+        "char": true,
+        "end": true
+      },
+      {
+        "id": "a528",
+        "name": "さくら",
+        "text": "来年も桜、撮ろうね",
+        "face": "smile",
+        "char": true,
+        "jump": "a291"
+      },
+      {
+        "id": "a529",
+        "name": "さくら",
+        "text": "誰にも渡さずに",
+        "face": "serious",
+        "char": true,
+        "jump": "a195"
       }
     ]
   },
