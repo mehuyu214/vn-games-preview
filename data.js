@@ -784,7 +784,8 @@ const GAMES = [
         "name": "さくら",
         "face": "sad",
         "char": true,
-        "text": "……言えない。今は、言えないの"
+        "text": "……言えない。",
+        "jump": "a506"
       },
       {
         "id": "a119",
@@ -801,7 +802,8 @@ const GAMES = [
       {
         "id": "a121",
         "name": "悠太",
-        "text": "お前の平らな声が、そう言ってる"
+        "text": "お前の平らな声が、",
+        "jump": "a507"
       },
       {
         "id": "a122",
@@ -963,14 +965,16 @@ const GAMES = [
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "ねえ悠太。明日の夜、空いてる？"
+        "text": "ねえ悠太。",
+        "jump": "a508"
       },
       {
         "id": "a145",
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "公園で、星を撮るの。付き合って"
+        "text": "公園で、星を撮るの。",
+        "jump": "a509"
       },
       {
         "id": "a146",
@@ -991,7 +995,8 @@ const GAMES = [
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "おじいちゃんの話、してもいい？"
+        "text": "おじいちゃんの話、",
+        "jump": "a510"
       },
       {
         "id": "a149",
@@ -1029,8 +1034,8 @@ const GAMES = [
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "フィルムの一枚目に写ってる人。",
-        "jump": "a380"
+        "text": "フィルムの一枚目",
+        "jump": "a511"
       },
       {
         "id": "a155",
@@ -1049,7 +1054,8 @@ const GAMES = [
       {
         "id": "a157",
         "name": "悠太",
-        "text": "ああ。偶然、通りかかったんだろ"
+        "text": "ああ。偶然、",
+        "jump": "a512"
       },
       {
         "id": "a158",
@@ -1082,7 +1088,8 @@ const GAMES = [
       {
         "id": "a162",
         "name": "藤堂",
-        "text": "おはようございます。失礼します"
+        "text": "おはようございます。",
+        "jump": "a513"
       },
       {
         "id": "a163",
@@ -3444,6 +3451,64 @@ const GAMES = [
         "name": "ミキ",
         "text": "会場に文句言ってくる！",
         "jump": "a111"
+      },
+      {
+        "id": "a506",
+        "name": "さくら",
+        "text": "今は、言えないの",
+        "face": "sad",
+        "char": true,
+        "jump": "a119"
+      },
+      {
+        "id": "a507",
+        "name": "悠太",
+        "text": "そう言ってる",
+        "jump": "a122"
+      },
+      {
+        "id": "a508",
+        "name": "さくら",
+        "text": "明日の夜、空いてる？",
+        "face": "smile",
+        "char": true,
+        "jump": "a145"
+      },
+      {
+        "id": "a509",
+        "name": "さくら",
+        "text": "付き合って",
+        "face": "smile",
+        "char": true,
+        "jump": "a146"
+      },
+      {
+        "id": "a510",
+        "name": "さくら",
+        "text": "してもいい？",
+        "face": "smile",
+        "char": true,
+        "jump": "a149"
+      },
+      {
+        "id": "a511",
+        "name": "さくら",
+        "text": "に写ってる人。",
+        "face": "smile",
+        "char": true,
+        "jump": "a380"
+      },
+      {
+        "id": "a512",
+        "name": "悠太",
+        "text": "通りかかったんだろ",
+        "jump": "a158"
+      },
+      {
+        "id": "a513",
+        "name": "藤堂",
+        "text": "失礼します",
+        "jump": "a163"
       }
     ]
   },
