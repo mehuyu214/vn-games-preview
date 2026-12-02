@@ -21,4 +21,4 @@ for (const gid of ['sakura', 'misaki', 'rin', 'serena', 'yuna']) {
   const c15 = dlg.filter(s => s.text.length > 14).map(s => s.id);
   console.log(`${gid}: 台詞13字=${c13.length}件 ${c13.join(',')} / 14字=${c14.length}件 ${c14.join(',')} / 15字超=${c15.length}件`);
 }
-for (const id of ['a06', 'a07', 'a27', 'a36', 'a39', 'a64', 'a73', 'a78']) dump(id);
+for (const id of ['a166', 'a182', 'a184', 'a188', 'a205', 'a212', 'a218', 'a221']) dump(id);
