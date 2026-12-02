@@ -2391,8 +2391,8 @@ const GAMES = [
       {
         "id": "a342",
         "name": "藤堂",
-        "text": "金額は、言い値で構いません",
-        "jump": "a36"
+        "text": "金額は、言い値",
+        "jump": "a642"
       },
       {
         "id": "a343",
@@ -2457,10 +2457,10 @@ const GAMES = [
       {
         "id": "a352",
         "name": "さくら",
-        "text": "ごめん。今は、まだ言えない",
+        "text": "ごめん。今は、",
         "face": "sad",
         "char": true,
-        "jump": "a53"
+        "jump": "a643"
       },
       {
         "id": "a353",
@@ -2517,8 +2517,8 @@ const GAMES = [
       {
         "id": "a360",
         "name": "ミキ",
-        "text": "遠く見てるよね。最近ずっと",
-        "jump": "a284"
+        "text": "遠く見てるよね",
+        "jump": "a644"
       },
       {
         "id": "a361",
@@ -2559,10 +2559,10 @@ const GAMES = [
       {
         "id": "a366",
         "name": "さくら",
-        "text": "駅の日のこと。ほんとのこと",
+        "text": "駅の日のこと。",
         "face": "serious",
         "char": true,
-        "jump": "a189"
+        "jump": "a645"
       },
       {
         "id": "a367",
@@ -2587,10 +2587,10 @@ const GAMES = [
       {
         "id": "a370",
         "name": "さくら",
-        "text": "わたしも、怖いけど。見たい",
+        "text": "わたしも、怖いけど",
         "face": "laugh",
         "char": true,
-        "jump": "a206"
+        "jump": "a646"
       },
       {
         "id": "a371",
@@ -2645,10 +2645,10 @@ const GAMES = [
       {
         "id": "a378",
         "name": "さくら",
-        "text": "……見ちゃったんだ。そっか",
+        "text": "……見ちゃったんだ",
         "face": "confused",
         "char": true,
-        "jump": "a139"
+        "jump": "a647"
       },
       {
         "id": "a379",
@@ -2811,8 +2811,8 @@ const GAMES = [
       {
         "id": "a403",
         "name": "悠太",
-        "text": "被害が国際的になってきた）",
-        "jump": "a232"
+        "text": "被害が国際的に",
+        "jump": "a648"
       },
       {
         "id": "a404",
@@ -2856,8 +2856,8 @@ const GAMES = [
       {
         "id": "a409",
         "name": "藤堂",
-        "text": "取り返しのつかない写真だと",
-        "jump": "a178"
+        "text": "取り返しの",
+        "jump": "a649"
       },
       {
         "id": "a410",
@@ -4471,6 +4471,62 @@ const GAMES = [
         "name": "悠太",
         "text": "。空の暗室で",
         "jump": "a274"
+      },
+      {
+        "id": "a642",
+        "name": "藤堂",
+        "text": "で構いません",
+        "jump": "a36"
+      },
+      {
+        "id": "a643",
+        "name": "さくら",
+        "text": "まだ言えない",
+        "face": "sad",
+        "char": true,
+        "jump": "a53"
+      },
+      {
+        "id": "a644",
+        "name": "ミキ",
+        "text": "。最近ずっと",
+        "jump": "a284"
+      },
+      {
+        "id": "a645",
+        "name": "さくら",
+        "text": "ほんとのこと",
+        "face": "serious",
+        "char": true,
+        "jump": "a189"
+      },
+      {
+        "id": "a646",
+        "name": "さくら",
+        "text": "。見たい",
+        "face": "laugh",
+        "char": true,
+        "jump": "a206"
+      },
+      {
+        "id": "a647",
+        "name": "さくら",
+        "text": "。そっか",
+        "face": "confused",
+        "char": true,
+        "jump": "a139"
+      },
+      {
+        "id": "a648",
+        "name": "悠太",
+        "text": "なってきた）",
+        "jump": "a232"
+      },
+      {
+        "id": "a649",
+        "name": "藤堂",
+        "text": "つかない写真だと",
+        "jump": "a178"
       }
     ]
   },
