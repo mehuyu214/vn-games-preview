@@ -944,7 +944,8 @@ const GAMES = [
       {
         "id": "a137",
         "name": "悠太",
-        "text": "傘、忘れてな。……その缶は"
+        "text": "傘、忘れてな。",
+        "jump": "a618"
       },
       {
         "id": "a138",
@@ -1102,7 +1103,8 @@ const GAMES = [
         "name": "さくら",
         "face": "laugh",
         "char": true,
-        "text": "星、出てきた。……撮ろっか"
+        "text": "星、出てきた。",
+        "jump": "a619"
       },
       {
         "id": "a161",
@@ -1275,7 +1277,8 @@ const GAMES = [
       {
         "id": "a186",
         "name": "ミキ",
-        "text": "店主、氷の代わりがそれ！？"
+        "text": "店主、氷の代わり",
+        "jump": "a620"
       },
       {
         "id": "a187",
@@ -1385,8 +1388,8 @@ const GAMES = [
         "name": "さくら",
         "face": "laugh",
         "char": true,
-        "text": "……うん。うん、そうだね。",
-        "jump": "a370"
+        "text": "……うん。",
+        "jump": "a621"
       },
       {
         "id": "a201",
@@ -1406,7 +1409,8 @@ const GAMES = [
         "name": "さくら",
         "face": "sad",
         "char": true,
-        "text": "うん。わたしも、楽になれる"
+        "text": "うん。わたし",
+        "jump": "a622"
       },
       {
         "id": "a204",
@@ -1464,7 +1468,8 @@ const GAMES = [
         "name": "さくら",
         "face": "confused",
         "char": true,
-        "text": "うん。手、震えてる。わたし"
+        "text": "うん。手、",
+        "jump": "a623"
       },
       {
         "id": "a212",
@@ -1542,8 +1547,8 @@ const GAMES = [
       {
         "id": "a223",
         "name": "藤堂",
-        "text": "個展の件、会場には私から。",
-        "jump": "a367"
+        "text": "個展の件、会場",
+        "jump": "a624"
       },
       {
         "id": "a224",
@@ -1624,7 +1629,8 @@ const GAMES = [
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "おじいちゃんも、喜ぶと思う"
+        "text": "おじいちゃんも、",
+        "jump": "a625"
       },
       {
         "id": "a235",
@@ -4283,6 +4289,64 @@ const GAMES = [
         "face": "smile",
         "char": true,
         "jump": "a131"
+      },
+      {
+        "id": "a618",
+        "name": "悠太",
+        "text": "……その缶は",
+        "jump": "a138"
+      },
+      {
+        "id": "a619",
+        "name": "さくら",
+        "text": "……撮ろっか",
+        "face": "laugh",
+        "char": true,
+        "jump": "a161"
+      },
+      {
+        "id": "a620",
+        "name": "ミキ",
+        "text": "がそれ！？",
+        "jump": "a187"
+      },
+      {
+        "id": "a621",
+        "name": "さくら",
+        "text": "うん、そうだね。",
+        "face": "laugh",
+        "char": true,
+        "jump": "a370"
+      },
+      {
+        "id": "a622",
+        "name": "さくら",
+        "text": "も、楽になれる",
+        "face": "sad",
+        "char": true,
+        "jump": "a204"
+      },
+      {
+        "id": "a623",
+        "name": "さくら",
+        "text": "震えてる。わたし",
+        "face": "confused",
+        "char": true,
+        "jump": "a212"
+      },
+      {
+        "id": "a624",
+        "name": "藤堂",
+        "text": "には私から。",
+        "jump": "a367"
+      },
+      {
+        "id": "a625",
+        "name": "さくら",
+        "text": "喜ぶと思う",
+        "face": "smile",
+        "char": true,
+        "jump": "a235"
       }
     ]
   },
