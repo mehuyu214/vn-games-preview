@@ -560,8 +560,8 @@ const GAMES = [
         "name": "さくら",
         "face": "laugh",
         "char": true,
-        "text": "……悠太って、昔からそう。",
-        "jump": "a362"
+        "text": "……悠太って、",
+        "jump": "a610"
       },
       {
         "id": "a84",
@@ -589,7 +589,8 @@ const GAMES = [
         "name": "さくら",
         "face": "wink",
         "char": true,
-        "text": "ツケで。五年分たまってるし"
+        "text": "ツケで。五年分",
+        "jump": "a611"
       },
       {
         "id": "a88",
@@ -612,7 +613,8 @@ const GAMES = [
       {
         "id": "a91",
         "name": "ミキ",
-        "text": "あ、いたいた。お二人さーん"
+        "text": "あ、いたいた。",
+        "jump": "a612"
       },
       {
         "id": "a92",
@@ -690,7 +692,8 @@ const GAMES = [
       {
         "id": "a103",
         "name": "悠太",
-        "text": "さくら？　そのポスター……"
+        "text": "さくら？　その",
+        "jump": "a613"
       },
       {
         "id": "a104",
@@ -829,8 +832,8 @@ const GAMES = [
         "name": "さくら",
         "face": "cry",
         "char": true,
-        "text": "……ごめん。ほんとにごめん",
-        "jump": "a129"
+        "text": "……ごめん。",
+        "jump": "a614"
       },
       {
         "id": "a123",
@@ -855,7 +858,8 @@ const GAMES = [
         "name": "さくら",
         "face": "surprise",
         "char": true,
-        "text": "二人とも……いいの、そんな"
+        "text": "二人とも……",
+        "jump": "a615"
       },
       {
         "id": "a127",
@@ -867,8 +871,8 @@ const GAMES = [
         "name": "さくら",
         "face": "shy",
         "char": true,
-        "text": "ありがとう。……ありがとう",
-        "jump": "a129"
+        "text": "ありがとう。",
+        "jump": "a616"
       },
       {
         "id": "a129",
@@ -881,7 +885,8 @@ const GAMES = [
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "……なんでもない。古いだけ"
+        "text": "……なんでもない。",
+        "jump": "a617"
       },
       {
         "id": "a131",
@@ -4218,6 +4223,66 @@ const GAMES = [
         "name": "店主",
         "text": "へんにして。",
         "jump": "a377"
+      },
+      {
+        "id": "a610",
+        "name": "さくら",
+        "text": "昔からそう。",
+        "face": "laugh",
+        "char": true,
+        "jump": "a362"
+      },
+      {
+        "id": "a611",
+        "name": "さくら",
+        "text": "たまってるし",
+        "face": "wink",
+        "char": true,
+        "jump": "a88"
+      },
+      {
+        "id": "a612",
+        "name": "ミキ",
+        "text": "お二人さーん",
+        "jump": "a92"
+      },
+      {
+        "id": "a613",
+        "name": "悠太",
+        "text": "ポスター……",
+        "jump": "a104"
+      },
+      {
+        "id": "a614",
+        "name": "さくら",
+        "text": "ほんとにごめん",
+        "face": "cry",
+        "char": true,
+        "jump": "a129"
+      },
+      {
+        "id": "a615",
+        "name": "さくら",
+        "text": "いいの、そんな",
+        "face": "surprise",
+        "char": true,
+        "jump": "a127"
+      },
+      {
+        "id": "a616",
+        "name": "さくら",
+        "text": "……ありがとう",
+        "face": "shy",
+        "char": true,
+        "jump": "a129"
+      },
+      {
+        "id": "a617",
+        "name": "さくら",
+        "text": "古いだけ",
+        "face": "smile",
+        "char": true,
+        "jump": "a131"
       }
     ]
   },
