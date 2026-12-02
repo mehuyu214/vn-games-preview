@@ -1896,8 +1896,8 @@ const GAMES = [
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "名前、考えたんだ。聞いて？",
-        "jump": "a364"
+        "text": "名前、考えたんだ",
+        "jump": "a634"
       },
       {
         "id": "a273",
@@ -1959,7 +1959,8 @@ const GAMES = [
       {
         "id": "a281",
         "name": "悠太",
-        "text": "（その笑顔が、一番平らだ）"
+        "text": "（その笑顔が、",
+        "jump": "a635"
       },
       {
         "id": "a282",
@@ -1980,7 +1981,8 @@ const GAMES = [
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "そんなことないよ。嬉しいよ"
+        "text": "そんなことないよ",
+        "jump": "a636"
       },
       {
         "id": "a285",
@@ -2032,7 +2034,8 @@ const GAMES = [
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "約束だよ。……指切り、しよ"
+        "text": "約束だよ。……",
+        "jump": "a637"
       },
       {
         "id": "a293",
@@ -2045,7 +2048,8 @@ const GAMES = [
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "わたしたち、いい友達だよね"
+        "text": "わたしたち、",
+        "jump": "a638"
       },
       {
         "id": "a295",
@@ -2121,8 +2125,8 @@ const GAMES = [
       {
         "id": "a305",
         "name": "藤堂",
-        "text": "世に出れば、人が傷つきます",
-        "jump": "a171"
+        "text": "世に出れば、",
+        "jump": "a639"
       },
       {
         "id": "a306",
@@ -2366,17 +2370,17 @@ const GAMES = [
       {
         "id": "a339",
         "name": "さくら",
-        "text": "……悠太、わたし、幸せだよ",
+        "text": "……悠太、わたし、",
         "face": "ecstasy",
         "char": true,
         "r18": true,
-        "jump": "a264"
+        "jump": "a640"
       },
       {
         "id": "a340",
         "name": "悠太",
-        "text": "きっと笑ってる。空の暗室で",
-        "jump": "a274"
+        "text": "きっと笑ってる",
+        "jump": "a641"
       },
       {
         "id": "a341",
@@ -4408,6 +4412,65 @@ const GAMES = [
         "name": "店主",
         "text": "一杯どうだ。",
         "jump": "a389"
+      },
+      {
+        "id": "a634",
+        "name": "さくら",
+        "text": "。聞いて？",
+        "face": "smile",
+        "char": true,
+        "jump": "a364"
+      },
+      {
+        "id": "a635",
+        "name": "悠太",
+        "text": "一番平らだ）",
+        "jump": "a282"
+      },
+      {
+        "id": "a636",
+        "name": "さくら",
+        "text": "。嬉しいよ",
+        "face": "smile",
+        "char": true,
+        "jump": "a285"
+      },
+      {
+        "id": "a637",
+        "name": "さくら",
+        "text": "指切り、しよ",
+        "face": "smile",
+        "char": true,
+        "jump": "a293"
+      },
+      {
+        "id": "a638",
+        "name": "さくら",
+        "text": "いい友達だよね",
+        "face": "smile",
+        "char": true,
+        "jump": "a295"
+      },
+      {
+        "id": "a639",
+        "name": "藤堂",
+        "text": "人が傷つきます",
+        "jump": "a171"
+      },
+      {
+        "id": "a640",
+        "name": "さくら",
+        "text": "幸せだよ",
+        "face": "ecstasy",
+        "char": true,
+        "r18": true,
+        "jump": "a264"
+      },
+      {
+        "id": "a641",
+        "name": "悠太",
+        "text": "。空の暗室で",
+        "jump": "a274"
       }
     ]
   },
