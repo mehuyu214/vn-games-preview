@@ -25477,10 +25477,10 @@ const GAMES = [
       {
         "id": "e21",
         "name": "セレナ",
-        "text": "先生、今日の課題は何ですの？",
+        "text": "先生、今日の課題",
         "face": "smile",
         "char": true,
-        "jump": "e300"
+        "jump": "e562"
       },
       {
         "id": "e22",
@@ -25491,16 +25491,16 @@ const GAMES = [
       {
         "id": "e23",
         "name": "セレナ",
-        "text": "猫の足も借りたい、ですわね。",
+        "text": "猫の足も借りたい",
         "face": "serious",
         "char": true,
-        "jump": "e316"
+        "jump": "e563"
       },
       {
         "id": "e24",
         "name": "悠太",
-        "text": "手、です。足じゃありませんよ",
-        "jump": "e317"
+        "text": "手、です。",
+        "jump": "e564"
       },
       {
         "id": "e25",
@@ -25566,8 +25566,8 @@ const GAMES = [
       {
         "id": "e34",
         "name": "悠太",
-        "text": "（……今の朗読、完璧だった。",
-        "jump": "e301"
+        "text": "（……今の朗読、",
+        "jump": "e565"
       },
       {
         "id": "e35",
@@ -25636,10 +25636,10 @@ const GAMES = [
       {
         "id": "e44",
         "name": "セレナ",
-        "text": "では、秘密にしてくださいな。",
+        "text": "では、秘密にして",
         "face": "wink",
         "char": true,
-        "jump": "e323"
+        "jump": "e566"
       },
       {
         "id": "e45",
@@ -25698,8 +25698,8 @@ const GAMES = [
       {
         "id": "e52",
         "name": "悠太",
-        "text": "生徒に嘘をつかれたままでは、",
-        "jump": "e305"
+        "text": "生徒に嘘を",
+        "jump": "e567"
       },
       {
         "id": "e53",
@@ -25907,16 +25907,16 @@ const GAMES = [
       {
         "id": "e83",
         "name": "ベルタ",
-        "text": "判定、お二人の距離が近づいて",
-        "jump": "e413"
+        "text": "判定、お二人の",
+        "jump": "e568"
       },
       {
         "id": "e84",
         "name": "セレナ",
-        "text": "ベルタ、そんなに近いですの？",
+        "text": "ベルタ、そんなに",
         "face": "shy",
         "char": true,
-        "jump": "e307"
+        "jump": "e569"
       },
       {
         "id": "e85",
@@ -29204,6 +29204,62 @@ const GAMES = [
         "name": "悠太",
         "text": "お願いします。",
         "jump": "e11"
+      },
+      {
+        "id": "e562",
+        "name": "セレナ",
+        "text": "は何ですの？",
+        "face": "smile",
+        "char": true,
+        "jump": "e300"
+      },
+      {
+        "id": "e563",
+        "name": "セレナ",
+        "text": "、ですわね。",
+        "face": "serious",
+        "char": true,
+        "jump": "e316"
+      },
+      {
+        "id": "e564",
+        "name": "悠太",
+        "text": "足じゃありませんよ",
+        "jump": "e317"
+      },
+      {
+        "id": "e565",
+        "name": "悠太",
+        "text": "完璧だった。",
+        "jump": "e301"
+      },
+      {
+        "id": "e566",
+        "name": "セレナ",
+        "text": "くださいな。",
+        "face": "wink",
+        "char": true,
+        "jump": "e323"
+      },
+      {
+        "id": "e567",
+        "name": "悠太",
+        "text": "つかれたままでは、",
+        "jump": "e305"
+      },
+      {
+        "id": "e568",
+        "name": "ベルタ",
+        "text": "距離が近づいて",
+        "jump": "e413"
+      },
+      {
+        "id": "e569",
+        "name": "セレナ",
+        "text": "近いですの？",
+        "face": "shy",
+        "char": true,
+        "jump": "e307"
       }
     ]
   }
