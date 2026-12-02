@@ -2459,10 +2459,10 @@ const GAMES = [
       {
         "id": "a356",
         "name": "さくら",
-        "text": "悠太が、帰ってきてくれたから",
+        "text": "悠太が、帰って",
         "face": "smile",
         "char": true,
-        "jump": "a197"
+        "jump": "a589"
       },
       {
         "id": "a357",
@@ -2473,16 +2473,16 @@ const GAMES = [
       {
         "id": "a358",
         "name": "藤堂",
-        "text": "私はもう、怯えるのをやめます",
-        "jump": "a226"
+        "text": "私はもう、怯える",
+        "jump": "a590"
       },
       {
         "id": "a359",
         "name": "さくら",
-        "text": "今から言うのは、全部ほんと。",
+        "text": "今から言うのは、",
         "face": "serious",
         "char": true,
-        "jump": "a308"
+        "jump": "a591"
       },
       {
         "id": "a360",
@@ -2521,10 +2521,10 @@ const GAMES = [
       {
         "id": "a365",
         "name": "さくら",
-        "text": "フィルムの巻き方、覚えてる？",
+        "text": "フィルムの巻き方、",
         "face": "smile",
         "char": true,
-        "jump": "a72"
+        "jump": "a592"
       },
       {
         "id": "a366",
@@ -2537,8 +2537,8 @@ const GAMES = [
       {
         "id": "a367",
         "name": "藤堂",
-        "text": "全て元通りに。謝罪も、正式に",
-        "jump": "a224"
+        "text": "全て元通りに。",
+        "jump": "a593"
       },
       {
         "id": "a368",
@@ -4066,6 +4066,42 @@ const GAMES = [
         "name": "藤堂",
         "text": "ありますから",
         "jump": "a289"
+      },
+      {
+        "id": "a589",
+        "name": "さくら",
+        "text": "きてくれたから",
+        "face": "smile",
+        "char": true,
+        "jump": "a197"
+      },
+      {
+        "id": "a590",
+        "name": "藤堂",
+        "text": "のをやめます",
+        "jump": "a226"
+      },
+      {
+        "id": "a591",
+        "name": "さくら",
+        "text": "全部ほんと。",
+        "face": "serious",
+        "char": true,
+        "jump": "a308"
+      },
+      {
+        "id": "a592",
+        "name": "さくら",
+        "text": "覚えてる？",
+        "face": "smile",
+        "char": true,
+        "jump": "a72"
+      },
+      {
+        "id": "a593",
+        "name": "藤堂",
+        "text": "謝罪も、正式に",
+        "jump": "a224"
       }
     ]
   },
