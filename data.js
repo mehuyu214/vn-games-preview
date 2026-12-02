@@ -1656,7 +1656,8 @@ const GAMES = [
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "じゃあ、ここに。鍵は二人で"
+        "text": "じゃあ、ここに",
+        "jump": "a626"
       },
       {
         "id": "a239",
@@ -1727,13 +1728,14 @@ const GAMES = [
         "name": "さくら",
         "face": "shy",
         "char": true,
-        "text": "……ほんと？　嘘じゃなく？"
+        "text": "……ほんと？　",
+        "jump": "a627"
       },
       {
         "id": "a249",
         "name": "悠太",
-        "text": "お前の前で、嘘はつけない。",
-        "jump": "a438"
+        "text": "お前の前で、",
+        "jump": "a628"
       },
       {
         "id": "a250",
@@ -1746,7 +1748,8 @@ const GAMES = [
       {
         "id": "a251",
         "name": "悠太",
-        "text": "（命令形の告白。反則だろ）"
+        "text": "（命令形の告白。",
+        "jump": "a629"
       },
       {
         "id": "a252",
@@ -1767,15 +1770,16 @@ const GAMES = [
       {
         "id": "a254",
         "name": "悠太",
-        "text": "俺もだ。ゆっくりで、いいか"
+        "text": "俺もだ。",
+        "jump": "a630"
       },
       {
         "id": "a255",
         "name": "さくら",
         "face": "love",
         "char": true,
-        "text": "うん。悠太となら、大丈夫。",
-        "jump": "a379"
+        "text": "うん。悠太となら、",
+        "jump": "a631"
       },
       {
         "id": "a256",
@@ -1854,7 +1858,8 @@ const GAMES = [
         "name": "さくら",
         "face": "shy",
         "char": true,
-        "text": "悠太、あのね。……できたの"
+        "text": "悠太、あのね。",
+        "jump": "a632"
       },
       {
         "id": "a267",
@@ -1878,8 +1883,8 @@ const GAMES = [
       {
         "id": "a270",
         "name": "店主",
-        "text": "……めでたい。一杯どうだ。",
-        "jump": "a389"
+        "text": "……めでたい。",
+        "jump": "a633"
       },
       {
         "id": "a271",
@@ -4347,6 +4352,62 @@ const GAMES = [
         "face": "smile",
         "char": true,
         "jump": "a235"
+      },
+      {
+        "id": "a626",
+        "name": "さくら",
+        "text": "。鍵は二人で",
+        "face": "smile",
+        "char": true,
+        "jump": "a239"
+      },
+      {
+        "id": "a627",
+        "name": "さくら",
+        "text": "嘘じゃなく？",
+        "face": "shy",
+        "char": true,
+        "jump": "a249"
+      },
+      {
+        "id": "a628",
+        "name": "悠太",
+        "text": "嘘はつけない。",
+        "jump": "a438"
+      },
+      {
+        "id": "a629",
+        "name": "悠太",
+        "text": "反則だろ）",
+        "jump": "a252"
+      },
+      {
+        "id": "a630",
+        "name": "悠太",
+        "text": "ゆっくりで、いいか",
+        "jump": "a255"
+      },
+      {
+        "id": "a631",
+        "name": "さくら",
+        "text": "大丈夫。",
+        "face": "love",
+        "char": true,
+        "jump": "a379"
+      },
+      {
+        "id": "a632",
+        "name": "さくら",
+        "text": "……できたの",
+        "face": "shy",
+        "char": true,
+        "jump": "a267"
+      },
+      {
+        "id": "a633",
+        "name": "店主",
+        "text": "一杯どうだ。",
+        "jump": "a389"
       }
     ]
   },
