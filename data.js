@@ -348,7 +348,8 @@ const GAMES = [
         "name": "さくら",
         "face": "surprise",
         "char": true,
-        "text": "……え。今の、嘘に見えた？"
+        "text": "……え。今の、",
+        "jump": "a602"
       },
       {
         "id": "a51",
@@ -400,8 +401,8 @@ const GAMES = [
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "ねえ悠太、お願いがあるの。",
-        "jump": "a346"
+        "text": "ねえ悠太、",
+        "jump": "a603"
       },
       {
         "id": "a59",
@@ -418,7 +419,8 @@ const GAMES = [
       {
         "id": "a61",
         "name": "ミキ",
-        "text": "あたしも搬入、手伝うっしょ"
+        "text": "あたしも搬入、",
+        "jump": "a604"
       },
       {
         "id": "a62",
@@ -429,7 +431,8 @@ const GAMES = [
       {
         "id": "a63",
         "name": "ミキ",
-        "text": "店主、それ祝杯のつもり！？"
+        "text": "店主、それ祝杯",
+        "jump": "a605"
       },
       {
         "id": "a64",
@@ -466,20 +469,22 @@ const GAMES = [
       {
         "id": "a69",
         "name": "悠太",
-        "text": "（重さの正体は責任だった）"
+        "text": "（重さの正体は",
+        "jump": "a606"
       },
       {
         "id": "a70",
         "name": "店主",
-        "text": "暗室の戸、半開きにするなよ"
+        "text": "暗室の戸、",
+        "jump": "a607"
       },
       {
         "id": "a71",
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "はーい。悠太、こっち来て。",
-        "jump": "a365"
+        "text": "はーい。悠太、",
+        "jump": "a608"
       },
       {
         "id": "a72",
@@ -528,8 +533,8 @@ const GAMES = [
       {
         "id": "a79",
         "name": "店主",
-        "text": "……昔話はこのへんにして。",
-        "jump": "a377"
+        "text": "……昔話はこの",
+        "jump": "a609"
       },
       {
         "id": "a80",
@@ -4159,6 +4164,60 @@ const GAMES = [
         "name": "ミキ",
         "text": "こわばってるよ？",
         "jump": "a47"
+      },
+      {
+        "id": "a602",
+        "name": "さくら",
+        "text": "嘘に見えた？",
+        "face": "surprise",
+        "char": true,
+        "jump": "a51"
+      },
+      {
+        "id": "a603",
+        "name": "さくら",
+        "text": "お願いがあるの。",
+        "face": "smile",
+        "char": true,
+        "jump": "a346"
+      },
+      {
+        "id": "a604",
+        "name": "ミキ",
+        "text": "手伝うっしょ",
+        "jump": "a62"
+      },
+      {
+        "id": "a605",
+        "name": "ミキ",
+        "text": "のつもり！？",
+        "jump": "a64"
+      },
+      {
+        "id": "a606",
+        "name": "悠太",
+        "text": "責任だった）",
+        "jump": "a70"
+      },
+      {
+        "id": "a607",
+        "name": "店主",
+        "text": "半開きにするなよ",
+        "jump": "a71"
+      },
+      {
+        "id": "a608",
+        "name": "さくら",
+        "text": "こっち来て。",
+        "face": "smile",
+        "char": true,
+        "jump": "a365"
+      },
+      {
+        "id": "a609",
+        "name": "店主",
+        "text": "へんにして。",
+        "jump": "a377"
       }
     ]
   },
