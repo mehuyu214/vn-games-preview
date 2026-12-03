@@ -26468,10 +26468,10 @@ const GAMES = [
       {
         "id": "e11",
         "name": "セレナ",
-        "text": "お待ちしておりましたわ。",
+        "text": "お待ちして",
         "face": "smile",
         "char": true,
-        "jump": "e291"
+        "jump": "e625"
       },
       {
         "id": "e12",
@@ -26482,10 +26482,10 @@ const GAMES = [
       {
         "id": "e13",
         "name": "セレナ",
-        "text": "いいえ、まだまだですわ。",
+        "text": "いいえ、まだ",
         "face": "shy",
         "char": true,
-        "jump": "e292"
+        "jump": "e626"
       },
       {
         "id": "e14",
@@ -26575,8 +26575,8 @@ const GAMES = [
       {
         "id": "e26",
         "name": "悠太",
-        "text": "（訂正した瞬間、笑った。",
-        "jump": "e319"
+        "text": "（訂正した瞬間",
+        "jump": "e627"
       },
       {
         "id": "e27",
@@ -26599,10 +26599,10 @@ const GAMES = [
       {
         "id": "e30",
         "name": "セレナ",
-        "text": "五十年、あの口調ですわ。",
+        "text": "五十年、あの",
         "face": "laugh",
         "char": true,
-        "jump": "e398"
+        "jump": "e628"
       },
       {
         "id": "e31",
@@ -26642,8 +26642,8 @@ const GAMES = [
       {
         "id": "e36",
         "name": "悠太",
-        "text": "今の朗読……正直、すごい",
-        "jump": "e302"
+        "text": "今の朗読……",
+        "jump": "e629"
       },
       {
         "id": "e37",
@@ -26808,24 +26808,24 @@ const GAMES = [
       {
         "id": "e59",
         "name": "セレナ",
-        "text": "あら、優しい嘘ですわね。",
+        "text": "あら、優しい",
         "face": "smile",
         "char": true,
-        "jump": "e327"
+        "jump": "e630"
       },
       {
         "id": "e60",
         "name": "悠太",
-        "text": "嘘じゃなくて、配慮です。",
-        "jump": "e293"
+        "text": "嘘じゃなくて",
+        "jump": "e631"
       },
       {
         "id": "e61",
         "name": "セレナ",
-        "text": "嘘と配慮は紙一重ですわ。",
+        "text": "嘘と配慮は",
         "face": "wink",
         "char": true,
-        "jump": "e406"
+        "jump": "e632"
       },
       {
         "id": "e62",
@@ -30692,6 +30692,64 @@ const GAMES = [
         "name": "グレゴリー",
         "text": "お越しください。",
         "jump": "e218"
+      },
+      {
+        "id": "e625",
+        "name": "セレナ",
+        "text": "おりましたわ。",
+        "face": "smile",
+        "char": true,
+        "jump": "e291"
+      },
+      {
+        "id": "e626",
+        "name": "セレナ",
+        "text": "まだですわ。",
+        "face": "shy",
+        "char": true,
+        "jump": "e292"
+      },
+      {
+        "id": "e627",
+        "name": "悠太",
+        "text": "、笑った。",
+        "jump": "e319"
+      },
+      {
+        "id": "e628",
+        "name": "セレナ",
+        "text": "口調ですわ。",
+        "face": "laugh",
+        "char": true,
+        "jump": "e398"
+      },
+      {
+        "id": "e629",
+        "name": "悠太",
+        "text": "正直、すごい",
+        "jump": "e302"
+      },
+      {
+        "id": "e630",
+        "name": "セレナ",
+        "text": "嘘ですわね。",
+        "face": "smile",
+        "char": true,
+        "jump": "e327"
+      },
+      {
+        "id": "e631",
+        "name": "悠太",
+        "text": "、配慮です。",
+        "jump": "e293"
+      },
+      {
+        "id": "e632",
+        "name": "セレナ",
+        "text": "紙一重ですわ。",
+        "face": "wink",
+        "char": true,
+        "jump": "e406"
       }
     ]
   }
