@@ -5283,8 +5283,8 @@ const GAMES = [
         "id": "b71",
         "face": "smile",
         "name": "美咲",
-        "text": "悠太くん。……コーヒー、",
-        "jump": "b838"
+        "text": "悠太くん。……",
+        "jump": "b1138"
       },
       {
         "id": "b72",
@@ -5325,8 +5325,8 @@ const GAMES = [
         "id": "b77",
         "face": "sad",
         "name": "美咲",
-        "text": "……うん。来なかったね。",
-        "jump": "b301"
+        "text": "……うん。",
+        "jump": "b1139"
       },
       {
         "id": "b78",
@@ -5364,8 +5364,8 @@ const GAMES = [
         "id": "b83",
         "face": "sad",
         "name": "美咲",
-        "text": "うん。知らないおじさん。",
-        "jump": "b449"
+        "text": "うん。",
+        "jump": "b1140"
       },
       {
         "id": "b84",
@@ -5383,8 +5383,8 @@ const GAMES = [
       {
         "id": "b86",
         "name": "悠太",
-        "text": "優しい人じゃないですか。",
-        "jump": "b483"
+        "text": "優しい人",
+        "jump": "b1141"
       },
       {
         "id": "b87",
@@ -5497,8 +5497,8 @@ const GAMES = [
       {
         "id": "b104",
         "name": "悠太",
-        "text": "（寝たふりって、運転手に",
-        "jump": "b600"
+        "text": "（寝たふりって、",
+        "jump": "b1142"
       },
       {
         "id": "b105",
@@ -5608,8 +5608,8 @@ const GAMES = [
         "id": "b119",
         "face": "serious",
         "name": "美咲",
-        "text": "『木製柄の傘、紙袋同封』",
-        "jump": "b601"
+        "text": "『木製柄の傘、",
+        "jump": "b1143"
       },
       {
         "id": "b120",
@@ -5641,8 +5641,8 @@ const GAMES = [
         "face": "serious",
         "char": true,
         "name": "美咲",
-        "text": "……店長に、聞いてみる。",
-        "jump": "b577"
+        "text": "……店長に、",
+        "jump": "b1144"
       },
       {
         "id": "b125",
@@ -5660,8 +5660,8 @@ const GAMES = [
       {
         "id": "b127",
         "name": "悠太",
-        "text": "なんで雨の日なんですか。",
-        "jump": "b524"
+        "text": "なんで雨の日",
+        "jump": "b1145"
       },
       {
         "id": "b128",
@@ -12259,6 +12259,60 @@ const GAMES = [
         "face": "serious",
         "char": true,
         "jump": "b734"
+      },
+      {
+        "id": "b1138",
+        "name": "美咲",
+        "text": "コーヒー、",
+        "face": "smile",
+        "jump": "b838"
+      },
+      {
+        "id": "b1139",
+        "name": "美咲",
+        "text": "来なかったね。",
+        "face": "sad",
+        "jump": "b301"
+      },
+      {
+        "id": "b1140",
+        "name": "美咲",
+        "text": "知らないおじさん。",
+        "face": "sad",
+        "jump": "b449"
+      },
+      {
+        "id": "b1141",
+        "name": "悠太",
+        "text": "じゃないですか。",
+        "jump": "b483"
+      },
+      {
+        "id": "b1142",
+        "name": "悠太",
+        "text": "運転手に",
+        "jump": "b600"
+      },
+      {
+        "id": "b1143",
+        "name": "美咲",
+        "text": "紙袋同封』",
+        "face": "serious",
+        "jump": "b601"
+      },
+      {
+        "id": "b1144",
+        "name": "美咲",
+        "text": "聞いてみる。",
+        "face": "serious",
+        "char": true,
+        "jump": "b577"
+      },
+      {
+        "id": "b1145",
+        "name": "悠太",
+        "text": "なんですか。",
+        "jump": "b524"
       }
     ]
   },
