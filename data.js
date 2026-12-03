@@ -158,7 +158,8 @@ const GAMES = [
       {
         "id": "a22",
         "name": "店主",
-        "text": "豆を二倍入れた。自信作だ"
+        "text": "豆を二倍入れた。",
+        "jump": "a650"
       },
       {
         "id": "a23",
@@ -260,7 +261,8 @@ const GAMES = [
       {
         "id": "a38",
         "name": "藤堂",
-        "text": "先代の頃のものも、ですか"
+        "text": "先代の頃の",
+        "jump": "a651"
       },
       {
         "id": "a39",
@@ -414,7 +416,8 @@ const GAMES = [
         "name": "さくら",
         "face": "laugh",
         "char": true,
-        "text": "うん。公園のギャラリーで"
+        "text": "うん。公園の",
+        "jump": "a652"
       },
       {
         "id": "a61",
@@ -464,7 +467,8 @@ const GAMES = [
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "それ、結婚式の前撮りだよ"
+        "text": "それ、結婚式の",
+        "jump": "a653"
       },
       {
         "id": "a69",
@@ -650,8 +654,8 @@ const GAMES = [
       {
         "id": "a97",
         "name": "ミキ",
-        "text": "ほら、シャッター切るよ。",
-        "jump": "a503"
+        "text": "ほら、シャッター",
+        "jump": "a654"
       },
       {
         "id": "a98",
@@ -799,7 +803,8 @@ const GAMES = [
       {
         "id": "a117",
         "name": "悠太",
-        "text": "謝るな。理由、教えてくれ"
+        "text": "謝るな。理由、",
+        "jump": "a655"
       },
       {
         "id": "a118",
@@ -812,14 +817,16 @@ const GAMES = [
       {
         "id": "a119",
         "name": "悠太",
-        "text": "藤堂の件と、関係あるのか"
+        "text": "藤堂の件と、",
+        "jump": "a656"
       },
       {
         "id": "a120",
         "name": "さくら",
         "face": "surprise",
         "char": true,
-        "text": "っ……なんで、そう思うの"
+        "text": "っ……なんで、",
+        "jump": "a657"
       },
       {
         "id": "a121",
@@ -4527,6 +4534,60 @@ const GAMES = [
         "name": "藤堂",
         "text": "つかない写真だと",
         "jump": "a178"
+      },
+      {
+        "id": "a650",
+        "name": "店主",
+        "text": "自信作だ",
+        "jump": "a23"
+      },
+      {
+        "id": "a651",
+        "name": "藤堂",
+        "text": "ものも、ですか",
+        "jump": "a39"
+      },
+      {
+        "id": "a652",
+        "name": "さくら",
+        "text": "ギャラリーで",
+        "face": "laugh",
+        "char": true,
+        "jump": "a61"
+      },
+      {
+        "id": "a653",
+        "name": "さくら",
+        "text": "前撮りだよ",
+        "face": "smile",
+        "char": true,
+        "jump": "a69"
+      },
+      {
+        "id": "a654",
+        "name": "ミキ",
+        "text": "切るよ。",
+        "jump": "a503"
+      },
+      {
+        "id": "a655",
+        "name": "悠太",
+        "text": "教えてくれ",
+        "jump": "a118"
+      },
+      {
+        "id": "a656",
+        "name": "悠太",
+        "text": "関係あるのか",
+        "jump": "a120"
+      },
+      {
+        "id": "a657",
+        "name": "さくら",
+        "text": "そう思うの",
+        "face": "surprise",
+        "char": true,
+        "jump": "a121"
       }
     ]
   },
