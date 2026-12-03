@@ -28323,8 +28323,8 @@ const GAMES = [
       {
         "id": "e274",
         "name": "ベルタ",
-        "text": "判定、誰のせいでもない。",
-        "jump": "e457"
+        "text": "判定、",
+        "jump": "e649"
       },
       {
         "id": "e275",
@@ -28459,8 +28459,8 @@ const GAMES = [
       {
         "id": "e295",
         "name": "グレゴリー",
-        "text": "ご理解いただけましたか。",
-        "jump": "e159"
+        "text": "ご理解",
+        "jump": "e650"
       },
       {
         "id": "e296",
@@ -28693,10 +28693,10 @@ const GAMES = [
       {
         "id": "e330",
         "name": "セレナ",
-        "text": "開かずの間、と呼ばれて。",
+        "text": "開かずの間、",
         "face": "serious",
         "char": true,
-        "jump": "e88"
+        "jump": "e651"
       },
       {
         "id": "e331",
@@ -28715,10 +28715,10 @@ const GAMES = [
       {
         "id": "e333",
         "name": "セレナ",
-        "text": "アラン。決めつけないで。",
+        "text": "アラン。",
         "face": "angry",
         "char": true,
-        "jump": "e104"
+        "jump": "e652"
       },
       {
         "id": "e334",
@@ -28737,8 +28737,8 @@ const GAMES = [
       {
         "id": "e336",
         "name": "アラン",
-        "text": "身分違いもいいところだ。",
-        "jump": "e137"
+        "text": "身分違いも",
+        "jump": "e653"
       },
       {
         "id": "e337",
@@ -28763,8 +28763,8 @@ const GAMES = [
       {
         "id": "e340",
         "name": "グレゴリー",
-        "text": "念のため、申し添えます。",
-        "jump": "e184"
+        "text": "念のため、",
+        "jump": "e654"
       },
       {
         "id": "e341",
@@ -28783,10 +28783,10 @@ const GAMES = [
       {
         "id": "e343",
         "name": "セレナ",
-        "text": "好きだったの。最初から。",
+        "text": "好きだったの。",
         "face": "love",
         "char": true,
-        "jump": "e209"
+        "jump": "e655"
       },
       {
         "id": "e344",
@@ -28909,10 +28909,10 @@ const GAMES = [
       {
         "id": "e361",
         "name": "セレナ",
-        "text": "ありがとうございますわ！",
+        "text": "ありがとう",
         "face": "surprise",
         "char": true,
-        "jump": "e118"
+        "jump": "e656"
       },
       {
         "id": "e362",
@@ -30859,6 +30859,62 @@ const GAMES = [
         "face": "sad",
         "char": true,
         "jump": "e456"
+      },
+      {
+        "id": "e649",
+        "name": "ベルタ",
+        "text": "誰のせいでもない。",
+        "jump": "e457"
+      },
+      {
+        "id": "e650",
+        "name": "グレゴリー",
+        "text": "いただけましたか。",
+        "jump": "e159"
+      },
+      {
+        "id": "e651",
+        "name": "セレナ",
+        "text": "と呼ばれて。",
+        "face": "serious",
+        "char": true,
+        "jump": "e88"
+      },
+      {
+        "id": "e652",
+        "name": "セレナ",
+        "text": "決めつけないで。",
+        "face": "angry",
+        "char": true,
+        "jump": "e104"
+      },
+      {
+        "id": "e653",
+        "name": "アラン",
+        "text": "いいところだ。",
+        "jump": "e137"
+      },
+      {
+        "id": "e654",
+        "name": "グレゴリー",
+        "text": "申し添えます。",
+        "jump": "e184"
+      },
+      {
+        "id": "e655",
+        "name": "セレナ",
+        "text": "最初から。",
+        "face": "love",
+        "char": true,
+        "jump": "e209"
+      },
+      {
+        "id": "e656",
+        "name": "セレナ",
+        "text": "ございますわ！",
+        "face": "surprise",
+        "char": true,
+        "jump": "e118"
       }
     ]
   }
