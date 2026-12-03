@@ -15535,8 +15535,8 @@ const GAMES = [
       {
         "id": "c518",
         "name": "悠太",
-        "text": "もはや計測不能だ、これは）",
-        "jump": "c213"
+        "text": "もはや計測不能",
+        "jump": "c903"
       },
       {
         "id": "c519",
@@ -15585,8 +15585,8 @@ const GAMES = [
       {
         "id": "c526",
         "name": "真壁",
-        "text": "実に、興味深いじゃないか。",
-        "jump": "c186"
+        "text": "実に、興味深い",
+        "jump": "c904"
       },
       {
         "id": "c527",
@@ -15673,8 +15673,8 @@ const GAMES = [
       {
         "id": "c539",
         "name": "悠太",
-        "text": "終わるはずなんだ、きっと）",
-        "jump": "c177"
+        "text": "終わるはずなん",
+        "jump": "c905"
       },
       {
         "id": "c540",
@@ -15713,10 +15713,10 @@ const GAMES = [
       {
         "id": "c545",
         "name": "凛",
-        "text": "お願い、やめて、頼むから。",
+        "text": "お願い、やめて",
         "face": "angry",
         "char": true,
-        "jump": "c183"
+        "jump": "c906"
       },
       {
         "id": "c546",
@@ -15837,10 +15837,10 @@ const GAMES = [
       {
         "id": "c563",
         "name": "凛",
-        "text": "本当にいいの、後悔しない。",
+        "text": "本当にいいの、",
         "face": "surprise",
         "char": true,
-        "jump": "c52"
+        "jump": "c907"
       },
       {
         "id": "c564",
@@ -16895,8 +16895,8 @@ const GAMES = [
       {
         "id": "c716",
         "name": "高峰",
-        "text": "誤差ゼロで進んでいるのかい",
-        "jump": "c488"
+        "text": "誤差ゼロで進ん",
+        "jump": "c908"
       },
       {
         "id": "c717",
@@ -16958,10 +16958,10 @@ const GAMES = [
       {
         "id": "c725",
         "name": "凛",
-        "text": "教授の字、持っていきます。",
+        "text": "教授の字、持っ",
         "face": "cry",
         "char": true,
-        "jump": "c292"
+        "jump": "c909"
       },
       {
         "id": "c726",
@@ -18155,6 +18155,54 @@ const GAMES = [
         "name": "悠太",
         "text": "、全部。",
         "jump": "c147"
+      },
+      {
+        "id": "c903",
+        "name": "悠太",
+        "text": "だ、これは）",
+        "jump": "c213"
+      },
+      {
+        "id": "c904",
+        "name": "真壁",
+        "text": "じゃないか。",
+        "jump": "c186"
+      },
+      {
+        "id": "c905",
+        "name": "悠太",
+        "text": "だ、きっと）",
+        "jump": "c177"
+      },
+      {
+        "id": "c906",
+        "name": "凛",
+        "text": "、頼むから。",
+        "face": "angry",
+        "char": true,
+        "jump": "c183"
+      },
+      {
+        "id": "c907",
+        "name": "凛",
+        "text": "後悔しない。",
+        "face": "surprise",
+        "char": true,
+        "jump": "c52"
+      },
+      {
+        "id": "c908",
+        "name": "高峰",
+        "text": "でいるのかい",
+        "jump": "c488"
+      },
+      {
+        "id": "c909",
+        "name": "凛",
+        "text": "ていきます。",
+        "face": "cry",
+        "char": true,
+        "jump": "c292"
       }
     ]
   },
