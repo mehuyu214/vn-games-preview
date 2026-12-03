@@ -27377,10 +27377,10 @@ const GAMES = [
       {
         "id": "e180",
         "name": "セレナ",
-        "text": "先生らしい、答えですわね。",
+        "text": "先生らしい、",
         "face": "sad",
         "char": true,
-        "jump": "e435"
+        "jump": "e605"
       },
       {
         "id": "e181",
@@ -27423,8 +27423,8 @@ const GAMES = [
       {
         "id": "e187",
         "name": "アラン",
-        "text": "僕はセレナの幸せに本気だ。",
-        "jump": "e378"
+        "text": "僕はセレナの",
+        "jump": "e606"
       },
       {
         "id": "e188",
@@ -27491,10 +27491,10 @@ const GAMES = [
       {
         "id": "e197",
         "name": "セレナ",
-        "text": "怖いの。判定する側なのに、",
+        "text": "怖いの。",
         "face": "smile",
         "char": true,
-        "jump": "e437"
+        "jump": "e607"
       },
       {
         "id": "e198",
@@ -27595,8 +27595,8 @@ const GAMES = [
       {
         "id": "e211",
         "name": "悠太",
-        "text": "……寒くなってきましたね、",
-        "jump": "e440"
+        "text": "……寒くなって",
+        "jump": "e608"
       },
       {
         "id": "e212",
@@ -27657,8 +27657,8 @@ const GAMES = [
       {
         "id": "e220",
         "name": "悠太",
-        "text": "セレナさん、こんな時間に。",
-        "jump": "e382"
+        "text": "セレナさん、",
+        "jump": "e609"
       },
       {
         "id": "e221",
@@ -27851,10 +27851,10 @@ const GAMES = [
       {
         "id": "e247",
         "name": "セレナ",
-        "text": "先生、泣いておりますの？　",
+        "text": "先生、泣いて",
         "face": "sad",
         "char": true,
-        "jump": "e528"
+        "jump": "e610"
       },
       {
         "id": "e248",
@@ -27873,10 +27873,10 @@ const GAMES = [
       {
         "id": "e250",
         "name": "セレナ",
-        "text": "でも、これは運命ですわね。",
+        "text": "でも、これは",
         "face": "love",
         "char": true,
-        "jump": "e450"
+        "jump": "e611"
       },
       {
         "id": "e251",
@@ -27985,8 +27985,8 @@ const GAMES = [
       {
         "id": "e265",
         "name": "悠太",
-        "text": "（判定、今日も通常運転だ。",
-        "jump": "e502"
+        "text": "（判定、今日も",
+        "jump": "e612"
       },
       {
         "id": "e266",
@@ -30284,6 +30284,62 @@ const GAMES = [
         "face": "sad",
         "char": true,
         "jump": "e338"
+      },
+      {
+        "id": "e605",
+        "name": "セレナ",
+        "text": "答えですわね。",
+        "face": "sad",
+        "char": true,
+        "jump": "e435"
+      },
+      {
+        "id": "e606",
+        "name": "アラン",
+        "text": "幸せに本気だ。",
+        "jump": "e378"
+      },
+      {
+        "id": "e607",
+        "name": "セレナ",
+        "text": "判定する側なのに、",
+        "face": "smile",
+        "char": true,
+        "jump": "e437"
+      },
+      {
+        "id": "e608",
+        "name": "悠太",
+        "text": "きましたね、",
+        "jump": "e440"
+      },
+      {
+        "id": "e609",
+        "name": "悠太",
+        "text": "こんな時間に。",
+        "jump": "e382"
+      },
+      {
+        "id": "e610",
+        "name": "セレナ",
+        "text": "おりますの？　",
+        "face": "sad",
+        "char": true,
+        "jump": "e528"
+      },
+      {
+        "id": "e611",
+        "name": "セレナ",
+        "text": "運命ですわね。",
+        "face": "love",
+        "char": true,
+        "jump": "e450"
+      },
+      {
+        "id": "e612",
+        "name": "悠太",
+        "text": "通常運転だ。",
+        "jump": "e502"
       }
     ]
   }
