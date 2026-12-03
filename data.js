@@ -2337,10 +2337,10 @@ const GAMES = [
       {
         "id": "a332",
         "name": "さくら",
-        "text": "おじいちゃんの代からの、",
+        "text": "おじいちゃん",
         "face": "laugh",
         "char": true,
-        "jump": "a412"
+        "jump": "a674"
       },
       {
         "id": "a333",
@@ -2453,10 +2453,10 @@ const GAMES = [
       {
         "id": "a349",
         "name": "さくら",
-        "text": "だから、駅で待ってたの。",
+        "text": "だから、駅で",
         "face": "smile",
         "char": true,
-        "jump": "a300"
+        "jump": "a675"
       },
       {
         "id": "a350",
@@ -2483,18 +2483,18 @@ const GAMES = [
       {
         "id": "a353",
         "name": "さくら",
-        "text": "公園の桜か、駅の時計台か",
+        "text": "公園の桜か、",
         "face": "smile",
         "char": true,
-        "jump": "a82"
+        "jump": "a676"
       },
       {
         "id": "a354",
         "name": "さくら",
-        "text": "『あの子は目がいい』って",
+        "text": "『あの子は",
         "face": "smile",
         "char": true,
-        "jump": "a101"
+        "jump": "a677"
       },
       {
         "id": "a355",
@@ -2591,16 +2591,16 @@ const GAMES = [
       {
         "id": "a368",
         "name": "さくら",
-        "text": "夜、時間ある？　大事な話",
+        "text": "夜、時間ある？",
         "face": "smile",
         "char": true,
-        "jump": "a244"
+        "jump": "a678"
       },
       {
         "id": "a369",
         "name": "藤堂",
-        "text": "会場は、すぐ元に戻せます",
-        "jump": "a167"
+        "text": "会場は、すぐ",
+        "jump": "a679"
       },
       {
         "id": "a370",
@@ -2613,10 +2613,10 @@ const GAMES = [
       {
         "id": "a371",
         "name": "さくら",
-        "text": "偶然なんて、嘘。ごめんね",
+        "text": "偶然なんて、",
         "face": "smile",
         "char": true,
-        "jump": "a193"
+        "jump": "a680"
       },
       {
         "id": "a372",
@@ -2733,8 +2733,8 @@ const GAMES = [
       {
         "id": "a388",
         "name": "悠太",
-        "text": "が一番なんでもなくない）",
-        "jump": "a49"
+        "text": "が一番なんでも",
+        "jump": "a681"
       },
       {
         "id": "a389",
@@ -4703,6 +4703,66 @@ const GAMES = [
         "name": "悠太",
         "text": "友達、だな",
         "jump": "a296"
+      },
+      {
+        "id": "a674",
+        "name": "さくら",
+        "text": "の代からの、",
+        "face": "laugh",
+        "char": true,
+        "jump": "a412"
+      },
+      {
+        "id": "a675",
+        "name": "さくら",
+        "text": "待ってたの。",
+        "face": "smile",
+        "char": true,
+        "jump": "a300"
+      },
+      {
+        "id": "a676",
+        "name": "さくら",
+        "text": "駅の時計台か",
+        "face": "smile",
+        "char": true,
+        "jump": "a82"
+      },
+      {
+        "id": "a677",
+        "name": "さくら",
+        "text": "目がいい』って",
+        "face": "smile",
+        "char": true,
+        "jump": "a101"
+      },
+      {
+        "id": "a678",
+        "name": "さくら",
+        "text": "　大事な話",
+        "face": "smile",
+        "char": true,
+        "jump": "a244"
+      },
+      {
+        "id": "a679",
+        "name": "藤堂",
+        "text": "元に戻せます",
+        "jump": "a167"
+      },
+      {
+        "id": "a680",
+        "name": "さくら",
+        "text": "嘘。ごめんね",
+        "face": "smile",
+        "char": true,
+        "jump": "a193"
+      },
+      {
+        "id": "a681",
+        "name": "悠太",
+        "text": "なくない）",
+        "jump": "a49"
       }
     ]
   },
