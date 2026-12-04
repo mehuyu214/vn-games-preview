@@ -21483,8 +21483,8 @@ const GAMES = [
       {
         "id": "d221c",
         "name": "園田",
-        "text": "わしも、同じだったのに。",
-        "jump": "d572"
+        "text": "わしも、",
+        "jump": "d1179"
       },
       {
         "id": "d222",
@@ -21542,8 +21542,8 @@ const GAMES = [
       {
         "id": "d228",
         "name": "白鳥",
-        "text": "園田さん、お茶をどうぞ。",
-        "jump": "d615"
+        "text": "園田さん、",
+        "jump": "d1180"
       },
       {
         "id": "d229",
@@ -21614,10 +21614,10 @@ const GAMES = [
       {
         "id": "d240",
         "name": "優奈",
-        "text": "悠太さん、話があります。",
+        "text": "悠太さん、",
         "face": "serious",
         "char": true,
-        "jump": "d676"
+        "jump": "d1181"
       },
       {
         "id": "d240b",
@@ -21664,8 +21664,8 @@ const GAMES = [
       {
         "id": "d245",
         "name": "悠太",
-        "text": "え、帰れってことですか、",
-        "jump": "d817"
+        "text": "え、帰れっ",
+        "jump": "d1182"
       },
       {
         "id": "d246",
@@ -21761,11 +21761,11 @@ const GAMES = [
       {
         "id": "d258",
         "name": "優奈",
-        "text": "あっ……はぁ、悠太さん、",
+        "text": "あっ……はぁ、",
         "face": "ecstasy",
         "char": true,
         "r18": true,
-        "jump": "d678"
+        "jump": "d1183"
       },
       {
         "id": "d258b",
@@ -21837,10 +21837,10 @@ const GAMES = [
       {
         "id": "d268",
         "name": "優奈",
-        "text": "ママが子供の頃に読んだ、",
+        "text": "ママが子供の",
         "face": "smile",
         "char": true,
-        "jump": "d780"
+        "jump": "d1184"
       },
       {
         "id": "d269",
@@ -21888,7 +21888,8 @@ const GAMES = [
       {
         "id": "d275b",
         "name": "悠太",
-        "text": "俺は、隣にいただけですよ"
+        "text": "俺は、",
+        "jump": "d1185"
       },
       {
         "id": "d275c",
@@ -21915,10 +21916,10 @@ const GAMES = [
       {
         "id": "d278",
         "name": "優奈",
-        "text": "あれは、祖母の言葉です。",
+        "text": "あれは、",
         "face": "sad",
         "char": true,
-        "jump": "d616"
+        "jump": "d1186"
       },
       {
         "id": "d279",
@@ -27760,6 +27761,63 @@ const GAMES = [
         "name": "悠太",
         "text": "優奈さん……！）",
         "jump": "d213c"
+      },
+      {
+        "id": "d1179",
+        "name": "園田",
+        "text": "同じだったのに。",
+        "jump": "d572"
+      },
+      {
+        "id": "d1180",
+        "name": "白鳥",
+        "text": "お茶をどうぞ。",
+        "jump": "d615"
+      },
+      {
+        "id": "d1181",
+        "name": "優奈",
+        "text": "話があります。",
+        "face": "serious",
+        "char": true,
+        "jump": "d676"
+      },
+      {
+        "id": "d1182",
+        "name": "悠太",
+        "text": "てことですか、",
+        "jump": "d817"
+      },
+      {
+        "id": "d1183",
+        "name": "優奈",
+        "text": "悠太さん、",
+        "face": "ecstasy",
+        "char": true,
+        "r18": true,
+        "jump": "d678"
+      },
+      {
+        "id": "d1184",
+        "name": "優奈",
+        "text": "頃に読んだ、",
+        "face": "smile",
+        "char": true,
+        "jump": "d780"
+      },
+      {
+        "id": "d1185",
+        "name": "悠太",
+        "text": "隣にいただけですよ",
+        "jump": "d275c"
+      },
+      {
+        "id": "d1186",
+        "name": "優奈",
+        "text": "祖母の言葉です。",
+        "face": "sad",
+        "char": true,
+        "jump": "d616"
       }
     ]
   },
