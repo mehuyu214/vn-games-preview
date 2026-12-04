@@ -13847,8 +13847,8 @@ const GAMES = [
         "name": "凛",
         "face": "serious",
         "char": true,
-        "text": "最終電車まであと26分。",
-        "jump": "c407"
+        "text": "最終電車まで",
+        "jump": "c926"
       },
       {
         "id": "c136",
@@ -13894,8 +13894,8 @@ const GAMES = [
         "name": "凛",
         "face": "serious",
         "char": true,
-        "text": "再実験は9割まで来たわ。",
-        "jump": "c334"
+        "text": "再実験は9割",
+        "jump": "c927"
       },
       {
         "id": "c143",
@@ -13908,8 +13908,8 @@ const GAMES = [
         "name": "凛",
         "face": "serious",
         "char": true,
-        "text": "責任者は私。筋は通すわ。",
-        "jump": "c368"
+        "text": "責任者は私。",
+        "jump": "c928"
       },
       {
         "id": "c145",
@@ -13984,8 +13984,8 @@ const GAMES = [
       {
         "id": "c155",
         "name": "高峰",
-        "text": "やあ、騒がしいね今日は。",
-        "jump": "c456"
+        "text": "やあ、騒がしい",
+        "jump": "c929"
       },
       {
         "id": "c156",
@@ -14036,14 +14036,14 @@ const GAMES = [
       {
         "id": "c161",
         "name": "悠太",
-        "text": "真壁先生、話があります。",
-        "jump": "c371"
+        "text": "真壁先生、",
+        "jump": "c930"
       },
       {
         "id": "c162",
         "name": "真壁",
-        "text": "助手くんから先手とはね。",
-        "jump": "c372"
+        "text": "助手くんから",
+        "jump": "c931"
       },
       {
         "id": "c163",
@@ -14114,8 +14114,8 @@ const GAMES = [
         "name": "凛",
         "face": "serious",
         "char": true,
-        "text": "以上が訂正後の結果です。",
-        "jump": "c413"
+        "text": "以上が訂正後の",
+        "jump": "c932"
       },
       {
         "id": "c174",
@@ -14146,8 +14146,8 @@ const GAMES = [
         "name": "凛",
         "face": "serious",
         "char": true,
-        "text": "集計過程の転記ミスです。",
-        "jump": "c415"
+        "text": "集計過程の",
+        "jump": "c933"
       },
       {
         "id": "c179",
@@ -19265,6 +19265,64 @@ const GAMES = [
         "name": "悠太",
         "text": "熱いやつ。",
         "jump": "c405"
+      },
+      {
+        "id": "c926",
+        "name": "凛",
+        "text": "あと26分。",
+        "face": "serious",
+        "char": true,
+        "jump": "c407"
+      },
+      {
+        "id": "c927",
+        "name": "凛",
+        "text": "まで来たわ。",
+        "face": "serious",
+        "char": true,
+        "jump": "c334"
+      },
+      {
+        "id": "c928",
+        "name": "凛",
+        "text": "筋は通すわ。",
+        "face": "serious",
+        "char": true,
+        "jump": "c368"
+      },
+      {
+        "id": "c929",
+        "name": "高峰",
+        "text": "ね今日は。",
+        "jump": "c456"
+      },
+      {
+        "id": "c930",
+        "name": "悠太",
+        "text": "話があります。",
+        "jump": "c371"
+      },
+      {
+        "id": "c931",
+        "name": "真壁",
+        "text": "先手とはね。",
+        "jump": "c372"
+      },
+      {
+        "id": "c932",
+        "name": "凛",
+        "text": "結果です。",
+        "face": "serious",
+        "char": true,
+        "jump": "c413"
+      },
+      {
+        "id": "c933",
+        "name": "凛",
+        "text": "転記ミスです。",
+        "face": "serious",
+        "char": true,
+        "jump": "c415"
       }
     ]
   },
