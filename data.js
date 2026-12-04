@@ -15122,8 +15122,8 @@ const GAMES = [
       {
         "id": "c320",
         "name": "悠太",
-        "text": "この人に、何か起きてる。",
-        "jump": "c535"
+        "text": "この人に、",
+        "jump": "c950"
       },
       {
         "id": "c321",
@@ -15200,10 +15200,10 @@ const GAMES = [
       {
         "id": "c332",
         "name": "凛",
-        "text": "明日の朝、元気に来なさい",
+        "text": "明日の朝、",
         "face": "serious",
         "char": true,
-        "jump": "c582"
+        "jump": "c951"
       },
       {
         "id": "c333",
@@ -15222,8 +15222,8 @@ const GAMES = [
       {
         "id": "c335",
         "name": "真壁",
-        "text": "本番で会おう、助手くん、",
-        "jump": "c609"
+        "text": "本番で会おう、",
+        "jump": "c952"
       },
       {
         "id": "c336",
@@ -15338,10 +15338,10 @@ const GAMES = [
       {
         "id": "c351",
         "name": "凛",
-        "text": "バレれば助成金は打ち切り",
+        "text": "バレれば",
         "face": "sad",
         "char": true,
-        "jump": "c586"
+        "jump": "c953"
       },
       {
         "id": "c352",
@@ -15402,8 +15402,8 @@ const GAMES = [
       {
         "id": "c360",
         "name": "真壁",
-        "text": "……じゃあ、本番で会おう",
-        "jump": "c566"
+        "text": "……じゃあ、",
+        "jump": "c954"
       },
       {
         "id": "c361",
@@ -15414,10 +15414,10 @@ const GAMES = [
       {
         "id": "c362",
         "name": "凛",
-        "text": "誤差は許さないわよ、悠太",
+        "text": "誤差は許さない",
         "face": "serious",
         "char": true,
-        "jump": "c567"
+        "jump": "c955"
       },
       {
         "id": "c363",
@@ -15472,10 +15472,10 @@ const GAMES = [
       {
         "id": "c370",
         "name": "凛",
-        "text": "巻き込むわけにはいかない",
+        "text": "巻き込む",
         "face": "serious",
         "char": true,
-        "jump": "c568"
+        "jump": "c956"
       },
       {
         "id": "c371",
@@ -15486,8 +15486,8 @@ const GAMES = [
       {
         "id": "c372",
         "name": "真壁",
-        "text": "……いいよ、その正直さ、",
-        "jump": "c615"
+        "text": "……いいよ、",
+        "jump": "c957"
       },
       {
         "id": "c373",
@@ -19435,6 +19435,62 @@ const GAMES = [
         "name": "小野寺",
         "text": "本当です、",
         "jump": "c661"
+      },
+      {
+        "id": "c950",
+        "name": "悠太",
+        "text": "何か起きてる。",
+        "jump": "c535"
+      },
+      {
+        "id": "c951",
+        "name": "凛",
+        "text": "元気に来なさい",
+        "face": "serious",
+        "char": true,
+        "jump": "c582"
+      },
+      {
+        "id": "c952",
+        "name": "真壁",
+        "text": "助手くん、",
+        "jump": "c609"
+      },
+      {
+        "id": "c953",
+        "name": "凛",
+        "text": "助成金は打ち切り",
+        "face": "sad",
+        "char": true,
+        "jump": "c586"
+      },
+      {
+        "id": "c954",
+        "name": "真壁",
+        "text": "本番で会おう",
+        "jump": "c566"
+      },
+      {
+        "id": "c955",
+        "name": "凛",
+        "text": "わよ、悠太",
+        "face": "serious",
+        "char": true,
+        "jump": "c567"
+      },
+      {
+        "id": "c956",
+        "name": "凛",
+        "text": "わけにはいかない",
+        "face": "serious",
+        "char": true,
+        "jump": "c568"
+      },
+      {
+        "id": "c957",
+        "name": "真壁",
+        "text": "その正直さ、",
+        "jump": "c615"
       }
     ]
   },
