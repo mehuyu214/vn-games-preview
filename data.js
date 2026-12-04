@@ -13324,8 +13324,8 @@ const GAMES = [
       {
         "id": "c59",
         "name": "悠太",
-        "text": "（教授の字……？　これ、",
-        "jump": "c444"
+        "text": "（教授の字……？",
+        "jump": "c918"
       },
       {
         "id": "c60",
@@ -13371,16 +13371,16 @@ const GAMES = [
       {
         "id": "c66",
         "name": "高峰",
-        "text": "データは人を裏切らんよ。",
-        "jump": "c305"
+        "text": "データは人を",
+        "jump": "c919"
       },
       {
         "id": "c67",
         "name": "凛",
         "face": "serious",
         "char": true,
-        "text": "……肝に銘じます、教授。",
-        "jump": "c396"
+        "text": "……肝に銘じ",
+        "jump": "c920"
       },
       {
         "id": "c68",
@@ -13448,8 +13448,8 @@ const GAMES = [
       {
         "id": "c78",
         "name": "悠太",
-        "text": "昼に言われても困ります、",
-        "jump": "c328"
+        "text": "昼に言われて",
+        "jump": "c921"
       },
       {
         "id": "c79",
@@ -13600,8 +13600,8 @@ const GAMES = [
         "name": "凛",
         "face": "serious",
         "char": true,
-        "text": "小野寺は帰るの。命令よ。",
-        "jump": "c332"
+        "text": "小野寺は帰るの。",
+        "jump": "c922"
       },
       {
         "id": "c101",
@@ -13648,8 +13648,8 @@ const GAMES = [
       {
         "id": "c107",
         "name": "悠太",
-        "text": "事実ですから。n数1の、",
-        "jump": "c514"
+        "text": "事実ですから。",
+        "jump": "c923"
       },
       {
         "id": "c108",
@@ -13729,8 +13729,8 @@ const GAMES = [
       {
         "id": "c119",
         "name": "悠太",
-        "text": "（帰らなくて正解だった。",
-        "jump": "c448"
+        "text": "（帰らなくて",
+        "jump": "c924"
       },
       {
         "id": "c120",
@@ -13820,8 +13820,8 @@ const GAMES = [
       {
         "id": "c131",
         "name": "悠太",
-        "text": "コーヒーです、熱いやつ。",
-        "jump": "c405"
+        "text": "コーヒーです、",
+        "jump": "c925"
       },
       {
         "id": "c132",
@@ -19213,6 +19213,58 @@ const GAMES = [
         "face": "sad",
         "char": true,
         "jump": "c352"
+      },
+      {
+        "id": "c918",
+        "name": "悠太",
+        "text": "　これ、",
+        "jump": "c444"
+      },
+      {
+        "id": "c919",
+        "name": "高峰",
+        "text": "裏切らんよ。",
+        "jump": "c305"
+      },
+      {
+        "id": "c920",
+        "name": "凛",
+        "text": "ます、教授。",
+        "face": "serious",
+        "char": true,
+        "jump": "c396"
+      },
+      {
+        "id": "c921",
+        "name": "悠太",
+        "text": "も困ります、",
+        "jump": "c328"
+      },
+      {
+        "id": "c922",
+        "name": "凛",
+        "text": "命令よ。",
+        "face": "serious",
+        "char": true,
+        "jump": "c332"
+      },
+      {
+        "id": "c923",
+        "name": "悠太",
+        "text": "n数1の、",
+        "jump": "c514"
+      },
+      {
+        "id": "c924",
+        "name": "悠太",
+        "text": "正解だった。",
+        "jump": "c448"
+      },
+      {
+        "id": "c925",
+        "name": "悠太",
+        "text": "熱いやつ。",
+        "jump": "c405"
       }
     ]
   },
