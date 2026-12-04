@@ -14184,8 +14184,8 @@ const GAMES = [
       {
         "id": "c184",
         "name": "小野寺",
-        "text": "先輩はずっと庇ってくれて",
-        "jump": "c417"
+        "text": "先輩はずっと",
+        "jump": "c934"
       },
       {
         "id": "c185",
@@ -14244,8 +14244,8 @@ const GAMES = [
       {
         "id": "c193",
         "name": "悠太",
-        "text": "（やっぱりだ。最初から、",
-        "jump": "c496"
+        "text": "（やっぱりだ。",
+        "jump": "c935"
       },
       {
         "id": "c194",
@@ -14359,8 +14359,8 @@ const GAMES = [
         "name": "凛",
         "face": "smile",
         "char": true,
-        "text": "最終電車まであと58分。",
-        "jump": "c301"
+        "text": "最終電車まで",
+        "jump": "c936"
       },
       {
         "id": "c210",
@@ -14454,8 +14454,8 @@ const GAMES = [
         "name": "凛",
         "face": "surprise",
         "char": true,
-        "text": "本当ですか。……守れた。",
-        "jump": "c423"
+        "text": "本当ですか。",
+        "jump": "c937"
       },
       {
         "id": "c225",
@@ -14594,8 +14594,8 @@ const GAMES = [
         "face": "pleasure",
         "char": true,
         "r18": true,
-        "text": "してないわ。……もっと、",
-        "jump": "c627"
+        "text": "してないわ。",
+        "jump": "c938"
       },
       {
         "id": "c244",
@@ -14615,8 +14615,8 @@ const GAMES = [
       {
         "id": "c246",
         "name": "悠太",
-        "text": "凛さん、声は我慢しなくて",
-        "jump": "c628"
+        "text": "凛さん、声は",
+        "jump": "c939"
       },
       {
         "id": "c247",
@@ -14644,10 +14644,10 @@ const GAMES = [
       },
       {
         "name": "悠太",
-        "text": "凛、ゆっくりでいいです。",
+        "text": "凛、ゆっくり",
         "r18": true,
         "id": "c250",
-        "jump": "c474"
+        "jump": "c940"
       },
       {
         "id": "c251",
@@ -14661,8 +14661,8 @@ const GAMES = [
       {
         "id": "c252",
         "name": "悠太",
-        "text": "凛。愛してます。ずっと、",
-        "jump": "c521"
+        "text": "凛。愛してます。",
+        "jump": "c941"
       },
       {
         "id": "c253",
@@ -19323,6 +19323,62 @@ const GAMES = [
         "face": "serious",
         "char": true,
         "jump": "c415"
+      },
+      {
+        "id": "c934",
+        "name": "小野寺",
+        "text": "庇ってくれて",
+        "jump": "c417"
+      },
+      {
+        "id": "c935",
+        "name": "悠太",
+        "text": "最初から、",
+        "jump": "c496"
+      },
+      {
+        "id": "c936",
+        "name": "凛",
+        "text": "あと58分。",
+        "face": "smile",
+        "char": true,
+        "jump": "c301"
+      },
+      {
+        "id": "c937",
+        "name": "凛",
+        "text": "……守れた。",
+        "face": "surprise",
+        "char": true,
+        "jump": "c423"
+      },
+      {
+        "id": "c938",
+        "name": "凛",
+        "text": "……もっと、",
+        "face": "pleasure",
+        "char": true,
+        "r18": true,
+        "jump": "c627"
+      },
+      {
+        "id": "c939",
+        "name": "悠太",
+        "text": "我慢しなくて",
+        "jump": "c628"
+      },
+      {
+        "id": "c940",
+        "name": "悠太",
+        "text": "でいいです。",
+        "r18": true,
+        "jump": "c474"
+      },
+      {
+        "id": "c941",
+        "name": "悠太",
+        "text": "ずっと、",
+        "jump": "c521"
       }
     ]
   },
