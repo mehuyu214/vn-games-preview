@@ -16094,8 +16094,8 @@ const GAMES = [
       {
         "id": "c459",
         "name": "悠太",
-        "text": "今日のカウントダウンは、",
-        "jump": "c710"
+        "text": "今日の",
+        "jump": "c966"
       },
       {
         "id": "c460",
@@ -16106,8 +16106,8 @@ const GAMES = [
       {
         "id": "c461",
         "name": "小野寺",
-        "text": "私の、私のミスなんです、",
-        "jump": "c712"
+        "text": "私の、",
+        "jump": "c967"
       },
       {
         "id": "c462",
@@ -16160,10 +16160,10 @@ const GAMES = [
       {
         "id": "c469",
         "name": "凛",
-        "text": "あなたは止めてくれたわ、",
+        "text": "あなたは",
         "face": "sad",
         "char": true,
-        "jump": "c738"
+        "jump": "c968"
       },
       {
         "id": "c470",
@@ -16174,8 +16174,8 @@ const GAMES = [
       {
         "id": "c471",
         "name": "悠太",
-        "text": "痛くないですか、凛さん、",
-        "jump": "c619"
+        "text": "痛くないですか、",
+        "jump": "c969"
       },
       {
         "id": "c472",
@@ -16318,10 +16318,10 @@ const GAMES = [
       {
         "id": "c492",
         "name": "凛",
-        "text": "訂正文書に添えましょう、",
+        "text": "訂正文書に",
         "face": "serious",
         "char": true,
-        "jump": "c740"
+        "jump": "c970"
       },
       {
         "id": "c493",
@@ -16406,11 +16406,11 @@ const GAMES = [
       {
         "id": "c505",
         "name": "凛",
-        "text": "……好き、好きなの……！",
+        "text": "……好き、",
         "face": "ecstasy",
         "char": true,
         "r18": true,
-        "jump": "c254"
+        "jump": "c971"
       },
       {
         "id": "c506",
@@ -16465,8 +16465,8 @@ const GAMES = [
       {
         "id": "c514",
         "name": "悠太",
-        "text": "確かな真実ってやつです、",
-        "jump": "c743"
+        "text": "確かな真実",
+        "jump": "c972"
       },
       {
         "id": "c515",
@@ -16513,8 +16513,8 @@ const GAMES = [
       {
         "id": "c522",
         "name": "悠太",
-        "text": "凛さん、後悔しませんか。",
-        "jump": "c21"
+        "text": "凛さん、",
+        "jump": "c973"
       },
       {
         "id": "c523",
@@ -19543,6 +19543,61 @@ const GAMES = [
         "name": "真壁",
         "text": "はどうだい、",
         "jump": "c737"
+      },
+      {
+        "id": "c966",
+        "name": "悠太",
+        "text": "カウントダウンは、",
+        "jump": "c710"
+      },
+      {
+        "id": "c967",
+        "name": "小野寺",
+        "text": "私のミスなんです、",
+        "jump": "c712"
+      },
+      {
+        "id": "c968",
+        "name": "凛",
+        "text": "止めてくれたわ、",
+        "face": "sad",
+        "char": true,
+        "jump": "c738"
+      },
+      {
+        "id": "c969",
+        "name": "悠太",
+        "text": "凛さん、",
+        "jump": "c619"
+      },
+      {
+        "id": "c970",
+        "name": "凛",
+        "text": "添えましょう、",
+        "face": "serious",
+        "char": true,
+        "jump": "c740"
+      },
+      {
+        "id": "c971",
+        "name": "凛",
+        "text": "好きなの……！",
+        "face": "ecstasy",
+        "char": true,
+        "r18": true,
+        "jump": "c254"
+      },
+      {
+        "id": "c972",
+        "name": "悠太",
+        "text": "ってやつです、",
+        "jump": "c743"
+      },
+      {
+        "id": "c973",
+        "name": "悠太",
+        "text": "後悔しませんか。",
+        "jump": "c21"
       }
     ]
   },
