@@ -16997,8 +16997,8 @@ const GAMES = [
       {
         "id": "c591",
         "name": "悠太",
-        "text": "凛さん、遠慮なくどうぞ。",
-        "jump": "c128"
+        "text": "凛さん、",
+        "jump": "c990"
       },
       {
         "id": "c592",
@@ -17111,8 +17111,8 @@ const GAMES = [
       {
         "id": "c608",
         "name": "小野寺",
-        "text": "本当に、そんな急に……。",
-        "jump": "c140"
+        "text": "本当に、そんな",
+        "jump": "c991"
       },
       {
         "id": "c609",
@@ -17414,10 +17414,10 @@ const GAMES = [
       {
         "id": "c652",
         "name": "凛",
-        "text": "今すぐ消してちょうだい。",
+        "text": "今すぐ消して",
         "face": "serious",
         "char": true,
-        "jump": "c15"
+        "jump": "c992"
       },
       {
         "id": "c653",
@@ -17841,10 +17841,10 @@ const GAMES = [
       {
         "id": "c715",
         "name": "凛",
-        "text": "近づかないのが一番安全。",
+        "text": "近づかないのが",
         "face": "serious",
         "char": true,
-        "jump": "c442"
+        "jump": "c993"
       },
       {
         "id": "c716",
@@ -17895,11 +17895,11 @@ const GAMES = [
       {
         "id": "c723",
         "name": "凛",
-        "text": "再現性も、きっと高いわ。",
+        "text": "再現性も、",
         "face": "love",
         "char": true,
         "r18": true,
-        "jump": "c383"
+        "jump": "c994"
       },
       {
         "id": "c724",
@@ -19712,6 +19712,43 @@ const GAMES = [
         "face": "smile",
         "char": true,
         "jump": "c289"
+      },
+      {
+        "id": "c990",
+        "name": "悠太",
+        "text": "遠慮なくどうぞ。",
+        "jump": "c128"
+      },
+      {
+        "id": "c991",
+        "name": "小野寺",
+        "text": "急に……。",
+        "jump": "c140"
+      },
+      {
+        "id": "c992",
+        "name": "凛",
+        "text": "ちょうだい。",
+        "face": "serious",
+        "char": true,
+        "jump": "c15"
+      },
+      {
+        "id": "c993",
+        "name": "凛",
+        "text": "一番安全。",
+        "face": "serious",
+        "char": true,
+        "jump": "c442"
+      },
+      {
+        "id": "c994",
+        "name": "凛",
+        "text": "きっと高いわ。",
+        "face": "love",
+        "char": true,
+        "r18": true,
+        "jump": "c383"
       }
     ]
   },
