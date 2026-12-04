@@ -14815,8 +14815,8 @@ const GAMES = [
         "name": "凛",
         "face": "sad",
         "char": true,
-        "text": "責任の取り方も込みでね。",
-        "jump": "c339"
+        "text": "責任の取り方",
+        "jump": "c942"
       },
       {
         "id": "c275",
@@ -14843,8 +14843,8 @@ const GAMES = [
         "name": "凛",
         "face": "shy",
         "char": true,
-        "text": "あの夜のことは忘れない。",
-        "jump": "c384"
+        "text": "あの夜のことは",
+        "jump": "c943"
       },
       {
         "id": "c279",
@@ -14869,8 +14869,8 @@ const GAMES = [
       {
         "id": "c282",
         "name": "小野寺",
-        "text": "私、私、頑張りますから。",
-        "jump": "c385"
+        "text": "私、私、",
+        "jump": "c944"
       },
       {
         "id": "c283",
@@ -14950,8 +14950,8 @@ const GAMES = [
       {
         "id": "c294",
         "name": "小野寺",
-        "text": "眠れなくて、ずっと……。",
-        "jump": "c74"
+        "text": "眠れなくて、",
+        "jump": "c945"
       },
       {
         "id": "c295",
@@ -14998,10 +14998,10 @@ const GAMES = [
       {
         "id": "c301",
         "name": "凛",
-        "text": "今日こそ、二人で乗るわよ",
+        "text": "今日こそ、",
         "face": "smile",
         "char": true,
-        "jump": "c543"
+        "jump": "c946"
       },
       {
         "id": "c302",
@@ -15012,10 +15012,10 @@ const GAMES = [
       {
         "id": "c303",
         "name": "凛",
-        "text": "残りは図3だけのはずよ、",
+        "text": "残りは図3",
         "face": "serious",
         "char": true,
-        "jump": "c630"
+        "jump": "c947"
       },
       {
         "id": "c304",
@@ -15032,8 +15032,8 @@ const GAMES = [
       {
         "id": "c306",
         "name": "小野寺",
-        "text": "きっと気のせいですよね、",
-        "jump": "c631"
+        "text": "きっと気のせい",
+        "jump": "c948"
       },
       {
         "id": "c307",
@@ -15058,8 +15058,8 @@ const GAMES = [
       {
         "id": "c310",
         "name": "小野寺",
-        "text": "手伝いますぅ、本当です、",
-        "jump": "c661"
+        "text": "手伝いますぅ、",
+        "jump": "c949"
       },
       {
         "id": "c311",
@@ -19379,6 +19379,62 @@ const GAMES = [
         "name": "悠太",
         "text": "ずっと、",
         "jump": "c521"
+      },
+      {
+        "id": "c942",
+        "name": "凛",
+        "text": "も込みでね。",
+        "face": "sad",
+        "char": true,
+        "jump": "c339"
+      },
+      {
+        "id": "c943",
+        "name": "凛",
+        "text": "忘れない。",
+        "face": "shy",
+        "char": true,
+        "jump": "c384"
+      },
+      {
+        "id": "c944",
+        "name": "小野寺",
+        "text": "頑張りますから。",
+        "jump": "c385"
+      },
+      {
+        "id": "c945",
+        "name": "小野寺",
+        "text": "ずっと……。",
+        "jump": "c74"
+      },
+      {
+        "id": "c946",
+        "name": "凛",
+        "text": "二人で乗るわよ",
+        "face": "smile",
+        "char": true,
+        "jump": "c543"
+      },
+      {
+        "id": "c947",
+        "name": "凛",
+        "text": "だけのはずよ、",
+        "face": "serious",
+        "char": true,
+        "jump": "c630"
+      },
+      {
+        "id": "c948",
+        "name": "小野寺",
+        "text": "ですよね、",
+        "jump": "c631"
+      },
+      {
+        "id": "c949",
+        "name": "小野寺",
+        "text": "本当です、",
+        "jump": "c661"
       }
     ]
   },
