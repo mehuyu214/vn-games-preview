@@ -12935,8 +12935,8 @@ const GAMES = [
       {
         "id": "c05",
         "name": "悠太",
-        "text": "はい、8割終わりました。",
-        "jump": "c343"
+        "text": "はい、8割",
+        "jump": "c910"
       },
       {
         "id": "c06",
@@ -12971,8 +12971,8 @@ const GAMES = [
         "name": "凛",
         "face": "serious",
         "char": true,
-        "text": "悠太、その図3、生データ",
-        "jump": "c555"
+        "text": "悠太、",
+        "jump": "c911"
       },
       {
         "id": "c11",
@@ -12991,8 +12991,8 @@ const GAMES = [
       {
         "id": "c13",
         "name": "悠太",
-        "text": "（凛さんの手が止まった。",
-        "jump": "c391"
+        "text": "（凛さんの手",
+        "jump": "c912"
       },
       {
         "id": "c14",
@@ -13065,8 +13065,8 @@ const GAMES = [
         "name": "凛",
         "face": "serious",
         "char": true,
-        "text": "今夜のことは誤差範囲よ。",
-        "jump": "c436"
+        "text": "今夜のことは",
+        "jump": "c913"
       },
       {
         "id": "c23",
@@ -13119,8 +13119,8 @@ const GAMES = [
       {
         "id": "c30",
         "name": "悠太",
-        "text": "（なんだその例え。でも、",
-        "jump": "c519"
+        "text": "（なんだその例え",
+        "jump": "c914"
       },
       {
         "id": "c31",
@@ -13166,8 +13166,8 @@ const GAMES = [
         "name": "凛",
         "face": "serious",
         "char": true,
-        "text": "私が見つけたのは三日前。",
-        "jump": "c350"
+        "text": "私が見つけたのは",
+        "jump": "c915"
       },
       {
         "id": "c38",
@@ -13186,16 +13186,16 @@ const GAMES = [
       {
         "id": "c40",
         "name": "悠太",
-        "text": "高峰先生の、現役最後の研",
-        "jump": "c541"
+        "text": "高峰先生の、",
+        "jump": "c916"
       },
       {
         "id": "c41",
         "name": "凛",
         "face": "sad",
         "char": true,
-        "text": "だから消してほしかった。",
-        "jump": "c352"
+        "text": "だから消して",
+        "jump": "c917"
       },
       {
         "id": "c42",
@@ -19157,6 +19157,62 @@ const GAMES = [
         "face": "cry",
         "char": true,
         "jump": "c292"
+      },
+      {
+        "id": "c910",
+        "name": "悠太",
+        "text": "終わりました。",
+        "jump": "c343"
+      },
+      {
+        "id": "c911",
+        "name": "凛",
+        "text": "その図3、生データ",
+        "face": "serious",
+        "char": true,
+        "jump": "c555"
+      },
+      {
+        "id": "c912",
+        "name": "悠太",
+        "text": "が止まった。",
+        "jump": "c391"
+      },
+      {
+        "id": "c913",
+        "name": "凛",
+        "text": "誤差範囲よ。",
+        "face": "serious",
+        "char": true,
+        "jump": "c436"
+      },
+      {
+        "id": "c914",
+        "name": "悠太",
+        "text": "。でも、",
+        "jump": "c519"
+      },
+      {
+        "id": "c915",
+        "name": "凛",
+        "text": "三日前。",
+        "face": "serious",
+        "char": true,
+        "jump": "c350"
+      },
+      {
+        "id": "c916",
+        "name": "悠太",
+        "text": "現役最後の研",
+        "jump": "c541"
+      },
+      {
+        "id": "c917",
+        "name": "凛",
+        "text": "ほしかった。",
+        "face": "sad",
+        "char": true,
+        "jump": "c352"
       }
     ]
   },
