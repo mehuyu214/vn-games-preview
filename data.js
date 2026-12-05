@@ -25451,10 +25451,10 @@ const GAMES = [
       {
         "id": "d839",
         "name": "優奈",
-        "text": "渡す決意と表裏でしたから",
+        "text": "渡す決意と",
         "face": "sad",
         "char": true,
-        "jump": "d169"
+        "jump": "d1243"
       },
       {
         "id": "d840",
@@ -25465,10 +25465,10 @@ const GAMES = [
       {
         "id": "d841",
         "name": "優奈",
-        "text": "ご用件だけなら伺います。",
+        "text": "ご用件だけなら",
         "face": "serious",
         "char": true,
-        "jump": "d402"
+        "jump": "d1244"
       },
       {
         "id": "d842",
@@ -25491,8 +25491,8 @@ const GAMES = [
       {
         "id": "d845",
         "name": "白鳥",
-        "text": "始める前にお茶をどうぞ。",
-        "jump": "d414"
+        "text": "始める前に",
+        "jump": "d1245"
       },
       {
         "id": "d846",
@@ -25503,10 +25503,10 @@ const GAMES = [
       {
         "id": "d847",
         "name": "優奈",
-        "text": "どうか、忘れてください。",
+        "text": "どうか、",
         "face": "sad",
         "char": true,
-        "jump": "d347"
+        "jump": "d1246"
       },
       {
         "id": "d848",
@@ -25555,8 +25555,8 @@ const GAMES = [
       {
         "id": "d854",
         "name": "白鳥",
-        "text": "お茶をお持ちしましたよ。",
-        "jump": "d356"
+        "text": "お茶を",
+        "jump": "d1247"
       },
       {
         "id": "d855",
@@ -25581,8 +25581,8 @@ const GAMES = [
       {
         "id": "d858",
         "name": "悠太",
-        "text": "本の中で眠っていたのか。",
-        "jump": "d485"
+        "text": "本の中で",
+        "jump": "d1248"
       },
       {
         "id": "d859",
@@ -25607,10 +25607,10 @@ const GAMES = [
       {
         "id": "d862",
         "name": "優奈",
-        "text": "明日、隣にいてください。",
+        "text": "明日、",
         "face": "serious",
         "char": true,
-        "jump": "d608"
+        "jump": "d1249"
       },
       {
         "id": "d863",
@@ -25629,10 +25629,10 @@ const GAMES = [
       {
         "id": "d865",
         "name": "優奈",
-        "text": "本をどうしたいんですか。",
+        "text": "本をどうしたい",
         "face": "serious",
         "char": true,
-        "jump": "d508"
+        "jump": "d1250"
       },
       {
         "id": "d866",
@@ -28212,6 +28212,64 @@ const GAMES = [
         "name": "悠太",
         "text": "隣にいます",
         "jump": "d282"
+      },
+      {
+        "id": "d1243",
+        "name": "優奈",
+        "text": "表裏でしたから",
+        "face": "sad",
+        "char": true,
+        "jump": "d169"
+      },
+      {
+        "id": "d1244",
+        "name": "優奈",
+        "text": "伺います。",
+        "face": "serious",
+        "char": true,
+        "jump": "d402"
+      },
+      {
+        "id": "d1245",
+        "name": "白鳥",
+        "text": "お茶をどうぞ。",
+        "jump": "d414"
+      },
+      {
+        "id": "d1246",
+        "name": "優奈",
+        "text": "忘れてください。",
+        "face": "sad",
+        "char": true,
+        "jump": "d347"
+      },
+      {
+        "id": "d1247",
+        "name": "白鳥",
+        "text": "お持ちしましたよ。",
+        "jump": "d356"
+      },
+      {
+        "id": "d1248",
+        "name": "悠太",
+        "text": "眠っていたのか。",
+        "jump": "d485"
+      },
+      {
+        "id": "d1249",
+        "name": "優奈",
+        "text": "隣にいてください。",
+        "face": "serious",
+        "char": true,
+        "jump": "d608"
+      },
+      {
+        "id": "d1250",
+        "name": "優奈",
+        "text": "んですか。",
+        "face": "serious",
+        "char": true,
+        "jump": "d508"
       }
     ]
   },
