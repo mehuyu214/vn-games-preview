@@ -23231,10 +23231,10 @@ const GAMES = [
       {
         "id": "d514",
         "name": "優奈",
-        "text": "こんな気持ち、初めて。",
+        "text": "こんな気持ち、",
         "face": "ecstasy",
         "char": true,
-        "jump": "d258b"
+        "jump": "d1295"
       },
       {
         "id": "d515",
@@ -23247,8 +23247,8 @@ const GAMES = [
       {
         "id": "d516",
         "name": "悠太",
-        "text": "司書見習いの礼儀です、",
-        "jump": "d1047"
+        "text": "司書見習いの",
+        "jump": "d1296"
       },
       {
         "id": "d517",
@@ -23281,10 +23281,10 @@ const GAMES = [
       {
         "id": "d521",
         "name": "優奈",
-        "text": "……今日は、帰しません",
+        "text": "……今日は、",
         "face": "love",
         "char": true,
-        "jump": "d247"
+        "jump": "d1297"
       },
       {
         "id": "d522",
@@ -23351,16 +23351,16 @@ const GAMES = [
       {
         "id": "d531",
         "name": "悠太",
-        "text": "即答が、俺の答えです。",
-        "jump": "d243b"
+        "text": "即答が、",
+        "jump": "d1298"
       },
       {
         "id": "d532",
         "name": "優奈",
-        "text": "初めてだから、ゆっくり",
+        "text": "初めてだから、",
         "face": "pleasure",
         "char": true,
-        "jump": "d257"
+        "jump": "d1299"
       },
       {
         "id": "d533",
@@ -23373,10 +23373,10 @@ const GAMES = [
       {
         "id": "d534",
         "name": "優奈",
-        "text": "――、ええと、その……",
+        "text": "――、ええと、",
         "face": "serious",
         "char": true,
-        "jump": "d27"
+        "jump": "d1300"
       },
       {
         "id": "d535",
@@ -23387,8 +23387,8 @@ const GAMES = [
       {
         "id": "d536",
         "name": "園田",
-        "text": "半世紀待った祝いに、ね",
-        "jump": "d230"
+        "text": "半世紀待った",
+        "jump": "d1301"
       },
       {
         "id": "d537",
@@ -23621,10 +23621,10 @@ const GAMES = [
       {
         "id": "d571",
         "name": "優奈",
-        "text": "あんなに近かったのに。",
+        "text": "あんなに",
         "face": "sad",
         "char": true,
-        "jump": "d421"
+        "jump": "d1302"
       },
       {
         "id": "d572",
@@ -28578,6 +28578,64 @@ const GAMES = [
         "name": "悠太",
         "text": "見ていただけ",
         "jump": "d253"
+      },
+      {
+        "id": "d1295",
+        "name": "優奈",
+        "text": "初めて。",
+        "face": "ecstasy",
+        "char": true,
+        "jump": "d258b"
+      },
+      {
+        "id": "d1296",
+        "name": "悠太",
+        "text": "礼儀です、",
+        "jump": "d1047"
+      },
+      {
+        "id": "d1297",
+        "name": "優奈",
+        "text": "帰しません",
+        "face": "love",
+        "char": true,
+        "jump": "d247"
+      },
+      {
+        "id": "d1298",
+        "name": "悠太",
+        "text": "俺の答えです。",
+        "jump": "d243b"
+      },
+      {
+        "id": "d1299",
+        "name": "優奈",
+        "text": "ゆっくり",
+        "face": "pleasure",
+        "char": true,
+        "jump": "d257"
+      },
+      {
+        "id": "d1300",
+        "name": "優奈",
+        "text": "その……",
+        "face": "serious",
+        "char": true,
+        "jump": "d27"
+      },
+      {
+        "id": "d1301",
+        "name": "園田",
+        "text": "祝いに、ね",
+        "jump": "d230"
+      },
+      {
+        "id": "d1302",
+        "name": "優奈",
+        "text": "近かったのに。",
+        "face": "sad",
+        "char": true,
+        "jump": "d421"
       }
     ]
   },
