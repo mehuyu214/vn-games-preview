@@ -25967,8 +25967,8 @@ const GAMES = [
       {
         "id": "d913",
         "name": "悠太",
-        "text": "一気に身内ごとになった",
-        "jump": "d106"
+        "text": "一気に身内",
+        "jump": "d1343"
       },
       {
         "id": "d914",
@@ -26033,8 +26033,8 @@ const GAMES = [
       {
         "id": "d923",
         "name": "白鳥",
-        "text": "私の前の前の館長です。",
-        "jump": "d483"
+        "text": "私の前の前の",
+        "jump": "d1344"
       },
       {
         "id": "d924",
@@ -26191,10 +26191,10 @@ const GAMES = [
       {
         "id": "d945",
         "name": "優奈",
-        "text": "少しお話ができますか。",
+        "text": "少しお話が",
         "face": "serious",
         "char": true,
-        "jump": "d671"
+        "jump": "d1345"
       },
       {
         "id": "d946",
@@ -26257,8 +26257,8 @@ const GAMES = [
       {
         "id": "d954",
         "name": "榊",
-        "text": "どうしても気になる一文",
-        "jump": "d681"
+        "text": "どうしても",
+        "jump": "d1346"
       },
       {
         "id": "d955",
@@ -26345,10 +26345,10 @@ const GAMES = [
       {
         "id": "d968",
         "name": "優奈",
-        "text": "根気との勝負になります",
+        "text": "根気との",
         "face": "smile",
         "char": true,
-        "jump": "d06"
+        "jump": "d1347"
       },
       {
         "id": "d969",
@@ -26361,8 +26361,8 @@ const GAMES = [
       {
         "id": "d970",
         "name": "悠太",
-        "text": "たった一度の規則破りで",
-        "jump": "d145"
+        "text": "たった一度の",
+        "jump": "d1348"
       },
       {
         "id": "d971",
@@ -26373,10 +26373,10 @@ const GAMES = [
       {
         "id": "d972",
         "name": "優奈",
-        "text": "わたしの新しい規則です",
+        "text": "わたしの",
         "face": "love",
         "char": true,
-        "jump": "d254"
+        "jump": "d1349"
       },
       {
         "id": "d973",
@@ -26387,10 +26387,10 @@ const GAMES = [
       {
         "id": "d974",
         "name": "優奈",
-        "text": "わたしの憧れの人でした",
+        "text": "わたしの",
         "face": "serious",
         "char": true,
-        "jump": "d105"
+        "jump": "d1350"
       },
       {
         "id": "d975",
@@ -28902,6 +28902,62 @@ const GAMES = [
         "face": "serious",
         "char": true,
         "jump": "d73"
+      },
+      {
+        "id": "d1343",
+        "name": "悠太",
+        "text": "ごとになった",
+        "jump": "d106"
+      },
+      {
+        "id": "d1344",
+        "name": "白鳥",
+        "text": "館長です。",
+        "jump": "d483"
+      },
+      {
+        "id": "d1345",
+        "name": "優奈",
+        "text": "できますか。",
+        "face": "serious",
+        "char": true,
+        "jump": "d671"
+      },
+      {
+        "id": "d1346",
+        "name": "榊",
+        "text": "気になる一文",
+        "jump": "d681"
+      },
+      {
+        "id": "d1347",
+        "name": "優奈",
+        "text": "勝負になります",
+        "face": "smile",
+        "char": true,
+        "jump": "d06"
+      },
+      {
+        "id": "d1348",
+        "name": "悠太",
+        "text": "規則破りで",
+        "jump": "d145"
+      },
+      {
+        "id": "d1349",
+        "name": "優奈",
+        "text": "新しい規則です",
+        "face": "love",
+        "char": true,
+        "jump": "d254"
+      },
+      {
+        "id": "d1350",
+        "name": "優奈",
+        "text": "憧れの人でした",
+        "face": "serious",
+        "char": true,
+        "jump": "d105"
       }
     ]
   },
