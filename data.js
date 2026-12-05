@@ -25167,10 +25167,10 @@ const GAMES = [
       {
         "id": "d797",
         "name": "優奈",
-        "text": "よろしくお願いしますね。",
+        "text": "よろしく",
         "face": "smile",
         "char": true,
-        "jump": "d328"
+        "jump": "d1235"
       },
       {
         "id": "d798",
@@ -25181,8 +25181,8 @@ const GAMES = [
       {
         "id": "d799",
         "name": "白鳥",
-        "text": "今日は早く休みましょう。",
-        "jump": "d360"
+        "text": "今日は早く",
+        "jump": "d1236"
       },
       {
         "id": "d800",
@@ -25316,17 +25316,17 @@ const GAMES = [
       {
         "id": "d819",
         "name": "優奈",
-        "text": "いえ、見ていてください。",
+        "text": "いえ、",
         "face": "pleasure",
         "char": true,
         "r18": true,
-        "jump": "d515"
+        "jump": "d1237"
       },
       {
         "id": "d820",
         "name": "園田",
-        "text": "伝言ひとつ、残せなかった",
-        "jump": "d136"
+        "text": "伝言ひとつ、",
+        "jump": "d1238"
       },
       {
         "id": "d821",
@@ -25351,16 +25351,16 @@ const GAMES = [
       {
         "id": "d824",
         "name": "悠太",
-        "text": "照らし合わせたんですけど",
-        "jump": "d14"
+        "text": "照らし合わせ",
+        "jump": "d1239"
       },
       {
         "id": "d825",
         "name": "優奈",
-        "text": "どうか分かってください。",
+        "text": "どうか",
         "face": "serious",
         "char": true,
-        "jump": "d553"
+        "jump": "d1240"
       },
       {
         "id": "d826",
@@ -25397,8 +25397,8 @@ const GAMES = [
       {
         "id": "d831",
         "name": "園田",
-        "text": "閲覧室まで届いていたよ。",
-        "jump": "d185b"
+        "text": "閲覧室まで",
+        "jump": "d1241"
       },
       {
         "id": "d832",
@@ -25439,8 +25439,8 @@ const GAMES = [
       {
         "id": "d837",
         "name": "悠太",
-        "text": "言える日まで、隣にいます",
-        "jump": "d282"
+        "text": "言える日まで、",
+        "jump": "d1242"
       },
       {
         "id": "d838",
@@ -28157,6 +28157,61 @@ const GAMES = [
         "name": "榊",
         "text": "もらえませんか",
         "jump": "d86"
+      },
+      {
+        "id": "d1235",
+        "name": "優奈",
+        "text": "お願いしますね。",
+        "face": "smile",
+        "char": true,
+        "jump": "d328"
+      },
+      {
+        "id": "d1236",
+        "name": "白鳥",
+        "text": "休みましょう。",
+        "jump": "d360"
+      },
+      {
+        "id": "d1237",
+        "name": "優奈",
+        "text": "見ていてください。",
+        "face": "pleasure",
+        "char": true,
+        "r18": true,
+        "jump": "d515"
+      },
+      {
+        "id": "d1238",
+        "name": "園田",
+        "text": "残せなかった",
+        "jump": "d136"
+      },
+      {
+        "id": "d1239",
+        "name": "悠太",
+        "text": "たんですけど",
+        "jump": "d14"
+      },
+      {
+        "id": "d1240",
+        "name": "優奈",
+        "text": "分かってください。",
+        "face": "serious",
+        "char": true,
+        "jump": "d553"
+      },
+      {
+        "id": "d1241",
+        "name": "園田",
+        "text": "届いていたよ。",
+        "jump": "d185b"
+      },
+      {
+        "id": "d1242",
+        "name": "悠太",
+        "text": "隣にいます",
+        "jump": "d282"
       }
     ]
   },
