@@ -24829,10 +24829,10 @@ const GAMES = [
       {
         "id": "d747",
         "name": "優奈",
-        "text": "わたしを、信じてください",
+        "text": "わたしを、",
         "face": "sad",
         "char": true,
-        "jump": "d29"
+        "jump": "d1227"
       },
       {
         "id": "d748",
@@ -24925,8 +24925,8 @@ const GAMES = [
       {
         "id": "d761",
         "name": "悠太",
-        "text": "優奈さん仕込みですから。",
-        "jump": "d597"
+        "text": "優奈さん",
+        "jump": "d1228"
       },
       {
         "id": "d762",
@@ -24963,10 +24963,10 @@ const GAMES = [
       {
         "id": "d767",
         "name": "優奈",
-        "text": "除籍されるはずなんです。",
+        "text": "除籍される",
         "face": "sad",
         "char": true,
-        "jump": "d605"
+        "jump": "d1229"
       },
       {
         "id": "d768",
@@ -25021,8 +25021,8 @@ const GAMES = [
       {
         "id": "d775",
         "name": "園田",
-        "text": "お茶の匂いに釣られてね。",
-        "jump": "d457"
+        "text": "お茶の匂いに",
+        "jump": "d1230"
       },
       {
         "id": "d776",
@@ -25035,16 +25035,16 @@ const GAMES = [
       {
         "id": "d777",
         "name": "優奈",
-        "text": "すれ違っていたんですね。",
+        "text": "すれ違って",
         "face": "cry",
         "char": true,
-        "jump": "d509"
+        "jump": "d1231"
       },
       {
         "id": "d778",
         "name": "園田",
-        "text": "とびきりの一杯を頼むよ。",
-        "jump": "d536"
+        "text": "とびきりの",
+        "jump": "d1232"
       },
       {
         "id": "d779",
@@ -25063,10 +25063,10 @@ const GAMES = [
       {
         "id": "d781",
         "name": "優奈",
-        "text": "直すことしかできません。",
+        "text": "直すこと",
         "face": "sad",
         "char": true,
-        "jump": "d522"
+        "jump": "d1233"
       },
       {
         "id": "d782",
@@ -25161,8 +25161,8 @@ const GAMES = [
       {
         "id": "d796",
         "name": "榊",
-        "text": "話を聞いてもらえませんか",
-        "jump": "d86"
+        "text": "話を聞いて",
+        "jump": "d1234"
       },
       {
         "id": "d797",
@@ -28101,6 +28101,62 @@ const GAMES = [
         "face": "sad",
         "char": true,
         "jump": "d145b"
+      },
+      {
+        "id": "d1227",
+        "name": "優奈",
+        "text": "信じてください",
+        "face": "sad",
+        "char": true,
+        "jump": "d29"
+      },
+      {
+        "id": "d1228",
+        "name": "悠太",
+        "text": "仕込みですから。",
+        "jump": "d597"
+      },
+      {
+        "id": "d1229",
+        "name": "優奈",
+        "text": "はずなんです。",
+        "face": "sad",
+        "char": true,
+        "jump": "d605"
+      },
+      {
+        "id": "d1230",
+        "name": "園田",
+        "text": "釣られてね。",
+        "jump": "d457"
+      },
+      {
+        "id": "d1231",
+        "name": "優奈",
+        "text": "いたんですね。",
+        "face": "cry",
+        "char": true,
+        "jump": "d509"
+      },
+      {
+        "id": "d1232",
+        "name": "園田",
+        "text": "一杯を頼むよ。",
+        "jump": "d536"
+      },
+      {
+        "id": "d1233",
+        "name": "優奈",
+        "text": "しかできません。",
+        "face": "sad",
+        "char": true,
+        "jump": "d522"
+      },
+      {
+        "id": "d1234",
+        "name": "榊",
+        "text": "もらえませんか",
+        "jump": "d86"
       }
     ]
   },
