@@ -19869,8 +19869,8 @@ const GAMES = [
       {
         "id": "d15",
         "name": "悠太",
-        "text": "台帳にも蔵書目録にも、",
-        "jump": "d595"
+        "text": "台帳にも",
+        "jump": "d1263"
       },
       {
         "id": "d16",
@@ -19913,10 +19913,10 @@ const GAMES = [
       {
         "id": "d22",
         "name": "優奈",
-        "text": "お願いです、悠太さん。",
+        "text": "お願いです、",
         "face": "serious",
         "char": true,
-        "jump": "d621"
+        "jump": "d1264"
       },
       {
         "id": "d23",
@@ -20088,10 +20088,10 @@ const GAMES = [
       {
         "id": "d46",
         "name": "優奈",
-        "text": "隠しては……いません。",
+        "text": "隠しては",
         "face": "angry",
         "char": true,
-        "jump": "d580"
+        "jump": "d1265"
       },
       {
         "id": "d47",
@@ -20124,8 +20124,8 @@ const GAMES = [
       {
         "id": "d51",
         "name": "悠太",
-        "text": "園田さんって人に宛てた",
-        "jump": "d762"
+        "text": "園田さんって",
+        "jump": "d1266"
       },
       {
         "id": "d52",
@@ -20216,10 +20216,10 @@ const GAMES = [
       {
         "id": "d63",
         "name": "優奈",
-        "text": "悠太さんは、本当に……",
+        "text": "悠太さんは、",
         "face": "smile",
         "char": true,
-        "jump": "d624"
+        "jump": "d1267"
       },
       {
         "id": "d64",
@@ -20295,8 +20295,8 @@ const GAMES = [
       {
         "id": "d74",
         "name": "悠太",
-        "text": "（この席に座り続けて、",
-        "jump": "d601"
+        "text": "（この席に",
+        "jump": "d1268"
       },
       {
         "id": "d75",
@@ -20325,8 +20325,8 @@ const GAMES = [
       {
         "id": "d78",
         "name": "園田",
-        "text": "あんたの淹れるお茶は、",
-        "jump": "d582"
+        "text": "あんたの",
+        "jump": "d1269"
       },
       {
         "id": "d79",
@@ -20490,10 +20490,10 @@ const GAMES = [
       {
         "id": "d104",
         "name": "優奈",
-        "text": "榊梓。わたしの祖母で、",
+        "text": "榊梓。",
         "face": "serious",
         "char": true,
-        "jump": "d764"
+        "jump": "d1270"
       },
       {
         "id": "d105",
@@ -28358,6 +28358,62 @@ const GAMES = [
         "face": "serious",
         "char": true,
         "jump": "d67"
+      },
+      {
+        "id": "d1263",
+        "name": "悠太",
+        "text": "蔵書目録にも、",
+        "jump": "d595"
+      },
+      {
+        "id": "d1264",
+        "name": "優奈",
+        "text": "悠太さん。",
+        "face": "serious",
+        "char": true,
+        "jump": "d621"
+      },
+      {
+        "id": "d1265",
+        "name": "優奈",
+        "text": "……いません。",
+        "face": "angry",
+        "char": true,
+        "jump": "d580"
+      },
+      {
+        "id": "d1266",
+        "name": "悠太",
+        "text": "人に宛てた",
+        "jump": "d762"
+      },
+      {
+        "id": "d1267",
+        "name": "優奈",
+        "text": "本当に……",
+        "face": "smile",
+        "char": true,
+        "jump": "d624"
+      },
+      {
+        "id": "d1268",
+        "name": "悠太",
+        "text": "座り続けて、",
+        "jump": "d601"
+      },
+      {
+        "id": "d1269",
+        "name": "園田",
+        "text": "淹れるお茶は、",
+        "jump": "d582"
+      },
+      {
+        "id": "d1270",
+        "name": "優奈",
+        "text": "わたしの祖母で、",
+        "face": "serious",
+        "char": true,
+        "jump": "d764"
       }
     ]
   },
