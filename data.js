@@ -23527,8 +23527,8 @@ const GAMES = [
       {
         "id": "d557",
         "name": "白鳥",
-        "text": "ずっと、見ていましたよ、",
-        "jump": "d802"
+        "text": "ずっと、",
+        "jump": "d1203"
       },
       {
         "id": "d558",
@@ -23549,10 +23549,10 @@ const GAMES = [
       {
         "id": "d560",
         "name": "優奈",
-        "text": "窓際の席の、あの方です。",
+        "text": "窓際の席の、",
         "face": "smile",
         "char": true,
-        "jump": "d389"
+        "jump": "d1204"
       },
       {
         "id": "d561",
@@ -23595,8 +23595,8 @@ const GAMES = [
       {
         "id": "d567",
         "name": "榊",
-        "text": "名前は、榊梓と言います。",
-        "jump": "d369"
+        "text": "名前は、",
+        "jump": "d1205"
       },
       {
         "id": "d568",
@@ -23613,10 +23613,10 @@ const GAMES = [
       {
         "id": "d570",
         "name": "優奈",
-        "text": "誤魔化してしまうところが",
+        "text": "誤魔化して",
         "face": "sad",
         "char": true,
-        "jump": "d150"
+        "jump": "d1206"
       },
       {
         "id": "d571",
@@ -23641,10 +23641,10 @@ const GAMES = [
       {
         "id": "d574",
         "name": "優奈",
-        "text": "……特別に、許可します。",
+        "text": "……特別に、",
         "face": "smile",
         "char": true,
-        "jump": "d411"
+        "jump": "d1207"
       },
       {
         "id": "d575",
@@ -23711,8 +23711,8 @@ const GAMES = [
       {
         "id": "d584",
         "name": "白鳥",
-        "text": "……大きくなりましたね。",
-        "jump": "d470"
+        "text": "……大きくな",
+        "jump": "d1208"
       },
       {
         "id": "d585",
@@ -23723,8 +23723,8 @@ const GAMES = [
       {
         "id": "d586",
         "name": "悠太",
-        "text": "下手ですけど、気持ちです",
-        "jump": "d176"
+        "text": "下手ですけど、",
+        "jump": "d1209"
       },
       {
         "id": "d587",
@@ -23747,10 +23747,10 @@ const GAMES = [
       {
         "id": "d590",
         "name": "優奈",
-        "text": "……閉館ですよ、悠太さん",
+        "text": "……閉館ですよ、",
         "face": "serious",
         "char": true,
-        "jump": "d41"
+        "jump": "d1210"
       },
       {
         "id": "d591",
@@ -27926,6 +27926,62 @@ const GAMES = [
         "name": "園田",
         "text": "一緒か、",
         "jump": "d922"
+      },
+      {
+        "id": "d1203",
+        "name": "白鳥",
+        "text": "見ていましたよ、",
+        "jump": "d802"
+      },
+      {
+        "id": "d1204",
+        "name": "優奈",
+        "text": "あの方です。",
+        "face": "smile",
+        "char": true,
+        "jump": "d389"
+      },
+      {
+        "id": "d1205",
+        "name": "榊",
+        "text": "榊梓と言います。",
+        "jump": "d369"
+      },
+      {
+        "id": "d1206",
+        "name": "優奈",
+        "text": "しまうところが",
+        "face": "sad",
+        "char": true,
+        "jump": "d150"
+      },
+      {
+        "id": "d1207",
+        "name": "優奈",
+        "text": "許可します。",
+        "face": "smile",
+        "char": true,
+        "jump": "d411"
+      },
+      {
+        "id": "d1208",
+        "name": "白鳥",
+        "text": "りましたね。",
+        "jump": "d470"
+      },
+      {
+        "id": "d1209",
+        "name": "悠太",
+        "text": "気持ちです",
+        "jump": "d176"
+      },
+      {
+        "id": "d1210",
+        "name": "優奈",
+        "text": "悠太さん",
+        "face": "serious",
+        "char": true,
+        "jump": "d41"
       }
     ]
   },
