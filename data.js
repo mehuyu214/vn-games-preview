@@ -23917,16 +23917,16 @@ const GAMES = [
       {
         "id": "d615",
         "name": "白鳥",
-        "text": "今日は特別な日ですから。",
-        "jump": "d439"
+        "text": "今日は特別な日",
+        "jump": "d1211"
       },
       {
         "id": "d616",
         "name": "優奈",
-        "text": "わたしの言葉じゃ、ない。",
+        "text": "わたしの言葉",
         "face": "sad",
         "char": true,
-        "jump": "d392"
+        "jump": "d1212"
       },
       {
         "id": "d617",
@@ -23963,10 +23963,10 @@ const GAMES = [
       {
         "id": "d621",
         "name": "優奈",
-        "text": "今すぐ、その本を返して。",
+        "text": "今すぐ、",
         "face": "serious",
         "char": true,
-        "jump": "d365"
+        "jump": "d1213"
       },
       {
         "id": "d622",
@@ -23985,10 +23985,10 @@ const GAMES = [
       {
         "id": "d624",
         "name": "優奈",
-        "text": "ありがとう、ございます。",
+        "text": "ありがとう、",
         "face": "smile",
         "char": true,
-        "jump": "d355"
+        "jump": "d1214"
       },
       {
         "id": "d625",
@@ -24045,18 +24045,18 @@ const GAMES = [
       {
         "id": "d633",
         "name": "優奈",
-        "text": "直そうとしたと思います。",
+        "text": "直そうとした",
         "face": "sad",
         "char": true,
-        "jump": "d331"
+        "jump": "d1215"
       },
       {
         "id": "d634",
         "name": "優奈",
-        "text": "半世紀の本に、今日の栞。",
+        "text": "半世紀の本に、",
         "face": "serious",
         "char": true,
-        "jump": "d435"
+        "jump": "d1216"
       },
       {
         "id": "d635",
@@ -24173,10 +24173,10 @@ const GAMES = [
       {
         "id": "d651",
         "name": "優奈",
-        "text": "それは、少しずるいです。",
+        "text": "それは、",
         "face": "sad",
         "char": true,
-        "jump": "d466"
+        "jump": "d1217"
       },
       {
         "id": "d652",
@@ -24321,8 +24321,8 @@ const GAMES = [
       {
         "id": "d673",
         "name": "園田",
-        "text": "返しそびれてしまってね。",
-        "jump": "d425"
+        "text": "返しそびれて",
+        "jump": "d1218"
       },
       {
         "id": "d674",
@@ -27982,6 +27982,66 @@ const GAMES = [
         "face": "serious",
         "char": true,
         "jump": "d41"
+      },
+      {
+        "id": "d1211",
+        "name": "白鳥",
+        "text": "ですから。",
+        "jump": "d439"
+      },
+      {
+        "id": "d1212",
+        "name": "優奈",
+        "text": "じゃ、ない。",
+        "face": "sad",
+        "char": true,
+        "jump": "d392"
+      },
+      {
+        "id": "d1213",
+        "name": "優奈",
+        "text": "その本を返して。",
+        "face": "serious",
+        "char": true,
+        "jump": "d365"
+      },
+      {
+        "id": "d1214",
+        "name": "優奈",
+        "text": "ございます。",
+        "face": "smile",
+        "char": true,
+        "jump": "d355"
+      },
+      {
+        "id": "d1215",
+        "name": "優奈",
+        "text": "と思います。",
+        "face": "sad",
+        "char": true,
+        "jump": "d331"
+      },
+      {
+        "id": "d1216",
+        "name": "優奈",
+        "text": "今日の栞。",
+        "face": "serious",
+        "char": true,
+        "jump": "d435"
+      },
+      {
+        "id": "d1217",
+        "name": "優奈",
+        "text": "少しずるいです。",
+        "face": "sad",
+        "char": true,
+        "jump": "d466"
+      },
+      {
+        "id": "d1218",
+        "name": "園田",
+        "text": "しまってね。",
+        "jump": "d425"
       }
     ]
   },
