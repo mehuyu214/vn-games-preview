@@ -26213,10 +26213,10 @@ const GAMES = [
       {
         "id": "d948",
         "name": "優奈",
-        "text": "毎週、ここに来る方です。",
+        "text": "毎週、",
         "face": "smile",
         "char": true,
-        "jump": "d560"
+        "jump": "d1259"
       },
       {
         "id": "d949",
@@ -26263,8 +26263,8 @@ const GAMES = [
       {
         "id": "d955",
         "name": "園田",
-        "text": "その本は返しそびれてね。",
-        "jump": "d135b"
+        "text": "その本は",
+        "jump": "d1260"
       },
       {
         "id": "d956",
@@ -26333,8 +26333,8 @@ const GAMES = [
       {
         "id": "d966",
         "name": "悠太",
-        "text": "待ったは今日で終わりです",
-        "jump": "d172"
+        "text": "待ったは",
+        "jump": "d1261"
       },
       {
         "id": "d967",
@@ -26469,10 +26469,10 @@ const GAMES = [
       {
         "id": "d986",
         "name": "優奈",
-        "text": "製本が終わるまでの時間を",
+        "text": "製本が",
         "face": "serious",
         "char": true,
-        "jump": "d67"
+        "jump": "d1262"
       },
       {
         "id": "d987",
@@ -28330,6 +28330,34 @@ const GAMES = [
         "face": "sad",
         "char": true,
         "jump": "d571"
+      },
+      {
+        "id": "d1259",
+        "name": "優奈",
+        "text": "ここに来る方です。",
+        "face": "smile",
+        "char": true,
+        "jump": "d560"
+      },
+      {
+        "id": "d1260",
+        "name": "園田",
+        "text": "返しそびれてね。",
+        "jump": "d135b"
+      },
+      {
+        "id": "d1261",
+        "name": "悠太",
+        "text": "今日で終わりです",
+        "jump": "d172"
+      },
+      {
+        "id": "d1262",
+        "name": "優奈",
+        "text": "終わるまでの時間を",
+        "face": "serious",
+        "char": true,
+        "jump": "d67"
       }
     ]
   },
