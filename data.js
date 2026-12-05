@@ -22027,10 +22027,10 @@ const GAMES = [
       {
         "id": "d338",
         "name": "優奈",
-        "text": "気持ちを、言葉の代わりに",
+        "text": "気持ちを、",
         "face": "sad",
         "char": true,
-        "jump": "d562"
+        "jump": "d1187"
       },
       {
         "id": "d339",
@@ -22197,8 +22197,8 @@ const GAMES = [
       {
         "id": "d363",
         "name": "悠太",
-        "text": "修理を手伝う日々の中で、",
-        "jump": "d645"
+        "text": "修理を手伝う",
+        "jump": "d1188"
       },
       {
         "id": "d364",
@@ -22209,10 +22209,10 @@ const GAMES = [
       {
         "id": "d365",
         "name": "優奈",
-        "text": "理由は、あとで……いえ、",
+        "text": "理由は、",
         "face": "serious",
         "char": true,
-        "jump": "d786"
+        "jump": "d1189"
       },
       {
         "id": "d366",
@@ -22429,8 +22429,8 @@ const GAMES = [
       {
         "id": "d397",
         "name": "悠太",
-        "text": "知ってます。俺にもよく、",
-        "jump": "d647"
+        "text": "知ってます。",
+        "jump": "d1190"
       },
       {
         "id": "d398",
@@ -22587,10 +22587,10 @@ const GAMES = [
       {
         "id": "d420",
         "name": "優奈",
-        "text": "半世紀ぶりに、完成です。",
+        "text": "半世紀ぶりに、",
         "face": "smile",
         "char": true,
-        "jump": "d167b"
+        "jump": "d1191"
       },
       {
         "id": "d421",
@@ -22895,8 +22895,8 @@ const GAMES = [
       {
         "id": "d465",
         "name": "悠太",
-        "text": "教え方が、上手いんですよ",
-        "jump": "d50"
+        "text": "教え方が、",
+        "jump": "d1192"
       },
       {
         "id": "d466",
@@ -22987,8 +22987,8 @@ const GAMES = [
       {
         "id": "d478",
         "name": "悠太",
-        "text": "本の頁を閉じるみたいに、",
-        "jump": "d917"
+        "text": "本の頁を閉じる",
+        "jump": "d1193"
       },
       {
         "id": "d479",
@@ -23035,8 +23035,8 @@ const GAMES = [
       {
         "id": "d486",
         "name": "白鳥",
-        "text": "園田さんの前では、特にね",
-        "jump": "d183"
+        "text": "園田さんの前では、",
+        "jump": "d1194"
       },
       {
         "id": "d487",
@@ -27818,6 +27818,60 @@ const GAMES = [
         "face": "sad",
         "char": true,
         "jump": "d616"
+      },
+      {
+        "id": "d1187",
+        "name": "優奈",
+        "text": "言葉の代わりに",
+        "face": "sad",
+        "char": true,
+        "jump": "d562"
+      },
+      {
+        "id": "d1188",
+        "name": "悠太",
+        "text": "日々の中で、",
+        "jump": "d645"
+      },
+      {
+        "id": "d1189",
+        "name": "優奈",
+        "text": "あとで……いえ、",
+        "face": "serious",
+        "char": true,
+        "jump": "d786"
+      },
+      {
+        "id": "d1190",
+        "name": "悠太",
+        "text": "俺にもよく、",
+        "jump": "d647"
+      },
+      {
+        "id": "d1191",
+        "name": "優奈",
+        "text": "完成です。",
+        "face": "smile",
+        "char": true,
+        "jump": "d167b"
+      },
+      {
+        "id": "d1192",
+        "name": "悠太",
+        "text": "上手いんですよ",
+        "jump": "d50"
+      },
+      {
+        "id": "d1193",
+        "name": "悠太",
+        "text": "みたいに、",
+        "jump": "d917"
+      },
+      {
+        "id": "d1194",
+        "name": "白鳥",
+        "text": "特にね",
+        "jump": "d183"
       }
     ]
   },
