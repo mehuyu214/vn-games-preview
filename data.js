@@ -25549,8 +25549,8 @@ const GAMES = [
       {
         "id": "d853",
         "name": "園田",
-        "text": "よく本を読んだもんだ。",
-        "jump": "d564"
+        "text": "よく本を",
+        "jump": "d1335"
       },
       {
         "id": "d854",
@@ -25621,10 +25621,10 @@ const GAMES = [
       {
         "id": "d864",
         "name": "優奈",
-        "text": "確かにここにあります。",
+        "text": "確かにここに",
         "face": "serious",
         "char": true,
-        "jump": "d407"
+        "jump": "d1336"
       },
       {
         "id": "d865",
@@ -25747,10 +25747,10 @@ const GAMES = [
       {
         "id": "d881",
         "name": "優奈",
-        "text": "本を返してくれるなんて",
+        "text": "本を返して",
         "face": "shy",
         "char": true,
-        "jump": "d31"
+        "jump": "d1337"
       },
       {
         "id": "d882",
@@ -25801,14 +25801,14 @@ const GAMES = [
       {
         "id": "d889",
         "name": "悠太",
-        "text": "もう言い訳に使えません",
-        "jump": "d170"
+        "text": "もう言い訳に",
+        "jump": "d1338"
       },
       {
         "id": "d890",
         "name": "榊",
-        "text": "図書館に寄贈してもいい",
-        "jump": "d200"
+        "text": "図書館に",
+        "jump": "d1339"
       },
       {
         "id": "d891",
@@ -25863,8 +25863,8 @@ const GAMES = [
       {
         "id": "d898",
         "name": "園田",
-        "text": "後悔はしていないんだ。",
-        "jump": "d610"
+        "text": "後悔はして",
+        "jump": "d1340"
       },
       {
         "id": "d899",
@@ -25877,10 +25877,10 @@ const GAMES = [
       {
         "id": "d900",
         "name": "優奈",
-        "text": "未返却になった本です。",
+        "text": "未返却に",
         "face": "sad",
         "char": true,
-        "jump": "d408"
+        "jump": "d1341"
       },
       {
         "id": "d901",
@@ -25945,10 +25945,10 @@ const GAMES = [
       {
         "id": "d910",
         "name": "優奈",
-        "text": "いつものことですけれど",
+        "text": "いつものこと",
         "face": "serious",
         "char": true,
-        "jump": "d73"
+        "jump": "d1342"
       },
       {
         "id": "d911",
@@ -28846,6 +28846,62 @@ const GAMES = [
         "name": "悠太",
         "text": "ですね。",
         "jump": "d397"
+      },
+      {
+        "id": "d1335",
+        "name": "園田",
+        "text": "読んだもんだ。",
+        "jump": "d564"
+      },
+      {
+        "id": "d1336",
+        "name": "優奈",
+        "text": "あります。",
+        "face": "serious",
+        "char": true,
+        "jump": "d407"
+      },
+      {
+        "id": "d1337",
+        "name": "優奈",
+        "text": "くれるなんて",
+        "face": "shy",
+        "char": true,
+        "jump": "d31"
+      },
+      {
+        "id": "d1338",
+        "name": "悠太",
+        "text": "使えません",
+        "jump": "d170"
+      },
+      {
+        "id": "d1339",
+        "name": "榊",
+        "text": "寄贈してもいい",
+        "jump": "d200"
+      },
+      {
+        "id": "d1340",
+        "name": "園田",
+        "text": "いないんだ。",
+        "jump": "d610"
+      },
+      {
+        "id": "d1341",
+        "name": "優奈",
+        "text": "なった本です。",
+        "face": "sad",
+        "char": true,
+        "jump": "d408"
+      },
+      {
+        "id": "d1342",
+        "name": "優奈",
+        "text": "ですけれど",
+        "face": "serious",
+        "char": true,
+        "jump": "d73"
       }
     ]
   },
