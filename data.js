@@ -29095,8 +29095,8 @@ const GAMES = [
       {
         "id": "e06",
         "name": "ベルタ",
-        "text": "使用人頭のベルタです。",
-        "jump": "e298"
+        "text": "使用人頭の",
+        "jump": "e661"
       },
       {
         "id": "e07",
@@ -29167,14 +29167,14 @@ const GAMES = [
       {
         "id": "e16",
         "name": "悠太",
-        "text": "（間違えたのに、自分で",
-        "jump": "e299"
+        "text": "（間違えたの",
+        "jump": "e662"
       },
       {
         "id": "e17",
         "name": "ベルタ",
-        "text": "判定、お嬢様はたいそう",
-        "jump": "e314"
+        "text": "判定、お嬢様は",
+        "jump": "e663"
       },
       {
         "id": "e18",
@@ -29208,8 +29208,8 @@ const GAMES = [
       {
         "id": "e22",
         "name": "悠太",
-        "text": "慣用句です。まず『猫の",
-        "jump": "e315"
+        "text": "慣用句です。",
+        "jump": "e664"
       },
       {
         "id": "e23",
@@ -29242,8 +29242,8 @@ const GAMES = [
       {
         "id": "e27",
         "name": "ベルタ",
-        "text": "お茶をお持ちしました。",
-        "jump": "e320"
+        "text": "お茶をお",
+        "jump": "e665"
       },
       {
         "id": "e28",
@@ -29295,10 +29295,10 @@ const GAMES = [
       {
         "id": "e35",
         "name": "セレナ",
-        "text": "あら、先生。いらしてた",
+        "text": "あら、先生。",
         "face": "surprise",
         "char": true,
-        "jump": "e321"
+        "jump": "e666"
       },
       {
         "id": "e36",
@@ -29385,8 +29385,8 @@ const GAMES = [
       {
         "id": "e48",
         "name": "悠太",
-        "text": "ベルタさん、いつの間に",
-        "jump": "e505"
+        "text": "ベルタさん、",
+        "jump": "e667"
       },
       {
         "id": "e49",
@@ -29413,10 +29413,10 @@ const GAMES = [
       {
         "id": "e51",
         "name": "セレナ",
-        "text": "なぜ、と聞きますのね。",
+        "text": "なぜ、と",
         "face": "surprise",
         "char": true,
-        "jump": "e324"
+        "jump": "e668"
       },
       {
         "id": "e52",
@@ -33604,6 +33604,58 @@ const GAMES = [
         "face": "laugh",
         "char": true,
         "jump": "e365"
+      },
+      {
+        "id": "e661",
+        "name": "ベルタ",
+        "text": "ベルタです。",
+        "jump": "e298"
+      },
+      {
+        "id": "e662",
+        "name": "悠太",
+        "text": "に、自分で",
+        "jump": "e299"
+      },
+      {
+        "id": "e663",
+        "name": "ベルタ",
+        "text": "たいそう",
+        "jump": "e314"
+      },
+      {
+        "id": "e664",
+        "name": "悠太",
+        "text": "まず『猫の",
+        "jump": "e315"
+      },
+      {
+        "id": "e665",
+        "name": "ベルタ",
+        "text": "持ちしました。",
+        "jump": "e320"
+      },
+      {
+        "id": "e666",
+        "name": "セレナ",
+        "text": "いらしてた",
+        "face": "surprise",
+        "char": true,
+        "jump": "e321"
+      },
+      {
+        "id": "e667",
+        "name": "悠太",
+        "text": "いつの間に",
+        "jump": "e505"
+      },
+      {
+        "id": "e668",
+        "name": "セレナ",
+        "text": "聞きますのね。",
+        "face": "surprise",
+        "char": true,
+        "jump": "e324"
       }
     ]
   }
