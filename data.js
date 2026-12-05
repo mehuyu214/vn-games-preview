@@ -25637,10 +25637,10 @@ const GAMES = [
       {
         "id": "d866",
         "name": "優奈",
-        "text": "お時間をいただけますか。",
+        "text": "お時間を",
         "face": "serious",
         "char": true,
-        "jump": "d377"
+        "jump": "d1251"
       },
       {
         "id": "d867",
@@ -25675,10 +25675,10 @@ const GAMES = [
       {
         "id": "d871",
         "name": "優奈",
-        "text": "昨日は、嘘をつきました。",
+        "text": "昨日は、",
         "face": "serious",
         "char": true,
-        "jump": "d649"
+        "jump": "d1252"
       },
       {
         "id": "d872",
@@ -25689,18 +25689,18 @@ const GAMES = [
       {
         "id": "d873",
         "name": "優奈",
-        "text": "というのは大きなことです",
+        "text": "というのは",
         "face": "smile",
         "char": true,
-        "jump": "d276"
+        "jump": "d1253"
       },
       {
         "id": "d874",
         "name": "優奈",
-        "text": "と言っていいと思います。",
+        "text": "と言って",
         "face": "sad",
         "char": true,
-        "jump": "d746"
+        "jump": "d1254"
       },
       {
         "id": "d875",
@@ -25939,8 +25939,8 @@ const GAMES = [
       {
         "id": "d909",
         "name": "悠太",
-        "text": "届いて初めて手紙なんです",
-        "jump": "d56"
+        "text": "届いて初めて",
+        "jump": "d1255"
       },
       {
         "id": "d910",
@@ -25973,10 +25973,10 @@ const GAMES = [
       {
         "id": "d914",
         "name": "優奈",
-        "text": "失礼なことを言いました。",
+        "text": "失礼なことを",
         "face": "serious",
         "char": true,
-        "jump": "d193b"
+        "jump": "d1256"
       },
       {
         "id": "d915",
@@ -26155,8 +26155,8 @@ const GAMES = [
       {
         "id": "d940",
         "name": "園田",
-        "text": "梓さん、って言ったかな。",
-        "jump": "d527"
+        "text": "梓さん、",
+        "jump": "d1257"
       },
       {
         "id": "d941",
@@ -26183,10 +26183,10 @@ const GAMES = [
       {
         "id": "d944",
         "name": "優奈",
-        "text": "言えなかったんでしょう。",
+        "text": "言えなかった",
         "face": "sad",
         "char": true,
-        "jump": "d571"
+        "jump": "d1258"
       },
       {
         "id": "d945",
@@ -28270,6 +28270,66 @@ const GAMES = [
         "face": "serious",
         "char": true,
         "jump": "d508"
+      },
+      {
+        "id": "d1251",
+        "name": "優奈",
+        "text": "いただけますか。",
+        "face": "serious",
+        "char": true,
+        "jump": "d377"
+      },
+      {
+        "id": "d1252",
+        "name": "優奈",
+        "text": "嘘をつきました。",
+        "face": "serious",
+        "char": true,
+        "jump": "d649"
+      },
+      {
+        "id": "d1253",
+        "name": "優奈",
+        "text": "大きなことです",
+        "face": "smile",
+        "char": true,
+        "jump": "d276"
+      },
+      {
+        "id": "d1254",
+        "name": "優奈",
+        "text": "いいと思います。",
+        "face": "sad",
+        "char": true,
+        "jump": "d746"
+      },
+      {
+        "id": "d1255",
+        "name": "悠太",
+        "text": "手紙なんです",
+        "jump": "d56"
+      },
+      {
+        "id": "d1256",
+        "name": "優奈",
+        "text": "言いました。",
+        "face": "serious",
+        "char": true,
+        "jump": "d193b"
+      },
+      {
+        "id": "d1257",
+        "name": "園田",
+        "text": "って言ったかな。",
+        "jump": "d527"
+      },
+      {
+        "id": "d1258",
+        "name": "優奈",
+        "text": "んでしょう。",
+        "face": "sad",
+        "char": true,
+        "jump": "d571"
       }
     ]
   },
