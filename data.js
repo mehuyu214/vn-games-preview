@@ -20857,8 +20857,8 @@ const GAMES = [
       {
         "id": "d150",
         "name": "悠太",
-        "text": "（修理は、彼女の言い訳",
-        "jump": "d773"
+        "text": "（修理は、",
+        "jump": "d1271"
       },
       {
         "id": "d151",
@@ -20998,10 +20998,10 @@ const GAMES = [
       {
         "id": "d167",
         "name": "優奈",
-        "text": "最後の糸を、通します。",
+        "text": "最後の糸を、",
         "face": "smile",
         "char": true,
-        "jump": "d558"
+        "jump": "d1272"
       },
       {
         "id": "d167b",
@@ -21020,10 +21020,10 @@ const GAMES = [
       {
         "id": "d168",
         "name": "優奈",
-        "text": "祖母は、この本を何度も",
+        "text": "祖母は、",
         "face": "sad",
         "char": true,
-        "jump": "d633"
+        "jump": "d1273"
       },
       {
         "id": "d169",
@@ -21076,10 +21076,10 @@ const GAMES = [
       {
         "id": "d176",
         "name": "優奈",
-        "text": "……ふふ、ありがとう。",
+        "text": "……ふふ、",
         "face": "serious",
         "char": true,
-        "jump": "d634"
+        "jump": "d1274"
       },
       {
         "id": "d176b",
@@ -21098,10 +21098,10 @@ const GAMES = [
       {
         "id": "d177",
         "name": "優奈",
-        "text": "閉館ですよ、悠太さん。",
+        "text": "閉館ですよ、",
         "face": "shy",
         "char": true,
-        "jump": "d528"
+        "jump": "d1275"
       },
       {
         "id": "d178",
@@ -21155,8 +21155,8 @@ const GAMES = [
       {
         "id": "d184b",
         "name": "榊",
-        "text": "『今日も言えなかった。",
-        "jump": "d609"
+        "text": "『今日も",
+        "jump": "d1276"
       },
       {
         "id": "d185",
@@ -21185,8 +21185,8 @@ const GAMES = [
       {
         "id": "d187",
         "name": "白鳥",
-        "text": "さあ、お茶が冷めます。",
-        "jump": "d535"
+        "text": "さあ、",
+        "jump": "d1277"
       },
       {
         "id": "d188",
@@ -21256,10 +21256,10 @@ const GAMES = [
       {
         "id": "d196",
         "name": "優奈",
-        "text": "祖母が、ある方に宛てて",
+        "text": "祖母が、",
         "face": "sad",
         "char": true,
-        "jump": "d776"
+        "jump": "d1278"
       },
       {
         "id": "d196b",
@@ -28414,6 +28414,64 @@ const GAMES = [
         "face": "serious",
         "char": true,
         "jump": "d764"
+      },
+      {
+        "id": "d1271",
+        "name": "悠太",
+        "text": "彼女の言い訳",
+        "jump": "d773"
+      },
+      {
+        "id": "d1272",
+        "name": "優奈",
+        "text": "通します。",
+        "face": "smile",
+        "char": true,
+        "jump": "d558"
+      },
+      {
+        "id": "d1273",
+        "name": "優奈",
+        "text": "この本を何度も",
+        "face": "sad",
+        "char": true,
+        "jump": "d633"
+      },
+      {
+        "id": "d1274",
+        "name": "優奈",
+        "text": "ありがとう。",
+        "face": "serious",
+        "char": true,
+        "jump": "d634"
+      },
+      {
+        "id": "d1275",
+        "name": "優奈",
+        "text": "悠太さん。",
+        "face": "shy",
+        "char": true,
+        "jump": "d528"
+      },
+      {
+        "id": "d1276",
+        "name": "榊",
+        "text": "言えなかった。",
+        "jump": "d609"
+      },
+      {
+        "id": "d1277",
+        "name": "白鳥",
+        "text": "お茶が冷めます。",
+        "jump": "d535"
+      },
+      {
+        "id": "d1278",
+        "name": "優奈",
+        "text": "ある方に宛てて",
+        "face": "sad",
+        "char": true,
+        "jump": "d776"
       }
     ]
   },
