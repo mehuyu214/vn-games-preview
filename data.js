@@ -32,7 +32,8 @@ const GAMES = [
       {
         "id": "a03",
         "name": "悠太",
-        "text": "さくら？　なんでここに"
+        "text": "さくら？　",
+        "jump": "a688"
       },
       {
         "id": "a04",
@@ -152,8 +153,8 @@ const GAMES = [
       {
         "id": "a21",
         "name": "悠太",
-        "text": "（コーヒー……だよな、",
-        "jump": "a493"
+        "text": "（コーヒー",
+        "jump": "a689"
       },
       {
         "id": "a22",
@@ -196,15 +197,16 @@ const GAMES = [
       {
         "id": "a28",
         "name": "悠太",
-        "text": "ああ。就職で、こっちに"
+        "text": "ああ。就職で",
+        "jump": "a690"
       },
       {
         "id": "a29",
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "じゃあ、また会えるね。",
-        "jump": "a494"
+        "text": "じゃあ、また",
+        "jump": "a691"
       },
       {
         "id": "a30",
@@ -216,7 +218,8 @@ const GAMES = [
         "name": "さくら",
         "face": "wink",
         "char": true,
-        "text": "ふふ、冗談。……半分ね"
+        "text": "ふふ、冗談。",
+        "jump": "a692"
       },
       {
         "id": "a32",
@@ -318,7 +321,8 @@ const GAMES = [
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "大丈夫。なんでもないよ"
+        "text": "大丈夫。",
+        "jump": "a693"
       },
       {
         "id": "a48",
@@ -370,7 +374,8 @@ const GAMES = [
       {
         "id": "a53",
         "name": "悠太",
-        "text": "言えない、があるんだな"
+        "text": "言えない、",
+        "jump": "a694"
       },
       {
         "id": "a54",
@@ -383,8 +388,8 @@ const GAMES = [
       {
         "id": "a55",
         "name": "悠太",
-        "text": "（今聞いても、答えない",
-        "jump": "a496"
+        "text": "（今聞いても",
+        "jump": "a695"
       },
       {
         "id": "a56",
@@ -4801,6 +4806,60 @@ const GAMES = [
         "name": "ミキ",
         "text": "だったじゃん",
         "jump": "a108"
+      },
+      {
+        "id": "a688",
+        "name": "悠太",
+        "text": "なんでここに",
+        "jump": "a04"
+      },
+      {
+        "id": "a689",
+        "name": "悠太",
+        "text": "……だよな、",
+        "jump": "a493"
+      },
+      {
+        "id": "a690",
+        "name": "悠太",
+        "text": "、こっちに",
+        "jump": "a29"
+      },
+      {
+        "id": "a691",
+        "name": "さくら",
+        "text": "会えるね。",
+        "face": "smile",
+        "char": true,
+        "jump": "a494"
+      },
+      {
+        "id": "a692",
+        "name": "さくら",
+        "text": "……半分ね",
+        "face": "wink",
+        "char": true,
+        "jump": "a32"
+      },
+      {
+        "id": "a693",
+        "name": "さくら",
+        "text": "なんでもないよ",
+        "face": "smile",
+        "char": true,
+        "jump": "a48"
+      },
+      {
+        "id": "a694",
+        "name": "悠太",
+        "text": "があるんだな",
+        "jump": "a54"
+      },
+      {
+        "id": "a695",
+        "name": "悠太",
+        "text": "、答えない",
+        "jump": "a496"
       }
     ]
   },
