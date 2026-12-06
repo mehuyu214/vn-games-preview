@@ -8144,15 +8144,15 @@ const GAMES = [
       {
         "id": "b445",
         "name": "美咲",
-        "text": "わたし、あの日のことを",
+        "text": "わたし、あの",
         "face": "sad",
-        "jump": "b52"
+        "jump": "b1282"
       },
       {
         "id": "b446",
         "name": "悠太",
-        "text": "先輩だけが分かってる）",
-        "jump": "b54"
+        "text": "先輩だけが",
+        "jump": "b1283"
       },
       {
         "id": "b447",
@@ -8177,17 +8177,17 @@ const GAMES = [
       {
         "id": "b450",
         "name": "美咲",
-        "text": "それだけの理由で、五年",
+        "text": "それだけの",
         "face": "serious",
-        "jump": "b90"
+        "jump": "b1284"
       },
       {
         "id": "b451",
         "name": "美咲",
-        "text": "何か、言ってましたか。",
+        "text": "何か、言って",
         "face": "surprise",
         "char": true,
-        "jump": "b821"
+        "jump": "b1285"
       },
       {
         "id": "b452",
@@ -8243,9 +8243,9 @@ const GAMES = [
       {
         "id": "b460",
         "name": "美咲",
-        "text": "返せても、返せなくても",
+        "text": "返せても、",
         "face": "sad",
-        "jump": "b172"
+        "jump": "b1286"
       },
       {
         "id": "b461",
@@ -8357,8 +8357,8 @@ const GAMES = [
       {
         "id": "b477",
         "name": "相沢",
-        "text": "……ずっと、雨の日に。",
-        "jump": "b822"
+        "text": "……ずっと、",
+        "jump": "b1287"
       },
       {
         "id": "b478",
@@ -8382,9 +8382,9 @@ const GAMES = [
       {
         "id": "b481",
         "name": "美咲",
-        "text": "　長いよ、夜勤だけど。",
+        "text": "　長いよ、",
         "face": "serious",
-        "jump": "b785"
+        "jump": "b1288"
       },
       {
         "id": "b482",
@@ -8477,8 +8477,8 @@ const GAMES = [
       {
         "id": "b496",
         "name": "相沢",
-        "text": "……ね、そうでしょう。",
-        "jump": "b867"
+        "text": "……ね、",
+        "jump": "b1289"
       },
       {
         "id": "b497",
@@ -13575,6 +13575,60 @@ const GAMES = [
         "name": "悠太",
         "text": "通り、ですね",
         "jump": "b260"
+      },
+      {
+        "id": "b1282",
+        "name": "美咲",
+        "text": "日のことを",
+        "face": "sad",
+        "jump": "b52"
+      },
+      {
+        "id": "b1283",
+        "name": "悠太",
+        "text": "分かってる）",
+        "jump": "b54"
+      },
+      {
+        "id": "b1284",
+        "name": "美咲",
+        "text": "理由で、五年",
+        "face": "serious",
+        "jump": "b90"
+      },
+      {
+        "id": "b1285",
+        "name": "美咲",
+        "text": "ましたか。",
+        "face": "surprise",
+        "char": true,
+        "jump": "b821"
+      },
+      {
+        "id": "b1286",
+        "name": "美咲",
+        "text": "返せなくても",
+        "face": "sad",
+        "jump": "b172"
+      },
+      {
+        "id": "b1287",
+        "name": "相沢",
+        "text": "雨の日に。",
+        "jump": "b822"
+      },
+      {
+        "id": "b1288",
+        "name": "美咲",
+        "text": "夜勤だけど。",
+        "face": "serious",
+        "jump": "b785"
+      },
+      {
+        "id": "b1289",
+        "name": "相沢",
+        "text": "そうでしょう。",
+        "jump": "b867"
       }
     ]
   },
