@@ -1972,7 +1972,8 @@ const GAMES = [
         "name": "さくら",
         "face": "sad",
         "char": true,
-        "text": "明日、藤堂さんに渡すね"
+        "text": "明日、藤堂",
+        "jump": "a720"
       },
       {
         "id": "a279",
@@ -2058,7 +2059,8 @@ const GAMES = [
       {
         "id": "a291",
         "name": "悠太",
-        "text": "ああ。来年も、その次も"
+        "text": "ああ。来年",
+        "jump": "a721"
       },
       {
         "id": "a292",
@@ -2129,8 +2131,8 @@ const GAMES = [
       {
         "id": "a301",
         "name": "藤堂",
-        "text": "もし保管されていれば、",
-        "jump": "a408"
+        "text": "もし保管",
+        "jump": "a722"
       },
       {
         "id": "a302",
@@ -2169,10 +2171,10 @@ const GAMES = [
       {
         "id": "a307",
         "name": "さくら",
-        "text": "渡すか開けるかは。その",
+        "text": "渡すか",
         "face": "smile",
         "char": true,
-        "jump": "a386"
+        "jump": "a723"
       },
       {
         "id": "a308",
@@ -2185,8 +2187,8 @@ const GAMES = [
       {
         "id": "a309",
         "name": "悠太",
-        "text": "（さくらは嘘がつけない",
-        "jump": "a387"
+        "text": "（さくら",
+        "jump": "a724"
       },
       {
         "id": "a310",
@@ -2555,8 +2557,8 @@ const GAMES = [
       {
         "id": "a361",
         "name": "藤堂",
-        "text": "古いフィルムのことで、",
-        "jump": "a546"
+        "text": "古いフィルム",
+        "jump": "a725"
       },
       {
         "id": "a362",
@@ -2641,16 +2643,16 @@ const GAMES = [
       {
         "id": "a373",
         "name": "ミキ",
-        "text": "デートの監視も兼ねてね",
-        "jump": "a94"
+        "text": "デートの",
+        "jump": "a726"
       },
       {
         "id": "a374",
         "name": "さくら",
-        "text": "キス、して。ここで、今",
+        "text": "キス、して",
         "face": "love",
         "char": true,
-        "jump": "a251"
+        "jump": "a727"
       },
       {
         "id": "a375",
@@ -5031,6 +5033,60 @@ const GAMES = [
         "name": "悠太",
         "text": "いい名前だ。",
         "jump": "a407"
+      },
+      {
+        "id": "a720",
+        "name": "さくら",
+        "text": "さんに渡すね",
+        "face": "sad",
+        "char": true,
+        "jump": "a279"
+      },
+      {
+        "id": "a721",
+        "name": "悠太",
+        "text": "も、その次も",
+        "jump": "a292"
+      },
+      {
+        "id": "a722",
+        "name": "藤堂",
+        "text": "されていれば、",
+        "jump": "a408"
+      },
+      {
+        "id": "a723",
+        "name": "さくら",
+        "text": "開けるかは。その",
+        "face": "smile",
+        "char": true,
+        "jump": "a386"
+      },
+      {
+        "id": "a724",
+        "name": "悠太",
+        "text": "は嘘がつけない",
+        "jump": "a387"
+      },
+      {
+        "id": "a725",
+        "name": "藤堂",
+        "text": "のことで、",
+        "jump": "a546"
+      },
+      {
+        "id": "a726",
+        "name": "ミキ",
+        "text": "監視も兼ねてね",
+        "jump": "a94"
+      },
+      {
+        "id": "a727",
+        "name": "さくら",
+        "text": "。ここで、今",
+        "face": "love",
+        "char": true,
+        "jump": "a251"
       }
     ]
   },
