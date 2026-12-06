@@ -2665,16 +2665,16 @@ const GAMES = [
       {
         "id": "a376",
         "name": "さくら",
-        "text": "未現像の古いロールは、",
+        "text": "未現像の",
         "face": "serious",
         "char": true,
-        "jump": "a489"
+        "jump": "a728"
       },
       {
         "id": "a377",
         "name": "店主",
-        "text": "一杯どうだ、冷えてるぞ",
-        "jump": "a80"
+        "text": "一杯どうだ、",
+        "jump": "a729"
       },
       {
         "id": "a378",
@@ -2687,10 +2687,10 @@ const GAMES = [
       {
         "id": "a379",
         "name": "さくら",
-        "text": "ねえ、もっと近くに来て",
+        "text": "ねえ、もっと",
         "face": "love",
         "char": true,
-        "jump": "a256"
+        "jump": "a730"
       },
       {
         "id": "a380",
@@ -2703,8 +2703,8 @@ const GAMES = [
       {
         "id": "a381",
         "name": "藤堂",
-        "text": "強く聞こえるでしょう。",
-        "jump": "a310"
+        "text": "強く聞こえる",
+        "jump": "a731"
       },
       {
         "id": "a382",
@@ -2723,14 +2723,14 @@ const GAMES = [
       {
         "id": "a384",
         "name": "店主",
-        "text": "のならある。一杯どうだ",
-        "jump": "a186"
+        "text": "のならある。",
+        "jump": "a732"
       },
       {
         "id": "a385",
         "name": "店主",
-        "text": "どうだ。今日のは特別だ",
-        "jump": "a228"
+        "text": "どうだ。",
+        "jump": "a733"
       },
       {
         "id": "a386",
@@ -2803,10 +2803,10 @@ const GAMES = [
       {
         "id": "a397",
         "name": "さくら",
-        "text": "って言ったフィルムを。",
+        "text": "って言った",
         "face": "smile",
         "char": true,
-        "jump": "a304"
+        "jump": "a734"
       },
       {
         "id": "a398",
@@ -2829,10 +2829,10 @@ const GAMES = [
       {
         "id": "a401",
         "name": "さくら",
-        "text": "おじいちゃんが撮った。",
+        "text": "おじいちゃん",
         "face": "smile",
         "char": true,
-        "jump": "a349"
+        "jump": "a735"
       },
       {
         "id": "a402",
@@ -5087,6 +5087,62 @@ const GAMES = [
         "face": "love",
         "char": true,
         "jump": "a251"
+      },
+      {
+        "id": "a728",
+        "name": "さくら",
+        "text": "古いロールは、",
+        "face": "serious",
+        "char": true,
+        "jump": "a489"
+      },
+      {
+        "id": "a729",
+        "name": "店主",
+        "text": "冷えてるぞ",
+        "jump": "a80"
+      },
+      {
+        "id": "a730",
+        "name": "さくら",
+        "text": "近くに来て",
+        "face": "love",
+        "char": true,
+        "jump": "a256"
+      },
+      {
+        "id": "a731",
+        "name": "藤堂",
+        "text": "でしょう。",
+        "jump": "a310"
+      },
+      {
+        "id": "a732",
+        "name": "店主",
+        "text": "一杯どうだ",
+        "jump": "a186"
+      },
+      {
+        "id": "a733",
+        "name": "店主",
+        "text": "今日のは特別だ",
+        "jump": "a228"
+      },
+      {
+        "id": "a734",
+        "name": "さくら",
+        "text": "フィルムを。",
+        "face": "smile",
+        "char": true,
+        "jump": "a304"
+      },
+      {
+        "id": "a735",
+        "name": "さくら",
+        "text": "が撮った。",
+        "face": "smile",
+        "char": true,
+        "jump": "a349"
       }
     ]
   },
