@@ -8497,9 +8497,9 @@ const GAMES = [
       {
         "id": "b499",
         "name": "美咲",
-        "text": "今日は、まだ、その……",
+        "text": "今日は、まだ、",
         "face": "sad",
-        "jump": "b248"
+        "jump": "b1290"
       },
       {
         "id": "b500",
@@ -8562,9 +8562,9 @@ const GAMES = [
       {
         "id": "b509",
         "name": "美咲",
-        "text": "顔が違う。声も、背丈も",
+        "text": "顔が違う。",
         "face": "sad",
-        "jump": "b92"
+        "jump": "b1291"
       },
       {
         "id": "b510",
@@ -8595,9 +8595,9 @@ const GAMES = [
       {
         "id": "b514",
         "name": "美咲",
-        "text": "わたしは、父のことを、",
+        "text": "わたしは、",
         "face": "serious",
-        "jump": "b827"
+        "jump": "b1292"
       },
       {
         "id": "b515",
@@ -8622,8 +8622,8 @@ const GAMES = [
       {
         "id": "b518",
         "name": "悠太",
-        "text": "約束します、美咲さん。",
-        "jump": "b789"
+        "text": "約束します、",
+        "jump": "b1293"
       },
       {
         "id": "b519",
@@ -8646,8 +8646,8 @@ const GAMES = [
       {
         "id": "b522",
         "name": "悠太",
-        "text": "『店に置いとけ』って、",
-        "jump": "b829"
+        "text": "『店に置いとけ』",
+        "jump": "b1294"
       },
       {
         "id": "b523",
@@ -8704,10 +8704,10 @@ const GAMES = [
       {
         "id": "b531",
         "name": "美咲",
-        "text": "今さら、変えられません",
+        "text": "今さら、",
         "face": "serious",
         "char": true,
-        "jump": "b159"
+        "jump": "b1295"
       },
       {
         "id": "b532",
@@ -8759,10 +8759,10 @@ const GAMES = [
       {
         "id": "b539",
         "name": "美咲",
-        "text": "廃棄のお弁当、出たよ。",
+        "text": "廃棄のお弁当、",
         "face": "smile",
         "char": true,
-        "jump": "b681"
+        "jump": "b1296"
       },
       {
         "id": "b540",
@@ -8773,8 +8773,8 @@ const GAMES = [
       {
         "id": "b541",
         "name": "悠太",
-        "text": "目が完全に笑ってますよ",
-        "jump": "b909"
+        "text": "目が完全に",
+        "jump": "b1297"
       },
       {
         "id": "b542",
@@ -13629,6 +13629,61 @@ const GAMES = [
         "name": "相沢",
         "text": "そうでしょう。",
         "jump": "b867"
+      },
+      {
+        "id": "b1290",
+        "name": "美咲",
+        "text": "その……",
+        "face": "sad",
+        "jump": "b248"
+      },
+      {
+        "id": "b1291",
+        "name": "美咲",
+        "text": "声も、背丈も",
+        "face": "sad",
+        "jump": "b92"
+      },
+      {
+        "id": "b1292",
+        "name": "美咲",
+        "text": "父のことを、",
+        "face": "serious",
+        "jump": "b827"
+      },
+      {
+        "id": "b1293",
+        "name": "悠太",
+        "text": "美咲さん。",
+        "jump": "b789"
+      },
+      {
+        "id": "b1294",
+        "name": "悠太",
+        "text": "って、",
+        "jump": "b829"
+      },
+      {
+        "id": "b1295",
+        "name": "美咲",
+        "text": "変えられません",
+        "face": "serious",
+        "char": true,
+        "jump": "b159"
+      },
+      {
+        "id": "b1296",
+        "name": "美咲",
+        "text": "出たよ。",
+        "face": "smile",
+        "char": true,
+        "jump": "b681"
+      },
+      {
+        "id": "b1297",
+        "name": "悠太",
+        "text": "笑ってますよ",
+        "jump": "b909"
       }
     ]
   },
