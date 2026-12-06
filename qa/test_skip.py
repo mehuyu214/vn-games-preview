@@ -24,7 +24,20 @@ def run(p, seed):
     pg.click('#tsMenu button[data-act="start"]'); pg.wait_for_timeout(900)
     first = pg.evaluate("cur.id")
     pg.click('#quickbar button[data-q="skip"]')
-    pg.wait_for_timeout(1600)
+    # スキップ完了を待つ：固定待ちだと共有CPUの負荷で到達前にサンプリングする
+    # ことがあるため、cur.id が3回連続で変わらなくなるまでポーリングする
+    last = None
+    stable = 0
+    for _ in range(30):
+        pg.wait_for_timeout(200)
+        cur_id = pg.evaluate("cur.id")
+        if cur_id == last:
+            stable += 1
+            if stable >= 3:
+                break
+        else:
+            last = cur_id
+            stable = 0
     last = pg.evaluate("cur.id")
     ctx.browser.close()
     return first, last, errs

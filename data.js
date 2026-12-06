@@ -1355,8 +1355,8 @@ const GAMES = [
         "name": "さくら",
         "face": "serious",
         "char": true,
-        "text": "うん。おじいちゃんの、",
-        "jump": "a433"
+        "text": "うん。",
+        "jump": "a712"
       },
       {
         "id": "a195",
@@ -1505,7 +1505,8 @@ const GAMES = [
         "name": "さくら",
         "face": "shy",
         "char": true,
-        "text": "……ふふ、ずるい言い方"
+        "text": "……ふふ、",
+        "jump": "a713"
       },
       {
         "id": "a214",
@@ -1517,8 +1518,8 @@ const GAMES = [
         "name": "さくら",
         "face": "cry",
         "char": true,
-        "text": "これ……おじいちゃん、",
-        "jump": "a402"
+        "text": "これ……",
+        "jump": "a714"
       },
       {
         "id": "a216",
@@ -1646,8 +1647,8 @@ const GAMES = [
       {
         "id": "a233",
         "name": "藤堂",
-        "text": "ありがとうございます。",
-        "jump": "a437"
+        "text": "ありがとう",
+        "jump": "a715"
       },
       {
         "id": "a234",
@@ -1668,13 +1669,14 @@ const GAMES = [
         "name": "さくら",
         "face": "laugh",
         "char": true,
-        "text": "うん。……肩が、軽いや",
-        "jump": "a241"
+        "text": "うん。……",
+        "jump": "a716"
       },
       {
         "id": "a237",
         "name": "店主",
-        "text": "館の金庫が、一番安全だ"
+        "text": "館の金庫が、",
+        "jump": "a717"
       },
       {
         "id": "a238",
@@ -1824,7 +1826,8 @@ const GAMES = [
       {
         "id": "a258",
         "name": "悠太",
-        "text": "痛かったら、すぐ言えよ"
+        "text": "痛かったら、",
+        "jump": "a718"
       },
       {
         "id": "a259",
@@ -1930,8 +1933,8 @@ const GAMES = [
       {
         "id": "a273",
         "name": "悠太",
-        "text": "灯里。……いい名前だ。",
-        "jump": "a407"
+        "text": "灯里。……",
+        "jump": "a719"
       },
       {
         "id": "a274",
@@ -4972,6 +4975,62 @@ const GAMES = [
         "name": "悠太",
         "text": "これ、俺だろ",
         "jump": "a192"
+      },
+      {
+        "id": "a712",
+        "name": "さくら",
+        "text": "おじいちゃんの、",
+        "face": "serious",
+        "char": true,
+        "jump": "a433"
+      },
+      {
+        "id": "a713",
+        "name": "さくら",
+        "text": "ずるい言い方",
+        "face": "shy",
+        "char": true,
+        "jump": "a214"
+      },
+      {
+        "id": "a714",
+        "name": "さくら",
+        "text": "おじいちゃん、",
+        "face": "cry",
+        "char": true,
+        "jump": "a402"
+      },
+      {
+        "id": "a715",
+        "name": "藤堂",
+        "text": "ございます。",
+        "jump": "a437"
+      },
+      {
+        "id": "a716",
+        "name": "さくら",
+        "text": "肩が、軽いや",
+        "face": "laugh",
+        "char": true,
+        "jump": "a241"
+      },
+      {
+        "id": "a717",
+        "name": "店主",
+        "text": "一番安全だ",
+        "jump": "a238"
+      },
+      {
+        "id": "a718",
+        "name": "悠太",
+        "text": "すぐ言えよ",
+        "jump": "a259"
+      },
+      {
+        "id": "a719",
+        "name": "悠太",
+        "text": "いい名前だ。",
+        "jump": "a407"
       }
     ]
   },
