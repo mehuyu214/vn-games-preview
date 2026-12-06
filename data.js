@@ -955,7 +955,8 @@ const GAMES = [
         "name": "さくら",
         "face": "surprise",
         "char": true,
-        "text": "ひゃっ……ゆ、悠太！？"
+        "text": "ひゃっ……",
+        "jump": "a704"
       },
       {
         "id": "a137",
@@ -968,8 +969,8 @@ const GAMES = [
         "name": "さくら",
         "face": "confused",
         "char": true,
-        "text": "こ、これは、その……。",
-        "jump": "a378"
+        "text": "こ、これは、",
+        "jump": "a705"
       },
       {
         "id": "a139",
@@ -1112,8 +1113,8 @@ const GAMES = [
       {
         "id": "a159",
         "name": "悠太",
-        "text": "（今のは平らじゃない。",
-        "jump": "a394"
+        "text": "（今のは平ら",
+        "jump": "a706"
       },
       {
         "id": "a160",
@@ -1171,8 +1172,8 @@ const GAMES = [
       {
         "id": "a168",
         "name": "藤堂",
-        "text": "取引です。若い方には、",
-        "jump": "a381"
+        "text": "取引です。",
+        "jump": "a707"
       },
       {
         "id": "a169",
@@ -1191,8 +1192,8 @@ const GAMES = [
         "name": "さくら",
         "face": "serious",
         "char": true,
-        "text": "出さない。約束だから、",
-        "jump": "a462"
+        "text": "出さない。",
+        "jump": "a708"
       },
       {
         "id": "a172",
@@ -1256,8 +1257,8 @@ const GAMES = [
       {
         "id": "a180",
         "name": "悠太",
-        "text": "（この人も、フィルムに",
-        "jump": "a396"
+        "text": "（この人も、",
+        "jump": "a709"
       },
       {
         "id": "a181",
@@ -1326,12 +1327,14 @@ const GAMES = [
         "name": "さくら",
         "face": "serious",
         "char": true,
-        "text": "これ、フィルムの一枚目"
+        "text": "これ、",
+        "jump": "a710"
       },
       {
         "id": "a191",
         "name": "悠太",
-        "text": "……俺だ。これ、俺だろ"
+        "text": "……俺だ。",
+        "jump": "a711"
       },
       {
         "id": "a192",
@@ -4913,6 +4916,62 @@ const GAMES = [
         "name": "悠太",
         "text": "写真で、",
         "jump": "a392"
+      },
+      {
+        "id": "a704",
+        "name": "さくら",
+        "text": "ゆ、悠太！？",
+        "face": "surprise",
+        "char": true,
+        "jump": "a137"
+      },
+      {
+        "id": "a705",
+        "name": "さくら",
+        "text": "その……。",
+        "face": "confused",
+        "char": true,
+        "jump": "a378"
+      },
+      {
+        "id": "a706",
+        "name": "悠太",
+        "text": "じゃない。",
+        "jump": "a394"
+      },
+      {
+        "id": "a707",
+        "name": "藤堂",
+        "text": "若い方には、",
+        "jump": "a381"
+      },
+      {
+        "id": "a708",
+        "name": "さくら",
+        "text": "約束だから、",
+        "face": "serious",
+        "char": true,
+        "jump": "a462"
+      },
+      {
+        "id": "a709",
+        "name": "悠太",
+        "text": "フィルムに",
+        "jump": "a396"
+      },
+      {
+        "id": "a710",
+        "name": "さくら",
+        "text": "フィルムの一枚目",
+        "face": "serious",
+        "char": true,
+        "jump": "a191"
+      },
+      {
+        "id": "a711",
+        "name": "悠太",
+        "text": "これ、俺だろ",
+        "jump": "a192"
       }
     ]
   },
