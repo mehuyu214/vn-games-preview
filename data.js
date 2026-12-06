@@ -6343,8 +6343,8 @@ const GAMES = [
         "face": "sad",
         "char": true,
         "name": "美咲",
-        "text": "返す前に、一度だけ……",
-        "jump": "b670"
+        "text": "返す前に、",
+        "jump": "b1250"
       },
       {
         "id": "b174",
@@ -6434,8 +6434,8 @@ const GAMES = [
         "id": "b187",
         "face": "sad",
         "name": "美咲",
-        "text": "相沢さんは、事故の時、",
-        "jump": "b641"
+        "text": "相沢さんは、",
+        "jump": "b1251"
       },
       {
         "id": "b188",
@@ -6512,16 +6512,16 @@ const GAMES = [
       {
         "id": "b197",
         "name": "悠太",
-        "text": "（五年分の埃と一緒に、",
-        "jump": "b713"
+        "text": "（五年分の",
+        "jump": "b1252"
       },
       {
         "id": "b198",
         "face": "serious",
         "char": true,
         "name": "美咲",
-        "text": "そのまま……そうだね。",
-        "jump": "b672"
+        "text": "そのまま",
+        "jump": "b1253"
       },
       {
         "id": "b199",
@@ -6586,8 +6586,8 @@ const GAMES = [
       {
         "id": "b208",
         "name": "悠太",
-        "text": "礼は、傘を返せてから、",
-        "jump": "b930"
+        "text": "礼は、傘を",
+        "jump": "b1254"
       },
       {
         "id": "b209",
@@ -6760,8 +6760,8 @@ const GAMES = [
         "id": "b233",
         "face": "surprise",
         "name": "美咲",
-        "text": "……え。私に、ですか。",
-        "jump": "b741"
+        "text": "……え。",
+        "jump": "b1255"
       },
       {
         "id": "b234",
@@ -6798,8 +6798,8 @@ const GAMES = [
       {
         "id": "b239",
         "name": "藤井",
-        "text": "紳士、空港まで送るよ。",
-        "jump": "b434"
+        "text": "紳士、空港まで",
+        "jump": "b1256"
       },
       {
         "id": "b240",
@@ -6857,8 +6857,8 @@ const GAMES = [
       {
         "id": "b248",
         "name": "相沢",
-        "text": "ええ。また、雨の日に。",
-        "jump": "b589"
+        "text": "ええ。また、",
+        "jump": "b1257"
       },
       {
         "id": "b249",
@@ -13367,6 +13367,60 @@ const GAMES = [
         "name": "悠太",
         "text": "いつの間に。",
         "jump": "b418"
+      },
+      {
+        "id": "b1250",
+        "name": "美咲",
+        "text": "一度だけ……",
+        "face": "sad",
+        "char": true,
+        "jump": "b670"
+      },
+      {
+        "id": "b1251",
+        "name": "美咲",
+        "text": "事故の時、",
+        "face": "sad",
+        "jump": "b641"
+      },
+      {
+        "id": "b1252",
+        "name": "悠太",
+        "text": "埃と一緒に、",
+        "jump": "b713"
+      },
+      {
+        "id": "b1253",
+        "name": "美咲",
+        "text": "……そうだね。",
+        "face": "serious",
+        "char": true,
+        "jump": "b672"
+      },
+      {
+        "id": "b1254",
+        "name": "悠太",
+        "text": "返せてから、",
+        "jump": "b930"
+      },
+      {
+        "id": "b1255",
+        "name": "美咲",
+        "text": "私に、ですか。",
+        "face": "surprise",
+        "jump": "b741"
+      },
+      {
+        "id": "b1256",
+        "name": "藤井",
+        "text": "送るよ。",
+        "jump": "b434"
+      },
+      {
+        "id": "b1257",
+        "name": "相沢",
+        "text": "雨の日に。",
+        "jump": "b589"
       }
     ]
   },
