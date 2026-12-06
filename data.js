@@ -2851,11 +2851,11 @@ const GAMES = [
       {
         "id": "a404",
         "name": "さくら",
-        "text": "だいじょうぶ、だから。",
+        "text": "だいじょうぶ、",
         "face": "ecstasy",
         "char": true,
         "r18": true,
-        "jump": "a315"
+        "jump": "a736"
       },
       {
         "id": "a405",
@@ -2984,8 +2984,8 @@ const GAMES = [
       {
         "id": "a422",
         "name": "店主",
-        "text": "本当に、それでいいのか",
-        "jump": "a113"
+        "text": "本当に、",
+        "jump": "a737"
       },
       {
         "id": "a423",
@@ -3050,10 +3050,10 @@ const GAMES = [
       {
         "id": "a432",
         "name": "さくら",
-        "text": "そういうこと言うよね。",
+        "text": "そういうこと",
         "face": "shy",
         "char": true,
-        "jump": "a329"
+        "jump": "a738"
       },
       {
         "id": "a433",
@@ -3128,10 +3128,10 @@ const GAMES = [
       {
         "id": "a443",
         "name": "さくら",
-        "text": "わたしの写真展、来て？",
+        "text": "わたしの写真展",
         "face": "smile",
         "char": true,
-        "jump": "a59"
+        "jump": "a739"
       },
       {
         "id": "a444",
@@ -3544,8 +3544,8 @@ const GAMES = [
       {
         "id": "a505",
         "name": "ミキ",
-        "text": "会場に文句言ってくる！",
-        "jump": "a111"
+        "text": "会場に文句",
+        "jump": "a740"
       },
       {
         "id": "a506",
@@ -5143,6 +5143,43 @@ const GAMES = [
         "face": "smile",
         "char": true,
         "jump": "a349"
+      },
+      {
+        "id": "a736",
+        "name": "さくら",
+        "text": "だから。",
+        "face": "ecstasy",
+        "char": true,
+        "r18": true,
+        "jump": "a315"
+      },
+      {
+        "id": "a737",
+        "name": "店主",
+        "text": "それでいいのか",
+        "jump": "a113"
+      },
+      {
+        "id": "a738",
+        "name": "さくら",
+        "text": "言うよね。",
+        "face": "shy",
+        "char": true,
+        "jump": "a329"
+      },
+      {
+        "id": "a739",
+        "name": "さくら",
+        "text": "、来て？",
+        "face": "smile",
+        "char": true,
+        "jump": "a59"
+      },
+      {
+        "id": "a740",
+        "name": "ミキ",
+        "text": "言ってくる！",
+        "jump": "a111"
       }
     ]
   },
