@@ -29935,8 +29935,8 @@ const GAMES = [
       {
         "id": "e126",
         "name": "悠太",
-        "text": "……一回だけ、ですよ。",
-        "jump": "e422"
+        "text": "……一回だけ",
+        "jump": "e677"
       },
       {
         "id": "e127",
@@ -29948,9 +29948,9 @@ const GAMES = [
       },
       {
         "id": "e128",
-        "jump": "e423",
+        "jump": "e678",
         "name": "悠太",
-        "text": "（結局やるのか、俺は。"
+        "text": "（結局やる"
       },
       {
         "id": "e129",
@@ -30137,8 +30137,8 @@ const GAMES = [
       {
         "id": "e155",
         "name": "ベルタ",
-        "text": "判定、今のは逃げです。",
-        "jump": "e514"
+        "text": "判定、今のは",
+        "jump": "e679"
       },
       {
         "id": "e156",
@@ -30157,8 +30157,8 @@ const GAMES = [
       {
         "id": "e158",
         "name": "グレゴリー",
-        "text": "これが遺言の条件です。",
-        "jump": "e295"
+        "text": "これが遺言の",
+        "jump": "e680"
       },
       {
         "id": "e159",
@@ -30199,10 +30199,10 @@ const GAMES = [
       {
         "id": "e164",
         "name": "セレナ",
-        "text": "猫の足も、喉から足も、",
+        "text": "猫の足も、",
         "face": "laugh",
         "char": true,
-        "jump": "e431"
+        "jump": "e681"
       },
       {
         "id": "e165",
@@ -30294,8 +30294,8 @@ const GAMES = [
       {
         "id": "e177",
         "name": "ベルタ",
-        "text": "判定、先生は合格圏内。",
-        "jump": "e518"
+        "text": "判定、先生は",
+        "jump": "e682"
       },
       {
         "id": "e178",
@@ -30364,10 +30364,10 @@ const GAMES = [
       {
         "id": "e188",
         "name": "セレナ",
-        "text": "アラン、わたくしは……",
+        "text": "アラン、",
         "face": "serious",
         "char": true,
-        "jump": "e436"
+        "jump": "e683"
       },
       {
         "id": "e189",
@@ -30440,10 +30440,10 @@ const GAMES = [
       {
         "id": "e199",
         "name": "セレナ",
-        "text": "あなたを合格にしたら、",
+        "text": "あなたを合格に",
         "face": "smile",
         "char": true,
-        "jump": "e342"
+        "jump": "e684"
       },
       {
         "id": "e200",
@@ -33712,6 +33712,60 @@ const GAMES = [
         "face": "smile",
         "char": true,
         "jump": "e475"
+      },
+      {
+        "id": "e677",
+        "name": "悠太",
+        "text": "、ですよ。",
+        "jump": "e422"
+      },
+      {
+        "id": "e678",
+        "name": "悠太",
+        "text": "のか、俺は。",
+        "jump": "e423"
+      },
+      {
+        "id": "e679",
+        "name": "ベルタ",
+        "text": "逃げです。",
+        "jump": "e514"
+      },
+      {
+        "id": "e680",
+        "name": "グレゴリー",
+        "text": "条件です。",
+        "jump": "e295"
+      },
+      {
+        "id": "e681",
+        "name": "セレナ",
+        "text": "喉から足も、",
+        "face": "laugh",
+        "char": true,
+        "jump": "e431"
+      },
+      {
+        "id": "e682",
+        "name": "ベルタ",
+        "text": "合格圏内。",
+        "jump": "e518"
+      },
+      {
+        "id": "e683",
+        "name": "セレナ",
+        "text": "わたくしは……",
+        "face": "serious",
+        "char": true,
+        "jump": "e436"
+      },
+      {
+        "id": "e684",
+        "name": "セレナ",
+        "text": "したら、",
+        "face": "smile",
+        "char": true,
+        "jump": "e342"
       }
     ]
   }
