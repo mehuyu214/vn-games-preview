@@ -31754,8 +31754,8 @@ const GAMES = [
       {
         "id": "e388",
         "name": "悠太",
-        "text": "全部。あの日の約束も。",
-        "jump": "e249"
+        "text": "全部。あの",
+        "jump": "e709"
       },
       {
         "id": "e389",
@@ -31795,10 +31795,10 @@ const GAMES = [
       {
         "id": "e393",
         "name": "セレナ",
-        "text": "……ふふ、照れますわ。",
+        "text": "……ふふ、",
         "face": "sleepy",
         "char": true,
-        "jump": "e264"
+        "jump": "e710"
       },
       {
         "id": "e394",
@@ -31869,10 +31869,10 @@ const GAMES = [
       {
         "id": "e404",
         "name": "セレナ",
-        "text": "でも今は言えませんの。",
+        "text": "でも今は",
         "face": "sad",
         "char": true,
-        "jump": "e55"
+        "jump": "e711"
       },
       {
         "id": "e405",
@@ -31935,8 +31935,8 @@ const GAMES = [
       {
         "id": "e414",
         "name": "悠太",
-        "text": "やっぱり気になります。",
-        "jump": "e87"
+        "text": "やっぱり",
+        "jump": "e712"
       },
       {
         "id": "e415",
@@ -31947,10 +31947,10 @@ const GAMES = [
       {
         "id": "e416",
         "name": "セレナ",
-        "text": "資格こそが、本当の鍵。",
+        "text": "資格こそが、",
         "face": "smile",
         "char": true,
-        "jump": "e91"
+        "jump": "e713"
       },
       {
         "id": "e417",
@@ -32143,10 +32143,10 @@ const GAMES = [
       {
         "id": "e445",
         "name": "セレナ",
-        "text": "……信じますわ、先生。",
+        "text": "……信じますわ、",
         "face": "love",
         "char": true,
-        "jump": "e229"
+        "jump": "e714"
       },
       {
         "id": "e446",
@@ -32157,8 +32157,8 @@ const GAMES = [
       {
         "id": "e447",
         "name": "悠太",
-        "text": "のつかないような……）",
-        "jump": "e235"
+        "text": "のつかない",
+        "jump": "e715"
       },
       {
         "id": "e448",
@@ -32207,8 +32207,8 @@ const GAMES = [
       {
         "id": "e454",
         "name": "ベルタ",
-        "text": "お茶をお持ちしました。",
-        "jump": "e265"
+        "text": "お茶を",
+        "jump": "e716"
       },
       {
         "id": "e455",
@@ -33928,6 +33928,62 @@ const GAMES = [
         "name": "悠太",
         "text": "んですか？",
         "jump": "e160"
+      },
+      {
+        "id": "e709",
+        "name": "悠太",
+        "text": "日の約束も。",
+        "jump": "e249"
+      },
+      {
+        "id": "e710",
+        "name": "セレナ",
+        "text": "照れますわ。",
+        "face": "sleepy",
+        "char": true,
+        "jump": "e264"
+      },
+      {
+        "id": "e711",
+        "name": "セレナ",
+        "text": "言えませんの。",
+        "face": "sad",
+        "char": true,
+        "jump": "e55"
+      },
+      {
+        "id": "e712",
+        "name": "悠太",
+        "text": "気になります。",
+        "jump": "e87"
+      },
+      {
+        "id": "e713",
+        "name": "セレナ",
+        "text": "本当の鍵。",
+        "face": "smile",
+        "char": true,
+        "jump": "e91"
+      },
+      {
+        "id": "e714",
+        "name": "セレナ",
+        "text": "先生。",
+        "face": "love",
+        "char": true,
+        "jump": "e229"
+      },
+      {
+        "id": "e715",
+        "name": "悠太",
+        "text": "ような……）",
+        "jump": "e235"
+      },
+      {
+        "id": "e716",
+        "name": "ベルタ",
+        "text": "お持ちしました。",
+        "jump": "e265"
       }
     ]
   }
