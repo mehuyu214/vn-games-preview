@@ -21562,8 +21562,8 @@ const GAMES = [
       {
         "id": "d04",
         "name": "悠太",
-        "text": "おはようございます。",
-        "jump": "d543"
+        "text": "おはよう",
+        "jump": "d1363"
       },
       {
         "id": "d05",
@@ -21627,8 +21627,8 @@ const GAMES = [
       {
         "id": "d13",
         "name": "悠太",
-        "text": "優奈さん、この本……",
-        "jump": "d594"
+        "text": "優奈さん、",
+        "jump": "d1364"
       },
       {
         "id": "d14",
@@ -21721,8 +21721,8 @@ const GAMES = [
       {
         "id": "d27",
         "name": "悠太",
-        "text": "規則の話じゃなくて、",
-        "jump": "d577"
+        "text": "規則の話",
+        "jump": "d1365"
       },
       {
         "id": "d28",
@@ -21781,8 +21781,8 @@ const GAMES = [
       {
         "id": "d34",
         "name": "悠太",
-        "text": "言えない理由がある、",
-        "jump": "d806"
+        "text": "言えない",
+        "jump": "d1366"
       },
       {
         "id": "d35",
@@ -21846,10 +21846,10 @@ const GAMES = [
       {
         "id": "d44",
         "name": "優奈",
-        "text": "わたしは、規則を守る",
+        "text": "わたしは、",
         "face": "serious",
         "char": true,
-        "jump": "d934"
+        "jump": "d1367"
       },
       {
         "id": "d45",
@@ -21916,10 +21916,10 @@ const GAMES = [
       {
         "id": "d54",
         "name": "優奈",
-        "text": "手紙は、届かなかった",
+        "text": "手紙は、",
         "face": "sad",
         "char": true,
-        "jump": "d1002"
+        "jump": "d1368"
       },
       {
         "id": "d55",
@@ -21996,10 +21996,10 @@ const GAMES = [
       {
         "id": "d64",
         "name": "優奈",
-        "text": "任せる、だなんて……",
+        "text": "任せる、",
         "face": "sad",
         "char": true,
-        "jump": "d651"
+        "jump": "d1369"
       },
       {
         "id": "d65",
@@ -22333,8 +22333,8 @@ const GAMES = [
       {
         "id": "d114",
         "name": "悠太",
-        "text": "館長だったんですか、",
-        "jump": "d1006"
+        "text": "館長だった",
+        "jump": "d1370"
       },
       {
         "id": "d115",
@@ -30816,6 +30816,60 @@ const GAMES = [
         "face": "smile",
         "char": true,
         "jump": "d275b"
+      },
+      {
+        "id": "d1363",
+        "name": "悠太",
+        "text": "ございます。",
+        "jump": "d543"
+      },
+      {
+        "id": "d1364",
+        "name": "悠太",
+        "text": "この本……",
+        "jump": "d594"
+      },
+      {
+        "id": "d1365",
+        "name": "悠太",
+        "text": "じゃなくて、",
+        "jump": "d577"
+      },
+      {
+        "id": "d1366",
+        "name": "悠太",
+        "text": "理由がある、",
+        "jump": "d806"
+      },
+      {
+        "id": "d1367",
+        "name": "優奈",
+        "text": "規則を守る",
+        "face": "serious",
+        "char": true,
+        "jump": "d934"
+      },
+      {
+        "id": "d1368",
+        "name": "優奈",
+        "text": "届かなかった",
+        "face": "sad",
+        "char": true,
+        "jump": "d1002"
+      },
+      {
+        "id": "d1369",
+        "name": "優奈",
+        "text": "だなんて……",
+        "face": "sad",
+        "char": true,
+        "jump": "d651"
+      },
+      {
+        "id": "d1370",
+        "name": "悠太",
+        "text": "んですか、",
+        "jump": "d1006"
       }
     ]
   },
