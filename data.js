@@ -18738,10 +18738,10 @@ const GAMES = [
       {
         "id": "c681",
         "name": "凛",
-        "text": "知っていても同じこと。",
+        "text": "知っていて",
         "face": "serious",
         "char": true,
-        "jump": "c295"
+        "jump": "c1083"
       },
       {
         "id": "c682",
@@ -18899,8 +18899,8 @@ const GAMES = [
       {
         "id": "c704",
         "name": "小野寺",
-        "text": "ご無事を祈ってまして！",
-        "jump": "c112"
+        "text": "ご無事を",
+        "jump": "c1084"
       },
       {
         "id": "c705",
@@ -19036,10 +19036,10 @@ const GAMES = [
       {
         "id": "c724",
         "name": "凛",
-        "text": "これからも、隣にいて。",
+        "text": "これからも、",
         "face": "love",
         "char": true,
-        "jump": "c430"
+        "jump": "c1085"
       },
       {
         "id": "c725",
@@ -19058,16 +19058,16 @@ const GAMES = [
       {
         "id": "c727",
         "name": "凛",
-        "text": "……ありがとう、悠太。",
+        "text": "……ありがとう、",
         "face": "cry",
         "char": true,
-        "jump": "c435"
+        "jump": "c1086"
       },
       {
         "id": "c728",
         "name": "悠太",
-        "text": "ちゃんと考えますから、",
-        "jump": "c530"
+        "text": "ちゃんと",
+        "jump": "c1087"
       },
       {
         "id": "c729",
@@ -21485,6 +21485,42 @@ const GAMES = [
         "face": "shy",
         "char": true,
         "jump": "c129"
+      },
+      {
+        "id": "c1083",
+        "name": "凛",
+        "text": "も同じこと。",
+        "face": "serious",
+        "char": true,
+        "jump": "c295"
+      },
+      {
+        "id": "c1084",
+        "name": "小野寺",
+        "text": "祈ってまして！",
+        "jump": "c112"
+      },
+      {
+        "id": "c1085",
+        "name": "凛",
+        "text": "隣にいて。",
+        "face": "love",
+        "char": true,
+        "jump": "c430"
+      },
+      {
+        "id": "c1086",
+        "name": "凛",
+        "text": "悠太。",
+        "face": "cry",
+        "char": true,
+        "jump": "c435"
+      },
+      {
+        "id": "c1087",
+        "name": "悠太",
+        "text": "考えますから、",
+        "jump": "c530"
       }
     ]
   },
