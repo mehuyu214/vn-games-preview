@@ -18085,10 +18085,10 @@ const GAMES = [
       {
         "id": "c585",
         "name": "凛",
-        "text": "にしてくれると助かる。",
+        "text": "にしてくれ",
         "face": "serious",
         "char": true,
-        "jump": "c09"
+        "jump": "c1067"
       },
       {
         "id": "c586",
@@ -18109,10 +18109,10 @@ const GAMES = [
       {
         "id": "c588",
         "name": "凛",
-        "text": "なんだから、あなたは。",
+        "text": "なんだから、",
         "face": "sad",
         "char": true,
-        "jump": "c30"
+        "jump": "c1068"
       },
       {
         "id": "c589",
@@ -18123,8 +18123,8 @@ const GAMES = [
       {
         "id": "c590",
         "name": "悠太",
-        "text": "として残しておきます。",
-        "jump": "c27"
+        "text": "として残して",
+        "jump": "c1069"
       },
       {
         "id": "c591",
@@ -18135,30 +18135,30 @@ const GAMES = [
       {
         "id": "c592",
         "name": "真壁",
-        "text": "助手くん、見事だった。",
-        "jump": "c205"
+        "text": "助手くん、",
+        "jump": "c1070"
       },
       {
         "id": "c593",
         "name": "凛",
-        "text": "、遠かったわ、私には。",
+        "text": "、遠かったわ",
         "face": "sad",
         "char": true,
-        "jump": "c206"
+        "jump": "c1071"
       },
       {
         "id": "c594",
         "name": "凛",
-        "text": "いわよ、誰にも、絶対。",
+        "text": "いわよ、誰にも",
         "face": "laugh",
         "char": true,
-        "jump": "c269"
+        "jump": "c1072"
       },
       {
         "id": "c595",
         "name": "高峰",
-        "text": "じゃなくて会議だった、",
-        "jump": "c445"
+        "text": "じゃなくて",
+        "jump": "c1073"
       },
       {
         "id": "c596",
@@ -18181,10 +18181,10 @@ const GAMES = [
       {
         "id": "c599",
         "name": "凛",
-        "text": "時刻つきで全部あるわ。",
+        "text": "時刻つきで",
         "face": "serious",
         "char": true,
-        "jump": "c455"
+        "jump": "c1074"
       },
       {
         "id": "c600",
@@ -21375,6 +21375,64 @@ const GAMES = [
         "face": "sad",
         "char": true,
         "jump": "c275"
+      },
+      {
+        "id": "c1067",
+        "name": "凛",
+        "text": "ると助かる。",
+        "face": "serious",
+        "char": true,
+        "jump": "c09"
+      },
+      {
+        "id": "c1068",
+        "name": "凛",
+        "text": "あなたは。",
+        "face": "sad",
+        "char": true,
+        "jump": "c30"
+      },
+      {
+        "id": "c1069",
+        "name": "悠太",
+        "text": "おきます。",
+        "jump": "c27"
+      },
+      {
+        "id": "c1070",
+        "name": "真壁",
+        "text": "見事だった。",
+        "jump": "c205"
+      },
+      {
+        "id": "c1071",
+        "name": "凛",
+        "text": "、私には。",
+        "face": "sad",
+        "char": true,
+        "jump": "c206"
+      },
+      {
+        "id": "c1072",
+        "name": "凛",
+        "text": "、絶対。",
+        "face": "laugh",
+        "char": true,
+        "jump": "c269"
+      },
+      {
+        "id": "c1073",
+        "name": "高峰",
+        "text": "会議だった、",
+        "jump": "c445"
+      },
+      {
+        "id": "c1074",
+        "name": "凛",
+        "text": "全部あるわ。",
+        "face": "serious",
+        "char": true,
+        "jump": "c455"
       }
     ]
   },
