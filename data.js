@@ -23551,8 +23551,8 @@ const GAMES = [
       {
         "id": "d259",
         "name": "悠太",
-        "text": "優奈さん、綺麗だよ。",
-        "jump": "d1022"
+        "text": "優奈さん、",
+        "jump": "d1387"
       },
       {
         "id": "d260",
@@ -23696,15 +23696,16 @@ const GAMES = [
       {
         "id": "d279",
         "name": "悠太",
-        "text": "（言いかけた何かを、",
-        "jump": "d736"
+        "text": "（言いかけた",
+        "jump": "d1388"
       },
       {
         "id": "d280",
         "name": "優奈",
-        "text": "閉館ですよ、悠太さん",
+        "text": "閉館ですよ、",
         "face": "smile",
-        "char": true
+        "char": true,
+        "jump": "d1389"
       },
       {
         "id": "d281",
@@ -23749,10 +23750,10 @@ const GAMES = [
       {
         "id": "d331",
         "name": "優奈",
-        "text": "でも、できなかった。",
+        "text": "でも、",
         "face": "sad",
         "char": true,
-        "jump": "d551"
+        "jump": "d1390"
       },
       {
         "id": "d332",
@@ -23825,18 +23826,18 @@ const GAMES = [
       {
         "id": "d342",
         "name": "優奈",
-        "text": "祖母は館長の権限で、",
+        "text": "祖母は館長の",
         "face": "serious",
         "char": true,
-        "jump": "d642"
+        "jump": "d1391"
       },
       {
         "id": "d343",
         "name": "優奈",
-        "text": "修理中という言葉は、",
+        "text": "修理中",
         "face": "sad",
         "char": true,
-        "jump": "d821"
+        "jump": "d1392"
       },
       {
         "id": "d344",
@@ -23911,8 +23912,8 @@ const GAMES = [
       {
         "id": "d354",
         "name": "悠太",
-        "text": "この人の『閉館』は、",
-        "jump": "d684"
+        "text": "この人の",
+        "jump": "d1393"
       },
       {
         "id": "d355",
@@ -23925,8 +23926,8 @@ const GAMES = [
       {
         "id": "d356",
         "name": "白鳥",
-        "text": "熱いので気をつけて。",
-        "jump": "d576"
+        "text": "熱いので",
+        "jump": "d1394"
       },
       {
         "id": "d357",
@@ -30974,6 +30975,62 @@ const GAMES = [
         "name": "悠太",
         "text": "してないよ。",
         "jump": "d677"
+      },
+      {
+        "id": "d1387",
+        "name": "悠太",
+        "text": "綺麗だよ。",
+        "jump": "d1022"
+      },
+      {
+        "id": "d1388",
+        "name": "悠太",
+        "text": "何かを、",
+        "jump": "d736"
+      },
+      {
+        "id": "d1389",
+        "name": "優奈",
+        "text": "悠太さん",
+        "face": "smile",
+        "char": true,
+        "jump": "d281"
+      },
+      {
+        "id": "d1390",
+        "name": "優奈",
+        "text": "できなかった。",
+        "face": "sad",
+        "char": true,
+        "jump": "d551"
+      },
+      {
+        "id": "d1391",
+        "name": "優奈",
+        "text": "権限で、",
+        "face": "serious",
+        "char": true,
+        "jump": "d642"
+      },
+      {
+        "id": "d1392",
+        "name": "優奈",
+        "text": "という言葉は、",
+        "face": "sad",
+        "char": true,
+        "jump": "d821"
+      },
+      {
+        "id": "d1393",
+        "name": "悠太",
+        "text": "『閉館』は、",
+        "jump": "d684"
+      },
+      {
+        "id": "d1394",
+        "name": "白鳥",
+        "text": "気をつけて。",
+        "jump": "d576"
       }
     ]
   },
