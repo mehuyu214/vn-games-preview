@@ -22555,18 +22555,18 @@ const GAMES = [
       {
         "id": "d143",
         "name": "優奈",
-        "text": "この本は、祖母が除籍",
+        "text": "この本は、",
         "face": "serious",
         "char": true,
-        "jump": "d770"
+        "jump": "d1371"
       },
       {
         "id": "d143b",
         "name": "優奈",
-        "text": "未返却で、本当は処分",
+        "text": "未返却で、",
         "face": "serious",
         "char": true,
-        "jump": "d771"
+        "jump": "d1372"
       },
       {
         "id": "d144",
@@ -22641,10 +22641,10 @@ const GAMES = [
       {
         "id": "d152",
         "name": "優奈",
-        "text": "館長、閉館後ですよ。",
+        "text": "館長、",
         "face": "surprise",
         "char": true,
-        "jump": "d859"
+        "jump": "d1373"
       },
       {
         "id": "d153",
@@ -22655,8 +22655,8 @@ const GAMES = [
       {
         "id": "d154",
         "name": "悠太",
-        "text": "（『閉館ですよ』が、",
-        "jump": "d631"
+        "text": "（『閉館ですよ』",
+        "jump": "d1374"
       },
       {
         "id": "d155",
@@ -22741,8 +22741,8 @@ const GAMES = [
       {
         "id": "d162",
         "name": "悠太",
-        "text": "三人で届けましょう。",
-        "jump": "d861"
+        "text": "三人で",
+        "jump": "d1375"
       },
       {
         "id": "d163",
@@ -22806,10 +22806,10 @@ const GAMES = [
       {
         "id": "d170",
         "name": "優奈",
-        "text": "わたしも同じでした。",
+        "text": "わたしも",
         "face": "sad",
         "char": true,
-        "jump": "d542"
+        "jump": "d1376"
       },
       {
         "id": "d171",
@@ -22939,8 +22939,8 @@ const GAMES = [
       {
         "id": "d185b",
         "name": "悠太",
-        "text": "（匂いだけじゃない。",
-        "jump": "d729"
+        "text": "（匂いだけ",
+        "jump": "d1377"
       },
       {
         "id": "d185c",
@@ -23022,8 +23022,8 @@ const GAMES = [
       {
         "id": "d195",
         "name": "悠太",
-        "text": "榊さん、落ち着いて。",
-        "jump": "d611"
+        "text": "榊さん、",
+        "jump": "d1378"
       },
       {
         "id": "d196",
@@ -30870,6 +30870,62 @@ const GAMES = [
         "name": "悠太",
         "text": "んですか、",
         "jump": "d1006"
+      },
+      {
+        "id": "d1371",
+        "name": "優奈",
+        "text": "祖母が除籍",
+        "face": "serious",
+        "char": true,
+        "jump": "d770"
+      },
+      {
+        "id": "d1372",
+        "name": "優奈",
+        "text": "本当は処分",
+        "face": "serious",
+        "char": true,
+        "jump": "d771"
+      },
+      {
+        "id": "d1373",
+        "name": "優奈",
+        "text": "閉館後ですよ。",
+        "face": "surprise",
+        "char": true,
+        "jump": "d859"
+      },
+      {
+        "id": "d1374",
+        "name": "悠太",
+        "text": "が、",
+        "jump": "d631"
+      },
+      {
+        "id": "d1375",
+        "name": "悠太",
+        "text": "届けましょう。",
+        "jump": "d861"
+      },
+      {
+        "id": "d1376",
+        "name": "優奈",
+        "text": "同じでした。",
+        "face": "sad",
+        "char": true,
+        "jump": "d542"
+      },
+      {
+        "id": "d1377",
+        "name": "悠太",
+        "text": "じゃない。",
+        "jump": "d729"
+      },
+      {
+        "id": "d1378",
+        "name": "悠太",
+        "text": "落ち着いて。",
+        "jump": "d611"
       }
     ]
   },
