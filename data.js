@@ -14089,8 +14089,8 @@ const GAMES = [
         "name": "凛",
         "face": "serious",
         "char": true,
-        "text": "声が大きいわ、小野寺。",
-        "jump": "c344"
+        "text": "声が大きいわ、",
+        "jump": "c995"
       },
       {
         "id": "c09",
@@ -14109,8 +14109,8 @@ const GAMES = [
       {
         "id": "c11",
         "name": "悠太",
-        "text": "はい。……あれ、3列目",
-        "jump": "c556"
+        "text": "はい。……",
+        "jump": "c996"
       },
       {
         "id": "c12",
@@ -14284,8 +14284,8 @@ const GAMES = [
       {
         "id": "c35",
         "name": "悠太",
-        "text": "あの小野寺さんが。……",
-        "jump": "c484"
+        "text": "あの小野寺",
+        "jump": "c997"
       },
       {
         "id": "c36",
@@ -14312,8 +14312,8 @@ const GAMES = [
         "name": "凛",
         "face": "sad",
         "char": true,
-        "text": "間に合わせるしかない。",
-        "jump": "c351"
+        "text": "間に合わせる",
+        "jump": "c998"
       },
       {
         "id": "c40",
@@ -14693,8 +14693,8 @@ const GAMES = [
       {
         "id": "c94",
         "name": "悠太",
-        "text": "（探るつもりが、こっち",
-        "jump": "c753"
+        "text": "（探るつもりが、",
+        "jump": "c999"
       },
       {
         "id": "c95",
@@ -14713,8 +14713,8 @@ const GAMES = [
         "name": "凛",
         "face": "shy",
         "char": true,
-        "text": "余計な世話。……でも、",
-        "jump": "c683"
+        "text": "余計な世話。",
+        "jump": "c1000"
       },
       {
         "id": "c98",
@@ -14885,8 +14885,8 @@ const GAMES = [
       {
         "id": "c123",
         "name": "悠太",
-        "text": "結論は変わらない。研究",
-        "jump": "c557"
+        "text": "結論は変わらない",
+        "jump": "c1001"
       },
       {
         "id": "c124",
@@ -14938,8 +14938,8 @@ const GAMES = [
       {
         "id": "c129",
         "name": "悠太",
-        "text": "噂の心配は、起きてから",
-        "jump": "c597"
+        "text": "噂の心配は、",
+        "jump": "c1002"
       },
       {
         "id": "c130",
@@ -20881,6 +20881,60 @@ const GAMES = [
         "char": true,
         "r18": true,
         "jump": "c383"
+      },
+      {
+        "id": "c995",
+        "name": "凛",
+        "text": "小野寺。",
+        "face": "serious",
+        "char": true,
+        "jump": "c344"
+      },
+      {
+        "id": "c996",
+        "name": "悠太",
+        "text": "あれ、3列目",
+        "jump": "c556"
+      },
+      {
+        "id": "c997",
+        "name": "悠太",
+        "text": "さんが。……",
+        "jump": "c484"
+      },
+      {
+        "id": "c998",
+        "name": "凛",
+        "text": "しかない。",
+        "face": "sad",
+        "char": true,
+        "jump": "c351"
+      },
+      {
+        "id": "c999",
+        "name": "悠太",
+        "text": "こっち",
+        "jump": "c753"
+      },
+      {
+        "id": "c1000",
+        "name": "凛",
+        "text": "……でも、",
+        "face": "shy",
+        "char": true,
+        "jump": "c683"
+      },
+      {
+        "id": "c1001",
+        "name": "悠太",
+        "text": "。研究",
+        "jump": "c557"
+      },
+      {
+        "id": "c1002",
+        "name": "悠太",
+        "text": "起きてから",
+        "jump": "c597"
       }
     ]
   },
