@@ -7552,8 +7552,8 @@ const GAMES = [
       {
         "id": "b294",
         "name": "相沢",
-        "text": "知人、と言うべきか。",
-        "jump": "b697"
+        "text": "知人、と",
+        "jump": "b1377"
       },
       {
         "id": "b295",
@@ -7591,8 +7591,8 @@ const GAMES = [
       {
         "id": "b300",
         "name": "悠太",
-        "text": "……偶然か？　いや、",
-        "jump": "b856"
+        "text": "……偶然か？",
+        "jump": "b1378"
       },
       {
         "id": "b301",
@@ -7629,8 +7629,8 @@ const GAMES = [
       {
         "id": "b306",
         "name": "悠太",
-        "text": "供養の顔じゃないです",
-        "jump": "b08"
+        "text": "供養の顔",
+        "jump": "b1379"
       },
       {
         "id": "b307",
@@ -7674,10 +7674,10 @@ const GAMES = [
       {
         "id": "b313",
         "name": "美咲",
-        "text": "一つは悠太くんの分。",
+        "text": "一つは",
         "face": "smile",
         "char": true,
-        "jump": "b720"
+        "jump": "b1380"
       },
       {
         "id": "b314",
@@ -7828,9 +7828,9 @@ const GAMES = [
       {
         "id": "b337",
         "name": "美咲",
-        "text": "これだ、間違いない。",
+        "text": "これだ、",
         "face": "surprise",
-        "jump": "b817"
+        "jump": "b1381"
       },
       {
         "id": "b338",
@@ -7854,9 +7854,9 @@ const GAMES = [
       {
         "id": "b341",
         "name": "美咲",
-        "text": "『大島に引き継ぐ』。",
+        "text": "『大島に",
         "face": "sad",
-        "jump": "b779"
+        "jump": "b1382"
       },
       {
         "id": "b342",
@@ -7873,9 +7873,9 @@ const GAMES = [
       {
         "id": "b344",
         "name": "美咲",
-        "text": "五年、守ってくれて。",
+        "text": "五年、",
         "face": "sad",
-        "jump": "b747"
+        "jump": "b1383"
       },
       {
         "id": "b345",
@@ -7898,8 +7898,8 @@ const GAMES = [
       {
         "id": "b348",
         "name": "悠太",
-        "text": "誰かが隠したみたいに",
-        "jump": "b177"
+        "text": "誰かが隠した",
+        "jump": "b1384"
       },
       {
         "id": "b349",
@@ -14577,6 +14577,59 @@ const GAMES = [
         "face": "ecstasy",
         "r18": true,
         "jump": "b695"
+      },
+      {
+        "id": "b1377",
+        "name": "相沢",
+        "text": "言うべきか。",
+        "jump": "b697"
+      },
+      {
+        "id": "b1378",
+        "name": "悠太",
+        "text": "　いや、",
+        "jump": "b856"
+      },
+      {
+        "id": "b1379",
+        "name": "悠太",
+        "text": "じゃないです",
+        "jump": "b08"
+      },
+      {
+        "id": "b1380",
+        "name": "美咲",
+        "text": "悠太くんの分。",
+        "face": "smile",
+        "char": true,
+        "jump": "b720"
+      },
+      {
+        "id": "b1381",
+        "name": "美咲",
+        "text": "間違いない。",
+        "face": "surprise",
+        "jump": "b817"
+      },
+      {
+        "id": "b1382",
+        "name": "美咲",
+        "text": "引き継ぐ』。",
+        "face": "sad",
+        "jump": "b779"
+      },
+      {
+        "id": "b1383",
+        "name": "美咲",
+        "text": "守ってくれて。",
+        "face": "sad",
+        "jump": "b747"
+      },
+      {
+        "id": "b1384",
+        "name": "悠太",
+        "text": "みたいに",
+        "jump": "b177"
       }
     ]
   },
