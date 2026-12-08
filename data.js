@@ -1153,8 +1153,8 @@ const GAMES = [
       {
         "id": "a163",
         "name": "ミキ",
-        "text": "あんた、また来たの。",
-        "jump": "a395"
+        "text": "あんた、",
+        "jump": "a757"
       },
       {
         "id": "a164",
@@ -1240,8 +1240,8 @@ const GAMES = [
       {
         "id": "a175",
         "name": "藤堂",
-        "text": "……追ってくるとは、",
-        "jump": "a400"
+        "text": "……追って",
+        "jump": "a758"
       },
       {
         "id": "a176",
@@ -1258,7 +1258,8 @@ const GAMES = [
       {
         "id": "a178",
         "name": "悠太",
-        "text": "見たことは、あるのか"
+        "text": "見たことは、",
+        "jump": "a759"
       },
       {
         "id": "a179",
@@ -1297,14 +1298,14 @@ const GAMES = [
       {
         "id": "a184",
         "name": "ミキ",
-        "text": "はいはい、熱いねー。",
-        "jump": "a567"
+        "text": "はいはい、",
+        "jump": "a760"
       },
       {
         "id": "a185",
         "name": "店主",
-        "text": "氷はないがな。冷たい",
-        "jump": "a384"
+        "text": "氷はないがな。",
+        "jump": "a761"
       },
       {
         "id": "a186",
@@ -1490,7 +1491,8 @@ const GAMES = [
         "name": "さくら",
         "face": "surprise",
         "char": true,
-        "text": "おじいちゃんの字……"
+        "text": "おじいちゃん",
+        "jump": "a762"
       },
       {
         "id": "a210",
@@ -1610,8 +1612,8 @@ const GAMES = [
       {
         "id": "a227",
         "name": "店主",
-        "text": "……決まったな。一杯",
-        "jump": "a385"
+        "text": "……決まったな。",
+        "jump": "a763"
       },
       {
         "id": "a228",
@@ -1831,9 +1833,9 @@ const GAMES = [
         "name": "さくら",
         "face": "pleasure",
         "char": true,
-        "text": "んっ……恥ずかしい、",
+        "text": "んっ……",
         "r18": true,
-        "jump": "a524"
+        "jump": "a764"
       },
       {
         "id": "a258",
@@ -5300,6 +5302,59 @@ const GAMES = [
         "name": "藤堂",
         "text": "ございます。",
         "jump": "a513"
+      },
+      {
+        "id": "a757",
+        "name": "ミキ",
+        "text": "また来たの。",
+        "jump": "a395"
+      },
+      {
+        "id": "a758",
+        "name": "藤堂",
+        "text": "くるとは、",
+        "jump": "a400"
+      },
+      {
+        "id": "a759",
+        "name": "悠太",
+        "text": "あるのか",
+        "jump": "a179"
+      },
+      {
+        "id": "a760",
+        "name": "ミキ",
+        "text": "熱いねー。",
+        "jump": "a567"
+      },
+      {
+        "id": "a761",
+        "name": "店主",
+        "text": "冷たい",
+        "jump": "a384"
+      },
+      {
+        "id": "a762",
+        "name": "さくら",
+        "text": "の字……",
+        "face": "surprise",
+        "char": true,
+        "jump": "a210"
+      },
+      {
+        "id": "a763",
+        "name": "店主",
+        "text": "一杯",
+        "jump": "a385"
+      },
+      {
+        "id": "a764",
+        "name": "さくら",
+        "text": "恥ずかしい、",
+        "face": "pleasure",
+        "char": true,
+        "r18": true,
+        "jump": "a524"
       }
     ]
   },
