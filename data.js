@@ -1870,8 +1870,8 @@ const GAMES = [
       {
         "id": "a262",
         "name": "悠太",
-        "text": "ああ。二人の未来ごと",
-        "jump": "a579"
+        "text": "ああ。二人の",
+        "jump": "a765"
       },
       {
         "id": "a263",
@@ -1992,7 +1992,8 @@ const GAMES = [
       {
         "id": "a279",
         "name": "悠太",
-        "text": "……本当に、いいのか"
+        "text": "……本当に",
+        "jump": "a766"
       },
       {
         "id": "a280",
@@ -2121,10 +2122,10 @@ const GAMES = [
       {
         "id": "a298",
         "name": "さくら",
-        "text": "夏の日から、ずっと。",
+        "text": "夏の日から",
         "face": "serious",
         "char": true,
-        "jump": "a313"
+        "jump": "a767"
       },
       {
         "id": "a299",
@@ -2165,10 +2166,10 @@ const GAMES = [
       {
         "id": "a304",
         "name": "さくら",
-        "text": "わたしに、預けたの。",
+        "text": "わたしに",
         "face": "smile",
         "char": true,
-        "jump": "a583"
+        "jump": "a768"
       },
       {
         "id": "a305",
@@ -2213,8 +2214,8 @@ const GAMES = [
       {
         "id": "a311",
         "name": "悠太",
-        "text": "（……偶然、にしては",
-        "jump": "a410"
+        "text": "（……偶然",
+        "jump": "a769"
       },
       {
         "id": "a312",
@@ -2383,10 +2384,10 @@ const GAMES = [
       {
         "id": "a334",
         "name": "さくら",
-        "text": "でも、渡しもしない。",
+        "text": "でも、渡し",
         "face": "serious",
         "char": true,
-        "jump": "a539"
+        "jump": "a770"
       },
       {
         "id": "a335",
@@ -2651,8 +2652,8 @@ const GAMES = [
       {
         "id": "a372",
         "name": "店主",
-        "text": "一杯どうだ。自信作だ",
-        "jump": "a21"
+        "text": "一杯どうだ",
+        "jump": "a771"
       },
       {
         "id": "a373",
@@ -2723,8 +2724,8 @@ const GAMES = [
       {
         "id": "a382",
         "name": "悠太",
-        "text": "た理由、半分はお前だ",
-        "jump": "a248"
+        "text": "た理由、半分",
+        "jump": "a772"
       },
       {
         "id": "a383",
@@ -5355,6 +5356,60 @@ const GAMES = [
         "char": true,
         "r18": true,
         "jump": "a524"
+      },
+      {
+        "id": "a765",
+        "name": "悠太",
+        "text": "未来ごと",
+        "jump": "a579"
+      },
+      {
+        "id": "a766",
+        "name": "悠太",
+        "text": "、いいのか",
+        "jump": "a280"
+      },
+      {
+        "id": "a767",
+        "name": "さくら",
+        "text": "、ずっと。",
+        "face": "serious",
+        "char": true,
+        "jump": "a313"
+      },
+      {
+        "id": "a768",
+        "name": "さくら",
+        "text": "、預けたの。",
+        "face": "smile",
+        "char": true,
+        "jump": "a583"
+      },
+      {
+        "id": "a769",
+        "name": "悠太",
+        "text": "、にしては",
+        "jump": "a410"
+      },
+      {
+        "id": "a770",
+        "name": "さくら",
+        "text": "もしない。",
+        "face": "serious",
+        "char": true,
+        "jump": "a539"
+      },
+      {
+        "id": "a771",
+        "name": "店主",
+        "text": "。自信作だ",
+        "jump": "a21"
+      },
+      {
+        "id": "a772",
+        "name": "悠太",
+        "text": "はお前だ",
+        "jump": "a248"
       }
     ]
   },
