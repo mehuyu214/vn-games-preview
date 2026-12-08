@@ -2730,10 +2730,10 @@ const GAMES = [
       {
         "id": "a383",
         "name": "さくら",
-        "text": "これ以上、騒がないで",
+        "text": "これ以上、",
         "face": "serious",
         "char": true,
-        "jump": "a112"
+        "jump": "a773"
       },
       {
         "id": "a384",
@@ -2750,16 +2750,16 @@ const GAMES = [
       {
         "id": "a386",
         "name": "さくら",
-        "text": "人と、決めなさいって",
+        "text": "人と、決め",
         "face": "smile",
         "char": true,
-        "jump": "a155"
+        "jump": "a774"
       },
       {
         "id": "a387",
         "name": "悠太",
-        "text": "。それが常識だった）",
-        "jump": "a41"
+        "text": "。それが",
+        "jump": "a775"
       },
       {
         "id": "a388",
@@ -2884,11 +2884,11 @@ const GAMES = [
       {
         "id": "a406",
         "name": "さくら",
-        "text": "熱いのが、きた……。",
+        "text": "熱いのが、",
         "face": "ecstasy",
         "char": true,
         "r18": true,
-        "jump": "a339"
+        "jump": "a776"
       },
       {
         "id": "a407",
@@ -2917,8 +2917,8 @@ const GAMES = [
       {
         "id": "a411",
         "name": "悠太",
-        "text": "現像には時間がいる）",
-        "jump": "a56"
+        "text": "現像には",
+        "jump": "a777"
       },
       {
         "id": "a412",
@@ -2939,10 +2939,10 @@ const GAMES = [
       {
         "id": "a414",
         "name": "さくら",
-        "text": "像が浮かんでくるの。",
+        "text": "像が浮かんで",
         "face": "smile",
         "char": true,
-        "jump": "a316"
+        "jump": "a778"
       },
       {
         "id": "a415",
@@ -2969,8 +2969,8 @@ const GAMES = [
       {
         "id": "a418",
         "name": "悠太",
-        "text": "嘘つくと左手が止まる",
-        "jump": "a52"
+        "text": "嘘つくと",
+        "jump": "a779"
       },
       {
         "id": "a419",
@@ -2983,10 +2983,10 @@ const GAMES = [
       {
         "id": "a420",
         "name": "さくら",
-        "text": "この公園、覚えてる？",
+        "text": "この公園、",
         "face": "smile",
         "char": true,
-        "jump": "a326"
+        "jump": "a780"
       },
       {
         "id": "a421",
@@ -5410,6 +5410,65 @@ const GAMES = [
         "name": "悠太",
         "text": "はお前だ",
         "jump": "a248"
+      },
+      {
+        "id": "a773",
+        "name": "さくら",
+        "text": "騒がないで",
+        "face": "serious",
+        "char": true,
+        "jump": "a112"
+      },
+      {
+        "id": "a774",
+        "name": "さくら",
+        "text": "なさいって",
+        "face": "smile",
+        "char": true,
+        "jump": "a155"
+      },
+      {
+        "id": "a775",
+        "name": "悠太",
+        "text": "常識だった）",
+        "jump": "a41"
+      },
+      {
+        "id": "a776",
+        "name": "さくら",
+        "text": "きた……。",
+        "face": "ecstasy",
+        "char": true,
+        "r18": true,
+        "jump": "a339"
+      },
+      {
+        "id": "a777",
+        "name": "悠太",
+        "text": "時間がいる）",
+        "jump": "a56"
+      },
+      {
+        "id": "a778",
+        "name": "さくら",
+        "text": "くるの。",
+        "face": "smile",
+        "char": true,
+        "jump": "a316"
+      },
+      {
+        "id": "a779",
+        "name": "悠太",
+        "text": "左手が止まる",
+        "jump": "a52"
+      },
+      {
+        "id": "a780",
+        "name": "さくら",
+        "text": "覚えてる？",
+        "face": "smile",
+        "char": true,
+        "jump": "a326"
       }
     ]
   },
