@@ -8899,10 +8899,10 @@ const GAMES = [
       {
         "id": "b502",
         "name": "美咲",
-        "text": "供養しよう、二人で。",
+        "text": "供養しよう",
         "face": "smile",
         "char": true,
-        "jump": "b730"
+        "jump": "b1409"
       },
       {
         "id": "b503",
@@ -8952,8 +8952,8 @@ const GAMES = [
       {
         "id": "b510",
         "name": "悠太",
-        "text": "あの男の友人だって。",
-        "jump": "b788"
+        "text": "あの男の",
+        "jump": "b1410"
       },
       {
         "id": "b511",
@@ -8972,8 +8972,8 @@ const GAMES = [
       {
         "id": "b513",
         "name": "悠太",
-        "text": "でも、否定できない）",
-        "jump": "b130"
+        "text": "でも、",
+        "jump": "b1411"
       },
       {
         "id": "b514",
@@ -8991,9 +8991,9 @@ const GAMES = [
       {
         "id": "b516",
         "name": "美咲",
-        "text": "今日で、待つのは卒業",
+        "text": "今日で、",
         "face": "shy",
-        "jump": "b265"
+        "jump": "b1412"
       },
       {
         "id": "b517",
@@ -9122,8 +9122,8 @@ const GAMES = [
       {
         "id": "b536",
         "name": "悠太",
-        "text": "俺、ここにいますから",
-        "jump": "b72"
+        "text": "俺、ここに",
+        "jump": "b1413"
       },
       {
         "id": "b537",
@@ -9168,10 +9168,10 @@ const GAMES = [
       {
         "id": "b543",
         "name": "美咲",
-        "text": "今は、まだ話せない。",
+        "text": "今は、まだ",
         "face": "sad",
         "char": true,
-        "jump": "b705"
+        "jump": "b1414"
       },
       {
         "id": "b544",
@@ -9227,8 +9227,8 @@ const GAMES = [
       {
         "id": "b552",
         "name": "悠太",
-        "text": "俺は、ずっと前から、",
-        "jump": "b682"
+        "text": "俺は、ずっと",
+        "jump": "b1415"
       },
       {
         "id": "b553",
@@ -9295,10 +9295,10 @@ const GAMES = [
       {
         "id": "b563",
         "name": "美咲",
-        "text": "今日こそ、返します。",
+        "text": "今日こそ、",
         "face": "serious",
         "char": true,
-        "jump": "b352"
+        "jump": "b1416"
       },
       {
         "id": "b564",
@@ -14786,6 +14786,61 @@ const GAMES = [
         "name": "悠太",
         "text": "救われた）",
         "jump": "b257"
+      },
+      {
+        "id": "b1409",
+        "name": "美咲",
+        "text": "、二人で。",
+        "face": "smile",
+        "char": true,
+        "jump": "b730"
+      },
+      {
+        "id": "b1410",
+        "name": "悠太",
+        "text": "友人だって。",
+        "jump": "b788"
+      },
+      {
+        "id": "b1411",
+        "name": "悠太",
+        "text": "否定できない）",
+        "jump": "b130"
+      },
+      {
+        "id": "b1412",
+        "name": "美咲",
+        "text": "待つのは卒業",
+        "face": "shy",
+        "jump": "b265"
+      },
+      {
+        "id": "b1413",
+        "name": "悠太",
+        "text": "いますから",
+        "jump": "b72"
+      },
+      {
+        "id": "b1414",
+        "name": "美咲",
+        "text": "話せない。",
+        "face": "sad",
+        "char": true,
+        "jump": "b705"
+      },
+      {
+        "id": "b1415",
+        "name": "悠太",
+        "text": "前から、",
+        "jump": "b682"
+      },
+      {
+        "id": "b1416",
+        "name": "美咲",
+        "text": "返します。",
+        "face": "serious",
+        "char": true,
+        "jump": "b352"
       }
     ]
   },
