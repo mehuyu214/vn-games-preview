@@ -28612,18 +28612,18 @@ const GAMES = [
       {
         "id": "d1039",
         "name": "優奈",
-        "text": "わたしに委ねるなんて",
+        "text": "わたしに",
         "face": "sad",
         "char": true,
-        "jump": "d65"
+        "jump": "d1467"
       },
       {
         "id": "d1040",
         "name": "優奈",
-        "text": "探し物の味方ですから",
+        "text": "探し物の味方",
         "face": "smile",
         "char": true,
-        "jump": "d90"
+        "jump": "d1468"
       },
       {
         "id": "d1041",
@@ -28650,8 +28650,8 @@ const GAMES = [
       {
         "id": "d1044",
         "name": "悠太",
-        "text": "放っておけないんです",
-        "jump": "d44"
+        "text": "放っておけ",
+        "jump": "d1469"
       },
       {
         "id": "d1045",
@@ -28756,8 +28756,8 @@ const GAMES = [
       {
         "id": "d1060",
         "name": "悠太",
-        "text": "直し続けるんですか。",
-        "jump": "d334"
+        "text": "直し続ける",
+        "jump": "d1470"
       },
       {
         "id": "d1061",
@@ -28780,8 +28780,8 @@ const GAMES = [
       {
         "id": "d1064",
         "name": "園田",
-        "text": "同じ馬鹿だったのに。",
-        "jump": "d221b"
+        "text": "同じ馬鹿だ",
+        "jump": "d1471"
       },
       {
         "id": "d1065",
@@ -28806,16 +28806,16 @@ const GAMES = [
       {
         "id": "d1068",
         "name": "白鳥",
-        "text": "後悔していましたよ。",
-        "jump": "d358"
+        "text": "後悔して",
+        "jump": "d1472"
       },
       {
         "id": "d1069",
         "name": "優奈",
-        "text": "捨てられてしまいます",
+        "text": "捨てられて",
         "face": "serious",
         "char": true,
-        "jump": "d57"
+        "jump": "d1473"
       },
       {
         "id": "d1070",
@@ -29036,8 +29036,8 @@ const GAMES = [
       {
         "id": "d1102",
         "name": "園田",
-        "text": "気になっていたんだ、",
-        "jump": "d875"
+        "text": "気になっていた",
+        "jump": "d1474"
       },
       {
         "id": "d1103",
@@ -31534,6 +31534,60 @@ const GAMES = [
         "face": "serious",
         "char": true,
         "jump": "d375"
+      },
+      {
+        "id": "d1467",
+        "name": "優奈",
+        "text": "委ねるなんて",
+        "face": "sad",
+        "char": true,
+        "jump": "d65"
+      },
+      {
+        "id": "d1468",
+        "name": "優奈",
+        "text": "ですから",
+        "face": "smile",
+        "char": true,
+        "jump": "d90"
+      },
+      {
+        "id": "d1469",
+        "name": "悠太",
+        "text": "ないんです",
+        "jump": "d44"
+      },
+      {
+        "id": "d1470",
+        "name": "悠太",
+        "text": "んですか。",
+        "jump": "d334"
+      },
+      {
+        "id": "d1471",
+        "name": "園田",
+        "text": "ったのに。",
+        "jump": "d221b"
+      },
+      {
+        "id": "d1472",
+        "name": "白鳥",
+        "text": "いましたよ。",
+        "jump": "d358"
+      },
+      {
+        "id": "d1473",
+        "name": "優奈",
+        "text": "しまいます",
+        "face": "serious",
+        "char": true,
+        "jump": "d57"
+      },
+      {
+        "id": "d1474",
+        "name": "園田",
+        "text": "んだ、",
+        "jump": "d875"
       }
     ]
   },
