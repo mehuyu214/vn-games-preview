@@ -7912,9 +7912,9 @@ const GAMES = [
       {
         "id": "b350",
         "name": "美咲",
-        "text": "台帳も、手紙も、全部",
+        "text": "台帳も、",
         "face": "sad",
-        "jump": "b208"
+        "jump": "b1385"
       },
       {
         "id": "b351",
@@ -7925,10 +7925,10 @@ const GAMES = [
       {
         "id": "b352",
         "name": "美咲",
-        "text": "ずっと預かってた傘を",
+        "text": "ずっと",
         "face": "serious",
         "char": true,
-        "jump": "b212"
+        "jump": "b1386"
       },
       {
         "id": "b353",
@@ -8099,10 +8099,10 @@ const GAMES = [
       {
         "id": "b379",
         "name": "美咲",
-        "text": "五年分なんて、重くて",
+        "text": "五年分なんて",
         "face": "surprise",
         "char": true,
-        "jump": "b193"
+        "jump": "b1387"
       },
       {
         "id": "b380",
@@ -8120,8 +8120,8 @@ const GAMES = [
       {
         "id": "b382",
         "name": "相沢",
-        "text": "口癖みたいに、何度も",
-        "jump": "b229"
+        "text": "口癖みたい",
+        "jump": "b1388"
       },
       {
         "id": "b383",
@@ -8155,8 +8155,8 @@ const GAMES = [
       {
         "id": "b387",
         "name": "悠太",
-        "text": "夜勤のたびに、ずっと",
-        "jump": "b264"
+        "text": "夜勤のたびに",
+        "jump": "b1389"
       },
       {
         "id": "b388",
@@ -8277,8 +8277,8 @@ const GAMES = [
       {
         "id": "b406",
         "name": "藤井",
-        "text": "忘れられない言い方で",
-        "jump": "b100"
+        "text": "忘れられない",
+        "jump": "b1390"
       },
       {
         "id": "b407",
@@ -8296,8 +8296,8 @@ const GAMES = [
       {
         "id": "b409",
         "name": "悠太",
-        "text": "日付と天気で追えば、",
-        "jump": "b782"
+        "text": "日付と天気で",
+        "jump": "b1391"
       },
       {
         "id": "b410",
@@ -8427,8 +8427,8 @@ const GAMES = [
       {
         "id": "b429",
         "name": "藤井",
-        "text": "空港まで、一直線でね",
-        "jump": "b205"
+        "text": "空港まで",
+        "jump": "b1392"
       },
       {
         "id": "b430",
@@ -14630,6 +14630,59 @@ const GAMES = [
         "name": "悠太",
         "text": "みたいに",
         "jump": "b177"
+      },
+      {
+        "id": "b1385",
+        "name": "美咲",
+        "text": "手紙も、全部",
+        "face": "sad",
+        "jump": "b208"
+      },
+      {
+        "id": "b1386",
+        "name": "美咲",
+        "text": "預かってた傘を",
+        "face": "serious",
+        "char": true,
+        "jump": "b212"
+      },
+      {
+        "id": "b1387",
+        "name": "美咲",
+        "text": "、重くて",
+        "face": "surprise",
+        "char": true,
+        "jump": "b193"
+      },
+      {
+        "id": "b1388",
+        "name": "相沢",
+        "text": "に、何度も",
+        "jump": "b229"
+      },
+      {
+        "id": "b1389",
+        "name": "悠太",
+        "text": "、ずっと",
+        "jump": "b264"
+      },
+      {
+        "id": "b1390",
+        "name": "藤井",
+        "text": "言い方で",
+        "jump": "b100"
+      },
+      {
+        "id": "b1391",
+        "name": "悠太",
+        "text": "追えば、",
+        "jump": "b782"
+      },
+      {
+        "id": "b1392",
+        "name": "藤井",
+        "text": "、一直線でね",
+        "jump": "b205"
       }
     ]
   },
