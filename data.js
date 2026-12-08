@@ -26128,11 +26128,11 @@ const GAMES = [
       {
         "id": "d678",
         "name": "優奈",
-        "text": "好き……大好きです。",
+        "text": "好き……",
         "face": "ecstasy",
         "char": true,
         "r18": true,
-        "jump": "d514"
+        "jump": "d1427"
       },
       {
         "id": "d679",
@@ -26333,8 +26333,8 @@ const GAMES = [
       {
         "id": "d708",
         "name": "園田",
-        "text": "若い人は、偉いねえ。",
-        "jump": "d489"
+        "text": "若い人は、",
+        "jump": "d1428"
       },
       {
         "id": "d709",
@@ -26361,10 +26361,10 @@ const GAMES = [
       {
         "id": "d712",
         "name": "優奈",
-        "text": "今のは『帰さないで』",
+        "text": "今のは『",
         "face": "love",
         "char": true,
-        "jump": "d931"
+        "jump": "d1429"
       },
       {
         "id": "d713",
@@ -26477,8 +26477,8 @@ const GAMES = [
       {
         "id": "d729",
         "name": "悠太",
-        "text": "もう気づいてる顔だ）",
-        "jump": "d185c"
+        "text": "もう気づいてる",
+        "jump": "d1430"
       },
       {
         "id": "d730",
@@ -26524,8 +26524,8 @@ const GAMES = [
       {
         "id": "d736",
         "name": "悠太",
-        "text": "彼女はそっと閉じた。",
-        "jump": "d478"
+        "text": "彼女はそっと",
+        "jump": "d1431"
       },
       {
         "id": "d737",
@@ -26552,8 +26552,8 @@ const GAMES = [
       {
         "id": "d740",
         "name": "榊",
-        "text": "何度も、同じ言葉で。",
-        "jump": "d184b"
+        "text": "何度も、",
+        "jump": "d1432"
       },
       {
         "id": "d741",
@@ -26610,8 +26610,8 @@ const GAMES = [
       {
         "id": "d748",
         "name": "悠太",
-        "text": "無理に聞きはしません",
-        "jump": "d35"
+        "text": "無理に聞き",
+        "jump": "d1433"
       },
       {
         "id": "d749",
@@ -26644,8 +26644,8 @@ const GAMES = [
       {
         "id": "d753",
         "name": "悠太",
-        "text": "何度も手入れされてる",
-        "jump": "d48"
+        "text": "何度も手入れ",
+        "jump": "d1434"
       },
       {
         "id": "d754",
@@ -31255,6 +31255,59 @@ const GAMES = [
         "face": "serious",
         "char": true,
         "jump": "d410"
+      },
+      {
+        "id": "d1427",
+        "name": "優奈",
+        "text": "大好きです。",
+        "face": "ecstasy",
+        "char": true,
+        "r18": true,
+        "jump": "d514"
+      },
+      {
+        "id": "d1428",
+        "name": "園田",
+        "text": "偉いねえ。",
+        "jump": "d489"
+      },
+      {
+        "id": "d1429",
+        "name": "優奈",
+        "text": "帰さないで』",
+        "face": "love",
+        "char": true,
+        "jump": "d931"
+      },
+      {
+        "id": "d1430",
+        "name": "悠太",
+        "text": "顔だ）",
+        "jump": "d185c"
+      },
+      {
+        "id": "d1431",
+        "name": "悠太",
+        "text": "閉じた。",
+        "jump": "d478"
+      },
+      {
+        "id": "d1432",
+        "name": "榊",
+        "text": "同じ言葉で。",
+        "jump": "d184b"
+      },
+      {
+        "id": "d1433",
+        "name": "悠太",
+        "text": "はしません",
+        "jump": "d35"
+      },
+      {
+        "id": "d1434",
+        "name": "悠太",
+        "text": "されてる",
+        "jump": "d48"
       }
     ]
   },
