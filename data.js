@@ -696,8 +696,8 @@ const GAMES = [
       {
         "id": "a101",
         "name": "悠太",
-        "text": "（……目がいい、か。",
-        "jump": "a399"
+        "text": "（……目が",
+        "jump": "a749"
       },
       {
         "id": "a102",
@@ -718,7 +718,8 @@ const GAMES = [
         "name": "さくら",
         "face": "sad",
         "char": true,
-        "text": "個展、中止になったの"
+        "text": "個展、中止",
+        "jump": "a750"
       },
       {
         "id": "a105",
@@ -982,7 +983,8 @@ const GAMES = [
       {
         "id": "a139",
         "name": "悠太",
-        "text": "藤堂が探してたやつか"
+        "text": "藤堂が探して",
+        "jump": "a751"
       },
       {
         "id": "a140",
@@ -1025,8 +1027,8 @@ const GAMES = [
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "公園で、星を撮るの。",
-        "jump": "a509"
+        "text": "公園で、星",
+        "jump": "a752"
       },
       {
         "id": "a146",
@@ -1053,7 +1055,8 @@ const GAMES = [
       {
         "id": "a149",
         "name": "悠太",
-        "text": "珍しいな。自分からか"
+        "text": "珍しいな。",
+        "jump": "a753"
       },
       {
         "id": "a150",
@@ -1080,7 +1083,8 @@ const GAMES = [
       {
         "id": "a153",
         "name": "悠太",
-        "text": "最初のコマの人……？"
+        "text": "最初のコマ",
+        "jump": "a754"
       },
       {
         "id": "a154",
@@ -1115,7 +1119,8 @@ const GAMES = [
         "name": "さくら",
         "face": "smile",
         "char": true,
-        "text": "……うん。偶然、だよ"
+        "text": "……うん。",
+        "jump": "a755"
       },
       {
         "id": "a159",
@@ -1142,8 +1147,8 @@ const GAMES = [
       {
         "id": "a162",
         "name": "藤堂",
-        "text": "おはようございます。",
-        "jump": "a513"
+        "text": "おはよう",
+        "jump": "a756"
       },
       {
         "id": "a163",
@@ -5241,6 +5246,60 @@ const GAMES = [
         "face": "shy",
         "char": true,
         "jump": "a97"
+      },
+      {
+        "id": "a749",
+        "name": "悠太",
+        "text": "いい、か。",
+        "jump": "a399"
+      },
+      {
+        "id": "a750",
+        "name": "さくら",
+        "text": "になったの",
+        "face": "sad",
+        "char": true,
+        "jump": "a105"
+      },
+      {
+        "id": "a751",
+        "name": "悠太",
+        "text": "たやつか",
+        "jump": "a140"
+      },
+      {
+        "id": "a752",
+        "name": "さくら",
+        "text": "を撮るの。",
+        "face": "smile",
+        "char": true,
+        "jump": "a509"
+      },
+      {
+        "id": "a753",
+        "name": "悠太",
+        "text": "自分からか",
+        "jump": "a150"
+      },
+      {
+        "id": "a754",
+        "name": "悠太",
+        "text": "の人……？",
+        "jump": "a154"
+      },
+      {
+        "id": "a755",
+        "name": "さくら",
+        "text": "偶然、だよ",
+        "face": "smile",
+        "char": true,
+        "jump": "a159"
+      },
+      {
+        "id": "a756",
+        "name": "藤堂",
+        "text": "ございます。",
+        "jump": "a513"
       }
     ]
   },
