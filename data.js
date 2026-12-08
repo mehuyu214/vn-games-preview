@@ -68,7 +68,8 @@ const GAMES = [
         "name": "さくら",
         "face": "wink",
         "char": true,
-        "text": "ふふ。現像みたいだね"
+        "text": "ふふ。現像",
+        "jump": "a741"
       },
       {
         "id": "a09",
@@ -111,7 +112,8 @@ const GAMES = [
       {
         "id": "a14",
         "name": "店主",
-        "text": "おう、さくら。客か？"
+        "text": "おう、さくら",
+        "jump": "a742"
       },
       {
         "id": "a15",
@@ -290,7 +292,8 @@ const GAMES = [
       {
         "id": "a42",
         "name": "店主",
-        "text": "ああ、預かっておくよ"
+        "text": "ああ、預かっ",
+        "jump": "a743"
       },
       {
         "id": "a43",
@@ -394,8 +397,8 @@ const GAMES = [
       {
         "id": "a56",
         "name": "ミキ",
-        "text": "先輩、じっと見すぎ。",
-        "jump": "a451"
+        "text": "先輩、じっと",
+        "jump": "a744"
       },
       {
         "id": "a57",
@@ -465,7 +468,8 @@ const GAMES = [
       {
         "id": "a67",
         "name": "悠太",
-        "text": "落とさない。……重っ"
+        "text": "落とさない",
+        "jump": "a745"
       },
       {
         "id": "a68",
@@ -519,7 +523,8 @@ const GAMES = [
         "name": "さくら",
         "face": "shy",
         "char": true,
-        "text": "ミキ、からかわないの"
+        "text": "ミキ、から",
+        "jump": "a746"
       },
       {
         "id": "a76",
@@ -562,7 +567,8 @@ const GAMES = [
       {
         "id": "a82",
         "name": "悠太",
-        "text": "両方、撮り直せばいい"
+        "text": "両方、撮り",
+        "jump": "a747"
       },
       {
         "id": "a83",
@@ -656,7 +662,8 @@ const GAMES = [
         "name": "さくら",
         "face": "shy",
         "char": true,
-        "text": "ミキには敵わないなあ"
+        "text": "ミキには敵",
+        "jump": "a748"
       },
       {
         "id": "a97",
@@ -5180,6 +5187,60 @@ const GAMES = [
         "name": "ミキ",
         "text": "言ってくる！",
         "jump": "a111"
+      },
+      {
+        "id": "a741",
+        "name": "さくら",
+        "text": "みたいだね",
+        "face": "wink",
+        "char": true,
+        "jump": "a09"
+      },
+      {
+        "id": "a742",
+        "name": "店主",
+        "text": "。客か？",
+        "jump": "a15"
+      },
+      {
+        "id": "a743",
+        "name": "店主",
+        "text": "ておくよ",
+        "jump": "a43"
+      },
+      {
+        "id": "a744",
+        "name": "ミキ",
+        "text": "見すぎ。",
+        "jump": "a451"
+      },
+      {
+        "id": "a745",
+        "name": "悠太",
+        "text": "。……重っ",
+        "jump": "a68"
+      },
+      {
+        "id": "a746",
+        "name": "さくら",
+        "text": "かわないの",
+        "face": "shy",
+        "char": true,
+        "jump": "a76"
+      },
+      {
+        "id": "a747",
+        "name": "悠太",
+        "text": "直せばいい",
+        "jump": "a83"
+      },
+      {
+        "id": "a748",
+        "name": "さくら",
+        "text": "わないなあ",
+        "face": "shy",
+        "char": true,
+        "jump": "a97"
       }
     ]
   },
