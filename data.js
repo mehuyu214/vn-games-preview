@@ -3313,10 +3313,10 @@ const GAMES = [
       {
         "id": "a469",
         "name": "さくら",
-        "text": "フィルムみたいだね。",
+        "text": "フィルム",
         "face": "laugh",
         "char": true,
-        "jump": "a330"
+        "jump": "a789"
       },
       {
         "id": "a470",
@@ -3541,8 +3541,8 @@ const GAMES = [
       {
         "id": "a502",
         "name": "ミキ",
-        "text": "桜の下で二人、撮影ね",
-        "jump": "a96"
+        "text": "桜の下で",
+        "jump": "a790"
       },
       {
         "id": "a503",
@@ -3579,10 +3579,10 @@ const GAMES = [
       {
         "id": "a508",
         "name": "さくら",
-        "text": "明日の夜、空いてる？",
+        "text": "明日の夜、",
         "face": "smile",
         "char": true,
-        "jump": "a145"
+        "jump": "a791"
       },
       {
         "id": "a509",
@@ -3845,10 +3845,10 @@ const GAMES = [
       {
         "id": "a544",
         "name": "さくら",
-        "text": "まだ言えない。ごめん",
+        "text": "まだ言えない。",
         "face": "serious",
         "char": true,
-        "jump": "a144"
+        "jump": "a792"
       },
       {
         "id": "a545",
@@ -3873,10 +3873,10 @@ const GAMES = [
       {
         "id": "a548",
         "name": "さくら",
-        "text": "あかり、って読むの。",
+        "text": "あかり、",
         "face": "smile",
         "char": true,
-        "jump": "a299"
+        "jump": "a793"
       },
       {
         "id": "a549",
@@ -5525,6 +5525,44 @@ const GAMES = [
         "name": "悠太",
         "text": "確かめよう",
         "jump": "a211"
+      },
+      {
+        "id": "a789",
+        "name": "さくら",
+        "text": "みたいだね。",
+        "face": "laugh",
+        "char": true,
+        "jump": "a330"
+      },
+      {
+        "id": "a790",
+        "name": "ミキ",
+        "text": "二人、撮影ね",
+        "jump": "a96"
+      },
+      {
+        "id": "a791",
+        "name": "さくら",
+        "text": "空いてる？",
+        "face": "smile",
+        "char": true,
+        "jump": "a145"
+      },
+      {
+        "id": "a792",
+        "name": "さくら",
+        "text": "ごめん",
+        "face": "serious",
+        "char": true,
+        "jump": "a144"
+      },
+      {
+        "id": "a793",
+        "name": "さくら",
+        "text": "って読むの。",
+        "face": "smile",
+        "char": true,
+        "jump": "a299"
       }
     ]
   },
@@ -5625,8 +5663,8 @@ const GAMES = [
       {
         "id": "b13",
         "name": "店長",
-        "text": "おっと、これは失敬。",
-        "jump": "b594"
+        "text": "おっと、",
+        "jump": "b1350"
       },
       {
         "id": "b14",
@@ -5791,8 +5829,8 @@ const GAMES = [
       {
         "id": "b38",
         "name": "悠太",
-        "text": "それ……ビニール傘、",
-        "jump": "b973"
+        "text": "それ……",
+        "jump": "b1351"
       },
       {
         "id": "b39",
@@ -5816,8 +5854,8 @@ const GAMES = [
       {
         "id": "b42",
         "name": "相沢",
-        "text": "彼女は……この店に、",
-        "jump": "b835"
+        "text": "彼女は……",
+        "jump": "b1352"
       },
       {
         "id": "b43",
@@ -14366,6 +14404,24 @@ const GAMES = [
         "face": "serious",
         "char": true,
         "jump": "b466"
+      },
+      {
+        "id": "b1350",
+        "name": "店長",
+        "text": "これは失敬。",
+        "jump": "b594"
+      },
+      {
+        "id": "b1351",
+        "name": "悠太",
+        "text": "ビニール傘、",
+        "jump": "b973"
+      },
+      {
+        "id": "b1352",
+        "name": "相沢",
+        "text": "この店に、",
+        "jump": "b835"
       }
     ]
   },
