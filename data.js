@@ -26986,10 +26986,10 @@ const GAMES = [
       {
         "id": "d804",
         "name": "優奈",
-        "text": "続きをお願いします。",
+        "text": "続きを",
         "face": "smile",
         "char": true,
-        "jump": "d462"
+        "jump": "d1443"
       },
       {
         "id": "d805",
@@ -27016,8 +27016,8 @@ const GAMES = [
       {
         "id": "d808",
         "name": "園田",
-        "text": "本と話してるのにね。",
-        "jump": "d400"
+        "text": "本と話して",
+        "jump": "d1444"
       },
       {
         "id": "d809",
@@ -27028,8 +27028,8 @@ const GAMES = [
       {
         "id": "d810",
         "name": "榊",
-        "text": "日記が出てきまして。",
-        "jump": "d481"
+        "text": "日記が出て",
+        "jump": "d1445"
       },
       {
         "id": "d811",
@@ -27184,10 +27184,10 @@ const GAMES = [
       {
         "id": "d833",
         "name": "優奈",
-        "text": "わたしで終わらせます",
+        "text": "わたしで",
         "face": "serious",
         "char": true,
-        "jump": "d209"
+        "jump": "d1446"
       },
       {
         "id": "d834",
@@ -27206,8 +27206,8 @@ const GAMES = [
       {
         "id": "d836",
         "name": "園田",
-        "text": "まさか、そんなことが",
-        "jump": "d219"
+        "text": "まさか、",
+        "jump": "d1447"
       },
       {
         "id": "d837",
@@ -27306,10 +27306,10 @@ const GAMES = [
       {
         "id": "d851",
         "name": "優奈",
-        "text": "直していただけです。",
+        "text": "直していた",
         "face": "shy",
         "char": true,
-        "jump": "d399"
+        "jump": "d1448"
       },
       {
         "id": "d852",
@@ -27456,8 +27456,8 @@ const GAMES = [
       {
         "id": "d872",
         "name": "園田",
-        "text": "待ち続けた席なんだ、",
-        "jump": "d1159"
+        "text": "待ち続けた",
+        "jump": "d1449"
       },
       {
         "id": "d873",
@@ -27484,8 +27484,8 @@ const GAMES = [
       {
         "id": "d876",
         "name": "悠太",
-        "text": "人の背中を押す人だ）",
-        "jump": "d158"
+        "text": "人の背中を",
+        "jump": "d1450"
       },
       {
         "id": "d877",
@@ -31362,6 +31362,60 @@ const GAMES = [
         "name": "悠太",
         "text": "終わってますね",
         "jump": "d129"
+      },
+      {
+        "id": "d1443",
+        "name": "優奈",
+        "text": "お願いします。",
+        "face": "smile",
+        "char": true,
+        "jump": "d462"
+      },
+      {
+        "id": "d1444",
+        "name": "園田",
+        "text": "るのにね。",
+        "jump": "d400"
+      },
+      {
+        "id": "d1445",
+        "name": "榊",
+        "text": "きまして。",
+        "jump": "d481"
+      },
+      {
+        "id": "d1446",
+        "name": "優奈",
+        "text": "終わらせます",
+        "face": "serious",
+        "char": true,
+        "jump": "d209"
+      },
+      {
+        "id": "d1447",
+        "name": "園田",
+        "text": "そんなことが",
+        "jump": "d219"
+      },
+      {
+        "id": "d1448",
+        "name": "優奈",
+        "text": "だけです。",
+        "face": "shy",
+        "char": true,
+        "jump": "d399"
+      },
+      {
+        "id": "d1449",
+        "name": "園田",
+        "text": "席なんだ、",
+        "jump": "d1159"
+      },
+      {
+        "id": "d1450",
+        "name": "悠太",
+        "text": "押す人だ）",
+        "jump": "d158"
       }
     ]
   },
