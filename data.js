@@ -3025,10 +3025,10 @@ const GAMES = [
       {
         "id": "a426",
         "name": "さくら",
-        "text": "焼くのも、全部だめ。",
+        "text": "焼くのも、",
         "face": "serious",
         "char": true,
-        "jump": "a314"
+        "jump": "a781"
       },
       {
         "id": "a427",
@@ -3115,10 +3115,10 @@ const GAMES = [
       {
         "id": "a439",
         "name": "さくら",
-        "text": "おじいちゃんとの約束",
+        "text": "おじいちゃん",
         "face": "smile",
         "char": true,
-        "jump": "a281"
+        "jump": "a782"
       },
       {
         "id": "a440",
@@ -3157,8 +3157,8 @@ const GAMES = [
       {
         "id": "a445",
         "name": "ミキ",
-        "text": "さくらの後輩っしょ。",
-        "jump": "a343"
+        "text": "さくらの",
+        "jump": "a783"
       },
       {
         "id": "a446",
@@ -3183,16 +3183,16 @@ const GAMES = [
       {
         "id": "a449",
         "name": "悠太",
-        "text": "今のは、嘘の顔だ）。",
-        "jump": "a309"
+        "text": "今のは、",
+        "jump": "a784"
       },
       {
         "id": "a450",
         "name": "さくら",
-        "text": "変わらないね悠太は。",
+        "text": "変わらないね",
         "face": "sad",
         "char": true,
-        "jump": "a352"
+        "jump": "a785"
       },
       {
         "id": "a451",
@@ -3203,8 +3203,8 @@ const GAMES = [
       {
         "id": "a452",
         "name": "店主",
-        "text": "一杯どうだ。自信作だ",
-        "jump": "a63"
+        "text": "一杯どうだ。",
+        "jump": "a786"
       },
       {
         "id": "a453",
@@ -3229,10 +3229,10 @@ const GAMES = [
       {
         "id": "a456",
         "name": "さくら",
-        "text": "急に、使えなくなって",
+        "text": "急に、",
         "face": "sad",
         "char": true,
-        "jump": "a107"
+        "jump": "a787"
       },
       {
         "id": "a457",
@@ -3289,8 +3289,8 @@ const GAMES = [
       {
         "id": "a465",
         "name": "悠太",
-        "text": "一枚ずつ、確かめよう",
-        "jump": "a211"
+        "text": "一枚ずつ、",
+        "jump": "a788"
       },
       {
         "id": "a466",
@@ -5469,6 +5469,62 @@ const GAMES = [
         "face": "smile",
         "char": true,
         "jump": "a326"
+      },
+      {
+        "id": "a781",
+        "name": "さくら",
+        "text": "全部だめ。",
+        "face": "serious",
+        "char": true,
+        "jump": "a314"
+      },
+      {
+        "id": "a782",
+        "name": "さくら",
+        "text": "との約束",
+        "face": "smile",
+        "char": true,
+        "jump": "a281"
+      },
+      {
+        "id": "a783",
+        "name": "ミキ",
+        "text": "後輩っしょ。",
+        "jump": "a343"
+      },
+      {
+        "id": "a784",
+        "name": "悠太",
+        "text": "嘘の顔だ）。",
+        "jump": "a309"
+      },
+      {
+        "id": "a785",
+        "name": "さくら",
+        "text": "悠太は。",
+        "face": "sad",
+        "char": true,
+        "jump": "a352"
+      },
+      {
+        "id": "a786",
+        "name": "店主",
+        "text": "自信作だ",
+        "jump": "a63"
+      },
+      {
+        "id": "a787",
+        "name": "さくら",
+        "text": "使えなくなって",
+        "face": "sad",
+        "char": true,
+        "jump": "a107"
+      },
+      {
+        "id": "a788",
+        "name": "悠太",
+        "text": "確かめよう",
+        "jump": "a211"
       }
     ]
   },
