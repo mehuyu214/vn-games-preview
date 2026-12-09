@@ -20145,10 +20145,10 @@ const GAMES = [
       {
         "id": "c705",
         "name": "凛",
-        "text": "こんな時間に、一体。",
+        "text": "こんな時間",
         "face": "surprise",
         "char": true,
-        "jump": "c116"
+        "jump": "c1206"
       },
       {
         "id": "c706",
@@ -20233,8 +20233,8 @@ const GAMES = [
       {
         "id": "c718",
         "name": "小野寺",
-        "text": "私も今夜は残ります、",
-        "jump": "c310"
+        "text": "私も今夜は",
+        "jump": "c1207"
       },
       {
         "id": "c719",
@@ -20312,8 +20312,8 @@ const GAMES = [
       {
         "id": "c729",
         "name": "真壁",
-        "text": "彼女は大事な人材だ。",
-        "jump": "c98"
+        "text": "彼女は大事",
+        "jump": "c1208"
       },
       {
         "id": "c730",
@@ -20463,10 +20463,10 @@ const GAMES = [
       {
         "id": "c751",
         "name": "凛",
-        "text": "何かご用でしょうか、",
+        "text": "何かご用で",
         "face": "serious",
         "char": true,
-        "jump": "c358"
+        "jump": "c1209"
       },
       {
         "id": "c752",
@@ -23589,6 +23589,34 @@ const GAMES = [
         "face": "sad",
         "char": true,
         "jump": "c509"
+      },
+      {
+        "id": "c1206",
+        "name": "凛",
+        "text": "に、一体。",
+        "face": "surprise",
+        "char": true,
+        "jump": "c116"
+      },
+      {
+        "id": "c1207",
+        "name": "小野寺",
+        "text": "残ります、",
+        "jump": "c310"
+      },
+      {
+        "id": "c1208",
+        "name": "真壁",
+        "text": "な人材だ。",
+        "jump": "c98"
+      },
+      {
+        "id": "c1209",
+        "name": "凛",
+        "text": "しょうか、",
+        "face": "serious",
+        "char": true,
+        "jump": "c358"
       }
     ]
   },
