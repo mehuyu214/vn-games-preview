@@ -34157,8 +34157,8 @@ const GAMES = [
       {
         "id": "e66",
         "name": "悠太",
-        "text": "最終確認って、いった",
-        "jump": "e328"
+        "text": "最終確認っ",
+        "jump": "e729"
       },
       {
         "id": "e67",
@@ -34193,10 +34193,10 @@ const GAMES = [
       {
         "id": "e72",
         "name": "セレナ",
-        "text": "分かっておりますわ。",
+        "text": "分かって",
         "face": "serious",
         "char": true,
-        "jump": "e466"
+        "jump": "e730"
       },
       {
         "id": "e73",
@@ -34236,8 +34236,8 @@ const GAMES = [
       {
         "id": "e78",
         "name": "悠太",
-        "text": "人は、つくんですか。",
-        "jump": "e507"
+        "text": "人は、",
+        "jump": "e731"
       },
       {
         "id": "e79",
@@ -34345,18 +34345,18 @@ const GAMES = [
       {
         "id": "e94",
         "name": "セレナ",
-        "text": "あら、失言ですわね。",
+        "text": "あら、",
         "face": "laugh",
         "char": true,
-        "jump": "e357"
+        "jump": "e732"
       },
       {
         "id": "e95",
         "name": "セレナ",
-        "text": "喉から足が出るほど、",
+        "text": "喉から足が",
         "face": "confused",
         "char": true,
-        "jump": "e358"
+        "jump": "e733"
       },
       {
         "id": "e96",
@@ -34367,10 +34367,10 @@ const GAMES = [
       {
         "id": "e97",
         "name": "セレナ",
-        "text": "ふふ、覚えましたわ。",
+        "text": "ふふ、",
         "face": "laugh",
         "char": true,
-        "jump": "e418"
+        "jump": "e734"
       },
       {
         "id": "e98",
@@ -34389,8 +34389,8 @@ const GAMES = [
       {
         "id": "e100",
         "name": "アラン",
-        "text": "やあ、家庭教師くん。",
-        "jump": "e469"
+        "text": "やあ、",
+        "jump": "e735"
       },
       {
         "id": "e101",
@@ -34449,10 +34449,10 @@ const GAMES = [
       {
         "id": "e109",
         "name": "セレナ",
-        "text": "お願いがありますの。",
+        "text": "お願いが",
         "face": "serious",
         "char": true,
-        "jump": "e335"
+        "jump": "e736"
       },
       {
         "id": "e110",
@@ -38702,6 +38702,64 @@ const GAMES = [
         "name": "ベルタ",
         "text": "は嘘です。",
         "jump": "e407"
+      },
+      {
+        "id": "e729",
+        "name": "悠太",
+        "text": "て、いった",
+        "jump": "e328"
+      },
+      {
+        "id": "e730",
+        "name": "セレナ",
+        "text": "おりますわ。",
+        "face": "serious",
+        "char": true,
+        "jump": "e466"
+      },
+      {
+        "id": "e731",
+        "name": "悠太",
+        "text": "つくんですか。",
+        "jump": "e507"
+      },
+      {
+        "id": "e732",
+        "name": "セレナ",
+        "text": "失言ですわね。",
+        "face": "laugh",
+        "char": true,
+        "jump": "e357"
+      },
+      {
+        "id": "e733",
+        "name": "セレナ",
+        "text": "出るほど、",
+        "face": "confused",
+        "char": true,
+        "jump": "e358"
+      },
+      {
+        "id": "e734",
+        "name": "セレナ",
+        "text": "覚えましたわ。",
+        "face": "laugh",
+        "char": true,
+        "jump": "e418"
+      },
+      {
+        "id": "e735",
+        "name": "アラン",
+        "text": "家庭教師くん。",
+        "jump": "e469"
+      },
+      {
+        "id": "e736",
+        "name": "セレナ",
+        "text": "ありますの。",
+        "face": "serious",
+        "char": true,
+        "jump": "e335"
       }
     ]
   }
