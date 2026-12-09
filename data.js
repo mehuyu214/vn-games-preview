@@ -18326,8 +18326,8 @@ const GAMES = [
       {
         "id": "c438",
         "name": "悠太",
-        "text": "アクセスログも、証拠",
-        "jump": "c590"
+        "text": "アクセスログも、",
+        "jump": "c1158"
       },
       {
         "id": "c439",
@@ -18374,20 +18374,20 @@ const GAMES = [
       {
         "id": "c445",
         "name": "高峰",
-        "text": "ははは、忘れてたよ。",
-        "jump": "c69"
+        "text": "ははは、",
+        "jump": "c1159"
       },
       {
         "id": "c446",
         "name": "悠太",
-        "text": "知ってるんでしょう、",
-        "jump": "c709"
+        "text": "知ってる",
+        "jump": "c1160"
       },
       {
         "id": "c447",
         "name": "悠太",
-        "text": "、今のも寸分違わず。",
-        "jump": "c107"
+        "text": "、今のも",
+        "jump": "c1161"
       },
       {
         "id": "c448",
@@ -18404,10 +18404,10 @@ const GAMES = [
       {
         "id": "c450",
         "name": "凛",
-        "text": "誤差なく起こしてね、",
+        "text": "誤差なく",
         "face": "sleepy",
         "char": true,
-        "jump": "c649"
+        "jump": "c1162"
       },
       {
         "id": "c451",
@@ -18426,10 +18426,10 @@ const GAMES = [
       {
         "id": "c453",
         "name": "凛",
-        "text": "……あなた、怖い子ね",
+        "text": "……あなた",
         "face": "surprise",
         "char": true,
-        "jump": "c573"
+        "jump": "c1163"
       },
       {
         "id": "c454",
@@ -18440,10 +18440,10 @@ const GAMES = [
       {
         "id": "c455",
         "name": "凛",
-        "text": "十分、戦えるはずよ。",
+        "text": "十分、",
         "face": "serious",
         "char": true,
-        "jump": "c154"
+        "jump": "c1164"
       },
       {
         "id": "c456",
@@ -18472,8 +18472,8 @@ const GAMES = [
       {
         "id": "c460",
         "name": "真壁",
-        "text": "文句のつけようがない",
-        "jump": "c711"
+        "text": "文句の",
+        "jump": "c1165"
       },
       {
         "id": "c461",
@@ -23253,6 +23253,60 @@ const GAMES = [
         "name": "悠太",
         "text": "二人で",
         "jump": "c670"
+      },
+      {
+        "id": "c1158",
+        "name": "悠太",
+        "text": "証拠",
+        "jump": "c590"
+      },
+      {
+        "id": "c1159",
+        "name": "高峰",
+        "text": "忘れてたよ。",
+        "jump": "c69"
+      },
+      {
+        "id": "c1160",
+        "name": "悠太",
+        "text": "んでしょう、",
+        "jump": "c709"
+      },
+      {
+        "id": "c1161",
+        "name": "悠太",
+        "text": "寸分違わず。",
+        "jump": "c107"
+      },
+      {
+        "id": "c1162",
+        "name": "凛",
+        "text": "起こしてね、",
+        "face": "sleepy",
+        "char": true,
+        "jump": "c649"
+      },
+      {
+        "id": "c1163",
+        "name": "凛",
+        "text": "、怖い子ね",
+        "face": "surprise",
+        "char": true,
+        "jump": "c573"
+      },
+      {
+        "id": "c1164",
+        "name": "凛",
+        "text": "戦えるはずよ。",
+        "face": "serious",
+        "char": true,
+        "jump": "c154"
+      },
+      {
+        "id": "c1165",
+        "name": "真壁",
+        "text": "つけようがない",
+        "jump": "c711"
       }
     ]
   },
