@@ -15572,8 +15572,8 @@ const GAMES = [
       {
         "id": "c42",
         "name": "悠太",
-        "text": "（守るために嘘をつく",
-        "jump": "c680"
+        "text": "（守るために",
+        "jump": "c1094"
       },
       {
         "id": "c43",
@@ -15591,8 +15591,8 @@ const GAMES = [
         "name": "凛",
         "face": "smile",
         "char": true,
-        "text": "小野寺、あなたはもう",
-        "jump": "c714"
+        "text": "小野寺、",
+        "jump": "c1095"
       },
       {
         "id": "c46",
@@ -15610,8 +15610,8 @@ const GAMES = [
       {
         "id": "c48",
         "name": "悠太",
-        "text": "正確すぎますよ。……",
-        "jump": "c353"
+        "text": "正確すぎ",
+        "jump": "c1096"
       },
       {
         "id": "c49",
@@ -15643,8 +15643,8 @@ const GAMES = [
         "name": "凛",
         "face": "surprise",
         "char": true,
-        "text": "悠太、これは共犯よ。",
-        "jump": "c354"
+        "text": "悠太、",
+        "jump": "c1097"
       },
       {
         "id": "c52",
@@ -15731,8 +15731,8 @@ const GAMES = [
         "name": "凛",
         "face": "smile",
         "char": true,
-        "text": "教授、お帰りなさい。",
-        "jump": "c355"
+        "text": "教授、",
+        "jump": "c1098"
       },
       {
         "id": "c65",
@@ -15826,8 +15826,8 @@ const GAMES = [
       {
         "id": "c79",
         "name": "小野寺",
-        "text": "せ、先輩！　お弁当、",
-        "jump": "c329"
+        "text": "せ、先輩！",
+        "jump": "c1099"
       },
       {
         "id": "c80",
@@ -15845,8 +15845,8 @@ const GAMES = [
       {
         "id": "c82",
         "name": "真壁",
-        "text": "失礼するよ。高峰研、",
-        "jump": "c357"
+        "text": "失礼するよ。",
+        "jump": "c1100"
       },
       {
         "id": "c83",
@@ -15865,8 +15865,8 @@ const GAMES = [
       {
         "id": "c85",
         "name": "小野寺",
-        "text": "な、生データ……提、",
-        "jump": "c621"
+        "text": "な、生データ",
+        "jump": "c1101"
       },
       {
         "id": "c86",
@@ -22807,6 +22807,60 @@ const GAMES = [
         "name": "悠太",
         "text": "、あの人は",
         "jump": "c655"
+      },
+      {
+        "id": "c1094",
+        "name": "悠太",
+        "text": "嘘をつく",
+        "jump": "c680"
+      },
+      {
+        "id": "c1095",
+        "name": "凛",
+        "text": "あなたはもう",
+        "face": "smile",
+        "char": true,
+        "jump": "c714"
+      },
+      {
+        "id": "c1096",
+        "name": "悠太",
+        "text": "ますよ。……",
+        "jump": "c353"
+      },
+      {
+        "id": "c1097",
+        "name": "凛",
+        "text": "これは共犯よ。",
+        "face": "surprise",
+        "char": true,
+        "jump": "c354"
+      },
+      {
+        "id": "c1098",
+        "name": "凛",
+        "text": "お帰りなさい。",
+        "face": "smile",
+        "char": true,
+        "jump": "c355"
+      },
+      {
+        "id": "c1099",
+        "name": "小野寺",
+        "text": "　お弁当、",
+        "jump": "c329"
+      },
+      {
+        "id": "c1100",
+        "name": "真壁",
+        "text": "高峰研、",
+        "jump": "c357"
+      },
+      {
+        "id": "c1101",
+        "name": "小野寺",
+        "text": "……提、",
+        "jump": "c621"
       }
     ]
   },
