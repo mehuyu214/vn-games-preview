@@ -16438,8 +16438,8 @@ const GAMES = [
       {
         "id": "c166",
         "name": "悠太",
-        "text": "（今はまだ言えない。",
-        "jump": "c809"
+        "text": "（今はまだ",
+        "jump": "c1110"
       },
       {
         "id": "c167",
@@ -16451,8 +16451,8 @@ const GAMES = [
         "name": "凛",
         "face": "serious",
         "char": true,
-        "text": "提出まであと31分。",
-        "jump": "c373"
+        "text": "提出まであと",
+        "jump": "c1111"
       },
       {
         "id": "c169",
@@ -16498,8 +16498,8 @@ const GAMES = [
       {
         "id": "c175",
         "name": "小野寺",
-        "text": "せ、先輩、すごい……",
-        "jump": "c601"
+        "text": "せ、先輩、",
+        "jump": "c1112"
       },
       {
         "id": "c176",
@@ -16544,8 +16544,8 @@ const GAMES = [
         "name": "凛",
         "face": "angry",
         "char": true,
-        "text": "小野寺、やめなさい。",
-        "jump": "c336"
+        "text": "小野寺、",
+        "jump": "c1113"
       },
       {
         "id": "c183",
@@ -16596,16 +16596,16 @@ const GAMES = [
       {
         "id": "c190",
         "name": "高峰",
-        "text": "凛くん、小野寺くん。",
-        "jump": "c720"
+        "text": "凛くん、",
+        "jump": "c1114"
       },
       {
         "id": "c191",
         "name": "凛",
         "face": "surprise",
         "char": true,
-        "text": "教授……もしかして、",
-        "jump": "c377"
+        "text": "教授……",
+        "jump": "c1115"
       },
       {
         "id": "c192",
@@ -16679,8 +16679,8 @@ const GAMES = [
       {
         "id": "c201",
         "name": "高峰",
-        "text": "うん。いい研究室だよ",
-        "jump": "c722"
+        "text": "うん。",
+        "jump": "c1116"
       },
       {
         "id": "c202",
@@ -16770,8 +16770,8 @@ const GAMES = [
       {
         "id": "c215",
         "name": "小野寺",
-        "text": "き、緊張でお腹が……",
-        "jump": "c302"
+        "text": "き、緊張で",
+        "jump": "c1117"
       },
       {
         "id": "c216",
@@ -22917,6 +22917,60 @@ const GAMES = [
         "face": "serious",
         "char": true,
         "jump": "c370"
+      },
+      {
+        "id": "c1110",
+        "name": "悠太",
+        "text": "言えない。",
+        "jump": "c809"
+      },
+      {
+        "id": "c1111",
+        "name": "凛",
+        "text": "31分。",
+        "face": "serious",
+        "char": true,
+        "jump": "c373"
+      },
+      {
+        "id": "c1112",
+        "name": "小野寺",
+        "text": "すごい……",
+        "jump": "c601"
+      },
+      {
+        "id": "c1113",
+        "name": "凛",
+        "text": "やめなさい。",
+        "face": "angry",
+        "char": true,
+        "jump": "c336"
+      },
+      {
+        "id": "c1114",
+        "name": "高峰",
+        "text": "小野寺くん。",
+        "jump": "c720"
+      },
+      {
+        "id": "c1115",
+        "name": "凛",
+        "text": "もしかして、",
+        "face": "surprise",
+        "char": true,
+        "jump": "c377"
+      },
+      {
+        "id": "c1116",
+        "name": "高峰",
+        "text": "いい研究室だよ",
+        "jump": "c722"
+      },
+      {
+        "id": "c1117",
+        "name": "小野寺",
+        "text": "お腹が……",
+        "jump": "c302"
       }
     ]
   },
