@@ -15877,8 +15877,8 @@ const GAMES = [
       {
         "id": "c87",
         "name": "真壁",
-        "text": "楽しみにしているよ。",
-        "jump": "c360"
+        "text": "楽しみにして",
+        "jump": "c1102"
       },
       {
         "id": "c88",
@@ -15927,8 +15927,8 @@ const GAMES = [
       {
         "id": "c93",
         "name": "真壁",
-        "text": "ああ、今年から厳しく",
-        "jump": "c752"
+        "text": "ああ、今",
+        "jump": "c1103"
       },
       {
         "id": "c94",
@@ -16008,14 +16008,14 @@ const GAMES = [
         "name": "凛",
         "face": "serious",
         "char": true,
-        "text": "次の検体、用意して。",
-        "jump": "c362"
+        "text": "次の検体、",
+        "jump": "c1104"
       },
       {
         "id": "c106",
         "name": "悠太",
-        "text": "はい。記録、元データ",
-        "jump": "c596"
+        "text": "はい。",
+        "jump": "c1105"
       },
       {
         "id": "c107",
@@ -16042,8 +16042,8 @@ const GAMES = [
         "name": "凛",
         "face": "surprise",
         "char": true,
-        "text": "小野寺。あなた、帰っ",
-        "jump": "c576"
+        "text": "小野寺。",
+        "jump": "c1106"
       },
       {
         "id": "c111",
@@ -16200,14 +16200,14 @@ const GAMES = [
         "name": "凛",
         "face": "laugh",
         "char": true,
-        "text": "助かるわ。……ふふ、",
-        "jump": "c577"
+        "text": "助かるわ。",
+        "jump": "c1107"
       },
       {
         "id": "c133",
         "name": "悠太",
-        "text": "（この笑顔があれば、",
-        "jump": "c598"
+        "text": "（この笑顔",
+        "jump": "c1108"
       },
       {
         "id": "c134",
@@ -16331,8 +16331,8 @@ const GAMES = [
         "name": "凛",
         "face": "serious",
         "char": true,
-        "text": "あなたは関係ないわ。",
-        "jump": "c370"
+        "text": "あなたは関係",
+        "jump": "c1109"
       },
       {
         "id": "c152",
@@ -22861,6 +22861,62 @@ const GAMES = [
         "name": "小野寺",
         "text": "……提、",
         "jump": "c621"
+      },
+      {
+        "id": "c1102",
+        "name": "真壁",
+        "text": "いるよ。",
+        "jump": "c360"
+      },
+      {
+        "id": "c1103",
+        "name": "真壁",
+        "text": "年から厳しく",
+        "jump": "c752"
+      },
+      {
+        "id": "c1104",
+        "name": "凛",
+        "text": "用意して。",
+        "face": "serious",
+        "char": true,
+        "jump": "c362"
+      },
+      {
+        "id": "c1105",
+        "name": "悠太",
+        "text": "記録、元データ",
+        "jump": "c596"
+      },
+      {
+        "id": "c1106",
+        "name": "凛",
+        "text": "あなた、帰っ",
+        "face": "surprise",
+        "char": true,
+        "jump": "c576"
+      },
+      {
+        "id": "c1107",
+        "name": "凛",
+        "text": "……ふふ、",
+        "face": "laugh",
+        "char": true,
+        "jump": "c577"
+      },
+      {
+        "id": "c1108",
+        "name": "悠太",
+        "text": "があれば、",
+        "jump": "c598"
+      },
+      {
+        "id": "c1109",
+        "name": "凛",
+        "text": "ないわ。",
+        "face": "serious",
+        "char": true,
+        "jump": "c370"
       }
     ]
   },
