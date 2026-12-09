@@ -18496,16 +18496,16 @@ const GAMES = [
       {
         "id": "c464",
         "name": "真壁",
-        "text": "文句なし、合格だよ、",
-        "jump": "c592"
+        "text": "文句なし、",
+        "jump": "c1166"
       },
       {
         "id": "c465",
         "name": "凛",
-        "text": "……でも、今のは少し",
+        "text": "……でも、",
         "face": "sad",
         "char": true,
-        "jump": "c593"
+        "jump": "c1167"
       },
       {
         "id": "c466",
@@ -18518,16 +18518,16 @@ const GAMES = [
       {
         "id": "c467",
         "name": "凛",
-        "text": "教授、行ってきます、",
+        "text": "教授、",
         "face": "smile",
         "char": true,
-        "jump": "c651"
+        "jump": "c1168"
       },
       {
         "id": "c468",
         "name": "悠太",
-        "text": "何でも言ってください",
-        "jump": "c575"
+        "text": "何でも言って",
+        "jump": "c1169"
       },
       {
         "id": "c469",
@@ -18567,9 +18567,9 @@ const GAMES = [
       {
         "id": "c474",
         "name": "悠太",
-        "text": "俺が合わせますから、",
+        "text": "俺が",
         "r18": true,
-        "jump": "c675"
+        "jump": "c1170"
       },
       {
         "id": "c475",
@@ -18600,16 +18600,16 @@ const GAMES = [
       {
         "id": "c478",
         "name": "凛",
-        "text": "それで異論は、認めな",
+        "text": "それで異論は、",
         "face": "laugh",
         "char": true,
-        "jump": "c594"
+        "jump": "c1171"
       },
       {
         "id": "c479",
         "name": "悠太",
-        "text": "これからも、ずっと）",
-        "end": true
+        "text": "これからも、",
+        "jump": "c1172"
       },
       {
         "id": "c480",
@@ -18640,8 +18640,8 @@ const GAMES = [
       {
         "id": "c484",
         "name": "悠太",
-        "text": "締切前のパニックで、",
-        "jump": "c676"
+        "text": "締切前の",
+        "jump": "c1173"
       },
       {
         "id": "c485",
@@ -23307,6 +23307,61 @@ const GAMES = [
         "name": "真壁",
         "text": "つけようがない",
         "jump": "c711"
+      },
+      {
+        "id": "c1166",
+        "name": "真壁",
+        "text": "合格だよ、",
+        "jump": "c592"
+      },
+      {
+        "id": "c1167",
+        "name": "凛",
+        "text": "今のは少し",
+        "face": "sad",
+        "char": true,
+        "jump": "c593"
+      },
+      {
+        "id": "c1168",
+        "name": "凛",
+        "text": "行ってきます、",
+        "face": "smile",
+        "char": true,
+        "jump": "c651"
+      },
+      {
+        "id": "c1169",
+        "name": "悠太",
+        "text": "ください",
+        "jump": "c575"
+      },
+      {
+        "id": "c1170",
+        "name": "悠太",
+        "text": "合わせますから、",
+        "r18": true,
+        "jump": "c675"
+      },
+      {
+        "id": "c1171",
+        "name": "凛",
+        "text": "認めな",
+        "face": "laugh",
+        "char": true,
+        "jump": "c594"
+      },
+      {
+        "id": "c1172",
+        "name": "悠太",
+        "text": "ずっと）",
+        "end": true
+      },
+      {
+        "id": "c1173",
+        "name": "悠太",
+        "text": "パニックで、",
+        "jump": "c676"
       }
     ]
   },
