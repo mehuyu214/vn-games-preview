@@ -1886,7 +1886,8 @@ const GAMES = [
         "id": "a264",
         "name": "",
         "text": "夜が更けても、二人の時間は現像され続けた。止める理由は、もうどこにもなかった。",
-        "r18": true
+        "r18": true,
+        "jump": "a794"
       },
       {
         "id": "a265",
@@ -5563,6 +5564,162 @@ const GAMES = [
         "face": "smile",
         "char": true,
         "jump": "a299"
+      },
+      {
+        "id": "a794",
+        "name": "",
+        "text": "数日後、閉館後の写真館。悠太は連日、暗室に残って作業をしていた。さくらは扉の前で、しばらく黙って立っていた。",
+        "bg": "room",
+        "loc": "写真館・暗室前",
+        "loctime": "夜"
+      },
+      {
+        "id": "a795",
+        "name": "さくら",
+        "text": "悠太、また一人で",
+        "face": "serious",
+        "char": true,
+        "jump": "a796"
+      },
+      {
+        "id": "a796",
+        "name": "さくら",
+        "text": "残ってる。",
+        "face": "serious",
+        "char": true,
+        "jump": "a797"
+      },
+      {
+        "id": "a797",
+        "name": "悠太",
+        "text": "ああ、少しだけ。",
+        "jump": "a798"
+      },
+      {
+        "id": "a798",
+        "name": "さくら",
+        "text": "少し、じゃない。",
+        "face": "serious",
+        "char": true,
+        "jump": "a799"
+      },
+      {
+        "id": "a799",
+        "name": "さくら",
+        "text": "三日続いてる。",
+        "face": "serious",
+        "char": true,
+        "jump": "a800"
+      },
+      {
+        "id": "a800",
+        "name": "悠太",
+        "text": "……ごめん。",
+        "jump": "a801"
+      },
+      {
+        "id": "a801",
+        "name": "さくら",
+        "text": "謝らないで。",
+        "face": "sad",
+        "char": true,
+        "jump": "a802"
+      },
+      {
+        "id": "a802",
+        "name": "さくら",
+        "text": "理由を聞かせて。",
+        "face": "sad",
+        "char": true,
+        "jump": "a803"
+      },
+      {
+        "id": "a803",
+        "name": "悠太",
+        "text": "店の赤字が、",
+        "jump": "a804"
+      },
+      {
+        "id": "a804",
+        "name": "悠太",
+        "text": "頭から離れなくて。",
+        "jump": "a805"
+      },
+      {
+        "id": "a805",
+        "name": "さくら",
+        "text": "言ってよ、悠太。",
+        "face": "sad",
+        "char": true,
+        "jump": "a806"
+      },
+      {
+        "id": "a806",
+        "name": "悠太",
+        "text": "心配させたく",
+        "jump": "a807"
+      },
+      {
+        "id": "a807",
+        "name": "悠太",
+        "text": "なかったんだ。",
+        "jump": "a808"
+      },
+      {
+        "id": "a808",
+        "name": "さくら",
+        "text": "一人で抱える方が",
+        "face": "serious",
+        "char": true,
+        "jump": "a809"
+      },
+      {
+        "id": "a809",
+        "name": "さくら",
+        "text": "心配なの。",
+        "face": "shy",
+        "char": true,
+        "jump": "a810"
+      },
+      {
+        "id": "a810",
+        "name": "悠太",
+        "text": "……そうだな。",
+        "jump": "a811"
+      },
+      {
+        "id": "a811",
+        "name": "悠太",
+        "text": "これからは言う。",
+        "jump": "a812"
+      },
+      {
+        "id": "a812",
+        "name": "さくら",
+        "text": "約束だよ。",
+        "face": "smile",
+        "char": true,
+        "jump": "a813"
+      },
+      {
+        "id": "a813",
+        "name": "さくら",
+        "text": "二人で現像するの。",
+        "face": "love",
+        "char": true,
+        "jump": "a814"
+      },
+      {
+        "id": "a814",
+        "name": "悠太",
+        "text": "ああ、約束だ。",
+        "jump": "a815"
+      },
+      {
+        "id": "a815",
+        "name": "",
+        "text": "さくらは暗室の赤い灯の下で、小さく笑った。二人の影が、同じ壁に並んで落ちていた。",
+        "jump": "a265"
       }
     ]
   },
