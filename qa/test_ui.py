@@ -103,16 +103,18 @@ with sync_playwright() as p:
     check("ボスキー解除", pg.locator("#bossScr").is_hidden())
 
     # a197の選択肢で「約束は約束だ。開けずに渡そう」を選んで trust=1 → a207分岐 else →
-    # a277〜a297（選択肢なし42ノード）→ NORMAL END a297 到達（書き直し版の構造。
+    # a277〜a297（選択肢なし）→ NORMAL END a297 到達（書き直し版の構造。
     # 旧版の a16／a20 は書き直しで消滅）。エンド到達後にタイトルへ戻るまで送る
-    # ループ回数 120: 各ノードは複数ページあり、タイプライタ完了にも1クリック使うため
+    # ループ回数: 各ノードは複数ページあり、タイプライタ完了にも1クリック使うため
     # 60 では足りなくなった（2026-11-30 W2 分割で a201→a436 が1ページ増え、61 クリック要した）。
     # 2026-12-11 W2 で a581→a297 間に14ノード（a842〜a855）を挿入し 90 でも不足したため 120 へ。
+    # 2026-12-12 W2 で a289→a290 間に doubt 型区別16ノード（a943〜a958）を挿入し 120 でも
+    # 不足したため 160 へ。
     pg.evaluate("goTo('a197')")
     pg.wait_for_timeout(600)
     pg.click("#choices button >> nth=1")
     pg.wait_for_timeout(600)
-    for _ in range(120):
+    for _ in range(160):
         if pg.locator("#titleScr").is_visible():
             break
         if pg.locator("#game").is_visible():
