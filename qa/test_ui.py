@@ -110,11 +110,13 @@ with sync_playwright() as p:
     # 2026-12-11 W2 で a581→a297 間に14ノード（a842〜a855）を挿入し 90 でも不足したため 120 へ。
     # 2026-12-12 W2 で a289→a290 間に doubt 型区別16ノード（a943〜a958）を挿入し 120 でも
     # 不足したため 160 へ。
+    # 2026-12-14 W2 で a950/a958→a290 間に時計台のすれ違い25ノード（a1128〜a1152）を
+    # 挿入し 160 でも不足したため 220 へ。
     pg.evaluate("goTo('a197')")
     pg.wait_for_timeout(600)
     pg.click("#choices button >> nth=1")
     pg.wait_for_timeout(600)
-    for _ in range(160):
+    for _ in range(220):
         if pg.locator("#titleScr").is_visible():
             break
         if pg.locator("#game").is_visible():
