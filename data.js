@@ -40921,7 +40921,7 @@ const GAMES = [
         "id": "d1533",
         "name": "優奈",
         "text": "連れてきたの。",
-        "jump": "d203"
+        "jump": "d1809"
       },
       {
         "id": "d1534",
@@ -40969,7 +40969,7 @@ const GAMES = [
         "id": "d1541",
         "name": "優奈",
         "text": "連れてきたの。",
-        "jump": "d203"
+        "jump": "d1809"
       },
       {
         "id": "d1542",
@@ -42617,6 +42617,184 @@ const GAMES = [
         "name": "優奈",
         "text": "悠太さん",
         "jump": "d279"
+      },
+      {
+        "id": "d1809",
+        "name": "",
+        "text": "カウンターの向こうで、榊さんが静かに頷いた。俺は思わず身を乗り出した。明日渡せば、半世紀が終わる。そんな気がしていた。",
+        "jump": "d1810"
+      },
+      {
+        "id": "d1810",
+        "name": "悠太",
+        "text": "明日、",
+        "jump": "d1811"
+      },
+      {
+        "id": "d1811",
+        "name": "悠太",
+        "text": "渡しましょう",
+        "jump": "d1812"
+      },
+      {
+        "id": "d1812",
+        "name": "優奈",
+        "text": "悠太さん、",
+        "jump": "d1813",
+        "face": "serious",
+        "char": true
+      },
+      {
+        "id": "d1813",
+        "name": "優奈",
+        "text": "少し、待って",
+        "jump": "d1814",
+        "face": "serious",
+        "char": true
+      },
+      {
+        "id": "d1814",
+        "name": "優奈",
+        "text": "半世紀の手紙よ",
+        "jump": "d1815",
+        "face": "serious",
+        "char": true
+      },
+      {
+        "id": "d1815",
+        "name": "優奈",
+        "text": "見せ物みたいに",
+        "jump": "d1816",
+        "face": "sad",
+        "char": true
+      },
+      {
+        "id": "d1816",
+        "name": "優奈",
+        "text": "急がないで",
+        "jump": "d1817",
+        "face": "sad",
+        "char": true
+      },
+      {
+        "id": "d1817",
+        "name": "悠太",
+        "text": "ごめんなさい",
+        "jump": "d1818"
+      },
+      {
+        "id": "d1818",
+        "name": "悠太",
+        "text": "早く、",
+        "jump": "d1819"
+      },
+      {
+        "id": "d1819",
+        "name": "悠太",
+        "text": "終わらせたくて",
+        "jump": "d1820"
+      },
+      {
+        "id": "d1820",
+        "name": "悠太",
+        "text": "自分のためでした",
+        "jump": "d1821"
+      },
+      {
+        "id": "d1821",
+        "name": "優奈",
+        "text": "……うん",
+        "jump": "d1822",
+        "face": "sad",
+        "char": true
+      },
+      {
+        "id": "d1822",
+        "name": "優奈",
+        "text": "私も、怖くて",
+        "jump": "d1823",
+        "face": "sad",
+        "char": true
+      },
+      {
+        "id": "d1823",
+        "name": "優奈",
+        "text": "急ぎたいの",
+        "jump": "d1824",
+        "face": "sad",
+        "char": true
+      },
+      {
+        "id": "d1824",
+        "name": "優奈",
+        "text": "でも、決めるのは",
+        "jump": "d1825",
+        "face": "serious",
+        "char": true
+      },
+      {
+        "id": "d1825",
+        "name": "優奈",
+        "text": "私よ",
+        "jump": "d1826",
+        "face": "serious",
+        "char": true
+      },
+      {
+        "id": "d1826",
+        "name": "悠太",
+        "text": "分かりました",
+        "jump": "d1827"
+      },
+      {
+        "id": "d1827",
+        "name": "悠太",
+        "text": "演出にしないで",
+        "jump": "d1828"
+      },
+      {
+        "id": "d1828",
+        "name": "悠太",
+        "text": "自然に、支えます",
+        "jump": "d1829"
+      },
+      {
+        "id": "d1829",
+        "name": "優奈",
+        "text": "明日は、",
+        "jump": "d1830",
+        "face": "serious",
+        "char": true
+      },
+      {
+        "id": "d1830",
+        "name": "優奈",
+        "text": "私が決めた日",
+        "jump": "d1831",
+        "face": "serious",
+        "char": true
+      },
+      {
+        "id": "d1831",
+        "name": "優奈",
+        "text": "だから、",
+        "jump": "d1832",
+        "face": "smile",
+        "char": true
+      },
+      {
+        "id": "d1832",
+        "name": "優奈",
+        "text": "隣にいて",
+        "jump": "d1833",
+        "face": "smile",
+        "char": true
+      },
+      {
+        "id": "d1833",
+        "name": "",
+        "text": "急ぐことと、届けることは、同じではなかった。明日は、優奈さんが決めた日だった。",
+        "jump": "d203"
       }
     ]
   },
