@@ -46,8 +46,10 @@ with sync_playwright() as p:
     # エンジン側の不具合ではなくテストの回数上限の問題
     # 2026-12-11 00:46：桜編冒頭へ信号の伏線シーン12ノード（a816〜a827）を
     # 挿入し最初の選択肢までの経路が増えたため 160→190 へ。
+    # 2026-12-15 09:46：桜編序盤の嘘の場面へすれ違い27ノード（a1177〜a1203）を
+    # 挿入し最初の選択肢までの経路が増えたため 190→260 へ。
     found = False
-    for i in range(190):
+    for i in range(260):
         if pg.locator("#choices").is_visible():
             found = True
             break

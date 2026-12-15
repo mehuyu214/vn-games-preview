@@ -4797,7 +4797,7 @@ const GAMES = [
         "id": "a681",
         "name": "悠太",
         "text": "なくない）",
-        "jump": "a49"
+        "jump": "a1177"
       },
       {
         "id": "a682",
@@ -8003,6 +8003,196 @@ const GAMES = [
         "name": "",
         "text": "慰めの言葉を、引っ込めた。残るのは、理由を聞くか、場所を作るか。具体的な手は、二つだけだった。",
         "jump": "a115"
+      },
+      {
+        "id": "a1177",
+        "name": "",
+        "text": "暗室へ向かうさくらの背中が、まだ固かった。俺は、呼び止めずにいられなかった。",
+        "jump": "a1178"
+      },
+      {
+        "id": "a1178",
+        "name": "悠太",
+        "text": "さくら、",
+        "jump": "a1179"
+      },
+      {
+        "id": "a1179",
+        "name": "悠太",
+        "text": "なんでもなく",
+        "jump": "a1180"
+      },
+      {
+        "id": "a1180",
+        "name": "悠太",
+        "text": "ないだろ",
+        "jump": "a1181"
+      },
+      {
+        "id": "a1181",
+        "name": "さくら",
+        "text": "……悠太、",
+        "jump": "a1182",
+        "face": "serious",
+        "char": true
+      },
+      {
+        "id": "a1182",
+        "name": "さくら",
+        "text": "詰めないで",
+        "jump": "a1183",
+        "face": "serious",
+        "char": true
+      },
+      {
+        "id": "a1183",
+        "name": "さくら",
+        "text": "今、答えられ",
+        "jump": "a1184",
+        "face": "serious",
+        "char": true
+      },
+      {
+        "id": "a1184",
+        "name": "さくら",
+        "text": "ないの",
+        "jump": "a1185",
+        "face": "sad",
+        "char": true
+      },
+      {
+        "id": "a1185",
+        "name": "悠太",
+        "text": "……ごめん",
+        "jump": "a1186"
+      },
+      {
+        "id": "a1186",
+        "name": "悠太",
+        "text": "怖くて、",
+        "jump": "a1187"
+      },
+      {
+        "id": "a1187",
+        "name": "悠太",
+        "text": "言った",
+        "jump": "a1188"
+      },
+      {
+        "id": "a1188",
+        "name": "悠太",
+        "text": "置いていかれる",
+        "jump": "a1189"
+      },
+      {
+        "id": "a1189",
+        "name": "悠太",
+        "text": "気がして",
+        "jump": "a1190"
+      },
+      {
+        "id": "a1190",
+        "name": "さくら",
+        "text": "置いていかない",
+        "jump": "a1191",
+        "face": "sad",
+        "char": true
+      },
+      {
+        "id": "a1191",
+        "name": "さくら",
+        "text": "よ。ただ、",
+        "jump": "a1192",
+        "face": "sad",
+        "char": true
+      },
+      {
+        "id": "a1192",
+        "name": "さくら",
+        "text": "聞くなら、",
+        "jump": "a1193",
+        "face": "serious",
+        "char": true
+      },
+      {
+        "id": "a1193",
+        "name": "さくら",
+        "text": "責めないで",
+        "jump": "a1194",
+        "face": "serious",
+        "char": true
+      },
+      {
+        "id": "a1194",
+        "name": "さくら",
+        "text": "聞いて",
+        "jump": "a1195",
+        "face": "serious",
+        "char": true
+      },
+      {
+        "id": "a1195",
+        "name": "さくら",
+        "text": "待つなら、",
+        "jump": "a1196",
+        "face": "serious",
+        "char": true
+      },
+      {
+        "id": "a1196",
+        "name": "さくら",
+        "text": "見ないふり",
+        "jump": "a1197",
+        "face": "serious",
+        "char": true
+      },
+      {
+        "id": "a1197",
+        "name": "さくら",
+        "text": "じゃなく",
+        "jump": "a1198",
+        "face": "serious",
+        "char": true
+      },
+      {
+        "id": "a1198",
+        "name": "さくら",
+        "text": "隣にいて",
+        "jump": "a1199",
+        "face": "smile",
+        "char": true
+      },
+      {
+        "id": "a1199",
+        "name": "悠太",
+        "text": "……分かった",
+        "jump": "a1200"
+      },
+      {
+        "id": "a1200",
+        "name": "悠太",
+        "text": "責めない。",
+        "jump": "a1201"
+      },
+      {
+        "id": "a1201",
+        "name": "悠太",
+        "text": "逃げもしない",
+        "jump": "a1202"
+      },
+      {
+        "id": "a1202",
+        "name": "さくら",
+        "text": "……うん",
+        "jump": "a1203",
+        "face": "smile",
+        "char": true
+      },
+      {
+        "id": "a1203",
+        "name": "",
+        "text": "聞くことも、待つことも、さくらを置いていかないための手だった。俺は、どちらかを選ばなければならなかった。",
+        "jump": "a49"
       }
     ]
   },
