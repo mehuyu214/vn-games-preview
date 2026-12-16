@@ -114,11 +114,13 @@ with sync_playwright() as p:
     # 不足したため 160 へ。
     # 2026-12-14 W2 で a950/a958→a290 間に時計台のすれ違い25ノード（a1128〜a1152）を
     # 挿入し 160 でも不足したため 220 へ。
+    # 2026-12-16 W2 で a635→a1007 間に平らな笑顔の選び直し27ノード（a1337〜a1363）を
+    # 挿入し 220 でも不足したため 300 へ。エンジン側の不具合ではなくテストの回数上限の問題
     pg.evaluate("goTo('a197')")
     pg.wait_for_timeout(600)
     pg.click("#choices button >> nth=1")
     pg.wait_for_timeout(600)
-    for _ in range(220):
+    for _ in range(300):
         if pg.locator("#titleScr").is_visible():
             break
         if pg.locator("#game").is_visible():
