@@ -116,11 +116,13 @@ with sync_playwright() as p:
     # 挿入し 160 でも不足したため 220 へ。
     # 2026-12-16 W2 で a635→a1007 間に平らな笑顔の選び直し27ノード（a1337〜a1363）を
     # 挿入し 220 でも不足したため 300 へ。エンジン側の不具合ではなくテストの回数上限の問題
+    # 2026-12-18 W2 で a289→a973 間に todo-NORMAL の選び直し37ノード（a1621〜a1657）を
+    # 挿入し経路が284ノードとなり 300 では届かなくなったため 420 へ
     pg.evaluate("goTo('a197')")
     pg.wait_for_timeout(600)
     pg.click("#choices button >> nth=1")
     pg.wait_for_timeout(600)
-    for _ in range(300):
+    for _ in range(420):
         if pg.locator("#titleScr").is_visible():
             break
         if pg.locator("#game").is_visible():
