@@ -118,11 +118,14 @@ with sync_playwright() as p:
     # 挿入し 220 でも不足したため 300 へ。エンジン側の不具合ではなくテストの回数上限の問題
     # 2026-12-18 W2 で a289→a973 間に todo-NORMAL の選び直し37ノード（a1621〜a1657）を
     # 挿入し経路が284ノードとなり 300 では届かなくなったため 420 へ
+    # 2026-12-19 W2 で a936/a941→a207 間に trust の選び直し31ノード（a1814〜a1844）を
+    # 挿入し必要クリック数が453回（実測、a297到達・エラーなし）となり 420 では
+    # 届かなくなったため 540 へ。エンジン側の不具合ではなくテストの回数上限の問題
     pg.evaluate("goTo('a197')")
     pg.wait_for_timeout(600)
     pg.click("#choices button >> nth=1")
     pg.wait_for_timeout(600)
-    for _ in range(420):
+    for _ in range(540):
         if pg.locator("#titleScr").is_visible():
             break
         if pg.locator("#game").is_visible():
