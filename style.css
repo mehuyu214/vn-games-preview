@@ -256,7 +256,7 @@ html[data-font="maru"] #text{ font-family:"Hiragino Maru Gothic ProN","Yu Gothic
 /* ================= U8: 演出レイヤー ================= */
 /* (1) カットイン帯：画面中央の横長バンドに目元カットを割り込ませる */
 #cutin{ position:absolute; left:0; right:0; top:50%; transform:translateY(-50%); height:17cqw; z-index:4;
-  background-size:cover; background-position:center 24%; background-repeat:no-repeat; pointer-events:none;
+  background-size:44cqw auto; background-position:center 32%; background-repeat:no-repeat; pointer-events:none;
   border-top:2px solid rgba(255,255,255,.75); border-bottom:2px solid rgba(255,255,255,.75);
   box-shadow:0 0 0 1px rgba(0,0,0,.55), 0 10px 34px rgba(0,0,0,.6), inset 0 0 60px rgba(0,0,0,.35); }
 #cutin:not([hidden]){ animation:cutinIn .38s ease-out; }
