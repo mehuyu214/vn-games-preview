@@ -1977,7 +1977,8 @@ const GAMES = [
     "face": "love",
     "char": true,
     "text": "悠太、灯里。",
-    "jump": "a527"
+    "jump": "a527",
+    "letterbox": true
    },
    {
     "id": "a277",
@@ -2125,7 +2126,8 @@ const GAMES = [
     "id": "a297",
     "name": "",
     "text": "桜色の信号は、まだ青に変わらない。――いつか二人で開ける日が来ることを、俺はまだ諦めていない。",
-    "end": true
+    "end": true,
+    "letterbox": true
    },
    {
     "id": "a298",
@@ -3729,7 +3731,8 @@ const GAMES = [
     "text": "わたしたち家族だね",
     "face": "love",
     "char": true,
-    "end": true
+    "end": true,
+    "letterbox": true
    },
    {
     "id": "a528",
@@ -7536,7 +7539,8 @@ const GAMES = [
     "id": "a1102",
     "name": "悠太",
     "text": "きっと来る）",
-    "jump": "a297"
+    "jump": "a297",
+    "letterbox": true
    },
    {
     "id": "a1103",
@@ -16640,7 +16644,8 @@ const GAMES = [
     "id": "b260",
     "name": "",
     "text": "雨は、まだ止まない。預かったままの傘と、言えなかった言葉を抱えて、美咲の夜勤は続いていく。いつか来るかもしれない雨の日を、彼女は今日も静かに待っている。\n【NORMAL END ― 預かったままの傘】",
-    "end": true
+    "end": true,
+    "letterbox": true
    },
    {
     "id": "b261",
@@ -16869,7 +16874,8 @@ const GAMES = [
     "id": "b293",
     "name": "",
     "text": "卵焼きの甘い匂いが、小さな店に満ちていく。真夜中のコンビニから始まった恋は、朝の光の店と、もうすぐ生まれる小さな命の待つ場所へ――静かに、確かにたどり着いていた。\n【GOOD END ― 朝ごはんの店】",
-    "end": true
+    "end": true,
+    "letterbox": true
    },
    {
     "id": "b294",
@@ -20331,7 +20337,8 @@ const GAMES = [
     "name": "美咲",
     "text": "……さあ、開店だよ",
     "face": "smile",
-    "jump": "b293"
+    "jump": "b293",
+    "letterbox": true
    },
    {
     "id": "b826",
@@ -25109,7 +25116,8 @@ const GAMES = [
     "id": "b1559",
     "name": "",
     "text": "美咲さんは自販機の明かりに背を向けて、店の入口へ戻っていった。帰る場所を待つ真夜中の夜勤は、今夜も静かに続いていく。",
-    "jump": "b260"
+    "jump": "b260",
+    "letterbox": true
    },
    {
     "id": "b1560",
@@ -33817,7 +33825,8 @@ const GAMES = [
     "id": "c291",
     "name": "",
     "text": "電車が滑り込んできて、凛は乗った。窓の向こうで小さく手を振っている。俺たちの再実験は、結論の出ないまま終わった。いつか続きができる日を信じて。電車の窓が、夕日を反射して光った。その光の中に、凛の笑顔が溶けていく。俺は、電車が見えなくなるまで、ホームに立ち尽くした。",
-    "end": true
+    "end": true,
+    "letterbox": true
    },
    {
     "id": "c292",
@@ -35123,7 +35132,8 @@ const GAMES = [
     "id": "c479",
     "name": "悠太",
     "text": "これからも、",
-    "jump": "c1172"
+    "jump": "c1172",
+    "letterbox": true
    },
    {
     "id": "c480",
@@ -39870,7 +39880,8 @@ const GAMES = [
     "id": "c1172",
     "name": "悠太",
     "text": "ずっと）",
-    "end": true
+    "end": true,
+    "letterbox": true
    },
    {
     "id": "c1173",
@@ -40465,7 +40476,8 @@ const GAMES = [
     "id": "c1260",
     "name": "",
     "text": "秒針だけが、正確に進んでいく。47分あった夜も、3分しかない夕方も、同じ速さで過ぎていくのが、少しだけ恨めしかった。",
-    "jump": "c291"
+    "jump": "c291",
+    "letterbox": true
    },
    {
     "id": "c1261",
@@ -51738,7 +51750,8 @@ const GAMES = [
     "id": "d270",
     "name": "",
     "text": "娘の名前は栞。本の中で迷子にならないための、小さな印。半世紀届かなかった手紙と、勇気を出して届けた告白と、その先に生まれた小さな命。物語は、こうして心に住み続ける。【GOOD END ― 閉館後の図書室】",
-    "end": true
+    "end": true,
+    "letterbox": true
    },
    {
     "id": "d271",
@@ -51833,7 +51846,8 @@ const GAMES = [
     "id": "d282",
     "name": "",
     "text": "翌週も、その翌週も、園田さんは窓際の席に座り、詩集を大切そうに読んでいる。優奈さんはいつものように本を直し、俺はいつものように手伝う。言えなかった言葉は、きっとまだ修理の途中。それでも、この静かな時間は悪くなかった。【NORMAL END ― 閉館後の図書室】",
-    "end": true
+    "end": true,
+    "letterbox": true
    },
    {
     "id": "d327",
@@ -57213,7 +57227,8 @@ const GAMES = [
     "id": "d1111",
     "name": "悠太",
     "text": "押してもらいました",
-    "jump": "d270"
+    "jump": "d270",
+    "letterbox": true
    },
    {
     "id": "d1112",
@@ -59954,7 +59969,8 @@ const GAMES = [
     "id": "d1511",
     "name": "",
     "text": "本の数は数えられても、言えなかった言葉はまだ数えられない。それでも棚卸しの日は、きっとまた隣で迎えられる。",
-    "jump": "d282"
+    "jump": "d282",
+    "letterbox": true
    },
    {
     "id": "d1512",
@@ -73746,7 +73762,8 @@ const GAMES = [
     "id": "e286",
     "name": "悠太",
     "text": "（いつか、きっと",
-    "jump": "e560"
+    "jump": "e560",
+    "letterbox": true
    },
    {
     "id": "e287",
@@ -74904,7 +74921,8 @@ const GAMES = [
     "text": "……大好き、悠太。",
     "face": "love",
     "char": true,
-    "end": true
+    "end": true,
+    "letterbox": true
    },
    {
     "id": "e456",
@@ -75608,7 +75626,8 @@ const GAMES = [
     "id": "e560",
     "name": "悠太",
     "text": "――今度こそ）",
-    "end": true
+    "end": true,
+    "letterbox": true
    },
    {
     "id": "e561",
@@ -77004,7 +77023,8 @@ const GAMES = [
     "text": "ましたわ。",
     "face": "love",
     "char": true,
-    "jump": "e455"
+    "jump": "e455",
+    "letterbox": true
    },
    {
     "id": "e766",
