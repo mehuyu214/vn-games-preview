@@ -283,6 +283,10 @@ html[data-font="maru"] #text{ font-family:"Hiragino Maru Gothic ProN","Yu Gothic
 .stage.center-text #text{ height:calc(var(--font-size) * 1.85 * 4); font-size:calc(var(--font-size) * 1.35); line-height:1.85; text-align:center; }
 .stage.center-text #nextInd{ right:0; bottom:-2.6cqw; }
 .stage.center-text.lb-on #msgwin{ top:6.5cqw; bottom:6.5cqw; }
+/* センターテキスト時はロケーションカードを右中央から上部へ移し、中央本文との重なりを避ける */
+.stage.center-text #locCard{ top:9.5cqw; transform:none; }
+.stage.center-text #locCard:not([hidden]){ animation:locInCenter .55s ease-out; }
+@keyframes locInCenter{ from{ opacity:0; transform:translateX(2.5cqw); } to{ opacity:1; transform:translateX(0); } }
 html[data-fx="off"] #cutin, html[data-fx="off"] #locCard{ animation:none; }
 
 /* パネル（バックログ） */
