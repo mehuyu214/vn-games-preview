@@ -124,11 +124,14 @@ with sync_playwright() as p:
     # 2026-12-24 W2 で a940→a941 間に trust else の選び直し17ノード（a2364〜a2380）を
     # 挿入し、この trust=1 経路が長くなって 540 では届かなくなったため 640 へ。
     # エンジン側の不具合ではなくテストの回数上限の問題
+    # 2026-12-26 W2 で a981→a1658 間に知る勇気の選び直し28ノード（a2732〜a2759）を
+    # 挿入し、この経路が長くなって 640 では届かなくなったため 720 へ。
+    # エンジン側の不具合ではなくテストの回数上限の問題
     pg.evaluate("goTo('a197')")
     pg.wait_for_timeout(600)
     pg.click("#choices button >> nth=1")
     pg.wait_for_timeout(600)
-    for _ in range(640):
+    for _ in range(720):
         if pg.locator("#titleScr").is_visible():
             break
         if pg.locator("#game").is_visible():
